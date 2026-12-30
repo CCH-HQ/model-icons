@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.0",
-  "iconCount": 282,
-  "variantCount": 1128,
+  "packageVersion": "0.1.1",
+  "iconCount": 287,
+  "variantCount": 1148,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 138,
-    "provider": 74,
+    "org": 144,
+    "provider": 73,
     "subbrand": 32,
     "client": 38
   },
   "contrastStats": {
     "usesCurrentColor": 95,
-    "lowContrastLight": 32,
+    "lowContrastLight": 33,
     "lowContrastDark": 17
   },
   "registryStats": {
-    "modelsIndexed": 2533,
-    "bindingsIndexed": 2315,
-    "exactLookupEntries": 3734,
-    "vendorsIndexed": 465
+    "modelsIndexed": 3018,
+    "bindingsIndexed": 2487,
+    "exactLookupEntries": 4304,
+    "vendorsIndexed": 592
   },
   "icons": [
     {
@@ -1212,14 +1212,16 @@
       "slug": "baseten",
       "componentName": "Baseten",
       "displayName": "Baseten",
-      "category": "provider",
-      "entityRefs": [],
+      "category": "org",
+      "entityRefs": [
+        "org:baseten/baseten"
+      ],
       "aliases": [],
       "license": "MIT",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/baseten.svg",
-      "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
+      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/baseten.svg",
+      "rightsUrl": "https://www.baseten.co/",
       "lightContrast": null,
       "darkContrast": null,
       "usesCurrentColor": true,
@@ -1235,7 +1237,7 @@
       },
       "digests": {
         "color": "sha256:9e182407c48c2470272446ace6bec28f2dae7509d7ba552e47593dd40f370105",
-        "mono": "sha256:ad831410c98ef8992cc661aeb21914d3a1b10845d960e2fc12669fa838554337",
+        "mono": "sha256:3156a49384d574b17e1cea080c91cdec8abacf7d9d26a183bcc5c628c8f4eb8e",
         "square-bg": "sha256:26a95bfa453d152c184464db1dfe38bb1532a928508267ece56c70d799624408",
         "circle-bg": "sha256:adce77ba6e671997f809d3f69eb942085f37686e51792226ab4cc48ade15df7c"
       }
@@ -1456,6 +1458,40 @@
         "mono": "sha256:091f4f849c9472cee6fbac24e0c9696687e421ba7a91dc0ae7979223ece37a65",
         "square-bg": "sha256:90a87da0b10ac9e89f932bf0920fef26441c4742002eca104108b431eb74c5af",
         "circle-bg": "sha256:0e5e8a6c230297980cde9d158c07c7ec16f0913e291c181a7d12e8c8b85713b4"
+      }
+    },
+    {
+      "slug": "canva",
+      "componentName": "Canva",
+      "displayName": "Canva",
+      "category": "org",
+      "entityRefs": [
+        "org:canva/canva"
+      ],
+      "aliases": [],
+      "license": "MIT",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/glincker/thesvg/main/public/icons/canva/default.svg",
+      "rightsUrl": "https://github.com/glincker/thesvg/blob/main/LICENSE",
+      "lightContrast": 6.58,
+      "darkContrast": 19.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/canva.svg",
+        "mono": "mono/canva.svg",
+        "square-bg": "square-bg/canva.svg",
+        "circle-bg": "circle-bg/canva.svg"
+      },
+      "digests": {
+        "color": "sha256:6cc29e67fc7cfa4f0dff8777649b7a917ec5838af1997ce960e946addb20c26f",
+        "mono": "sha256:b1edcc1012b62f6effeed887a5948807242eaea2dba5fc91fe1fb76a47e142d7",
+        "square-bg": "sha256:4e91237732e36179790b28032534e63c4832862f0bd7159453d7aa7e1c4b4338",
+        "circle-bg": "sha256:d68be244ad246941d582dfe6fb5139a6172177a0a1df3cd4e3eb7f4d63cba2b1"
       }
     },
     {
@@ -2044,6 +2080,40 @@
       }
     },
     {
+      "slug": "comfy-org",
+      "componentName": "ComfyOrg",
+      "displayName": "Comfy Org",
+      "category": "org",
+      "entityRefs": [
+        "org:comfy-org/comfy-org"
+      ],
+      "aliases": [],
+      "license": "MIT",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/comfyui-color.svg",
+      "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
+      "lightContrast": 1.1,
+      "darkContrast": 18.08,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#18181B",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/comfy-org.svg",
+        "mono": "mono/comfy-org.svg",
+        "square-bg": "square-bg/comfy-org.svg",
+        "circle-bg": "circle-bg/comfy-org.svg"
+      },
+      "digests": {
+        "color": "sha256:75cf59a571a8cac94682f650dd4b9e0c9ea6ccd550407730adae145399f22098",
+        "mono": "sha256:9c5029cce8cf76ee51a2e67bad8be48eb8627011b432f90d29b55bf445e7a73b",
+        "square-bg": "sha256:754610ce566fcbe27db62935dd3196ad6b0ee9d94d1497fade9eca2c5f9b31b8",
+        "circle-bg": "sha256:27c6aabec004cb6d7a3d9c4e1e11376de71861f39183d0ee307f51eaaa806dd1"
+      }
+    },
+    {
       "slug": "comfyui",
       "componentName": "ComfyUI",
       "displayName": "ComfyUI",
@@ -2150,14 +2220,16 @@
     {
       "slug": "coqui",
       "componentName": "Coqui",
-      "displayName": "Coqui",
+      "displayName": "Coqui AI",
       "category": "org",
-      "entityRefs": [],
+      "entityRefs": [
+        "org:coqui/coqui"
+      ],
       "aliases": [],
       "license": "MIT",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/coqui-color.svg",
+      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/coqui-color.svg",
       "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
       "lightContrast": 2.65,
       "darkContrast": 7.52,
@@ -2174,7 +2246,7 @@
       },
       "digests": {
         "color": "sha256:00079c86a6463470cf87f3b748be8444bdcba41dc70cb88729b11c209a44ce4d",
-        "mono": "sha256:ef5d151d652bf9a9f1d9600b43b16bbadda7c1ca717c3682e4117905a512422d",
+        "mono": "sha256:40e48b55e2c46a0526225741a8b34a3aa0cf482b871a55921760484ab73fc33e",
         "square-bg": "sha256:5c6e5f101071880e24e17016a4b1464433d5bee1aeda7e64d2e172bb5c6cd639",
         "circle-bg": "sha256:09ea36a2368be848a2098dc6227f8ceac9f5e5175839eebd1d6351a71252a84b"
       }
@@ -6100,14 +6172,16 @@
     {
       "slug": "myshell",
       "componentName": "MyShell",
-      "displayName": "MyShell",
+      "displayName": "MyShell AI",
       "category": "org",
-      "entityRefs": [],
+      "entityRefs": [
+        "org:myshell/myshell"
+      ],
       "aliases": [],
       "license": "MIT",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/myshell-color.svg",
+      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/myshell-color.svg",
       "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
       "lightContrast": 7.62,
       "darkContrast": 11.19,
@@ -6123,10 +6197,10 @@
         "circle-bg": "circle-bg/myshell.svg"
       },
       "digests": {
-        "color": "sha256:10506ea8d2eb477acffc3d8e862325aed07393157d8dc18b60fee42ca2c86253",
-        "mono": "sha256:5d419ca3a1293ef21fd43f1d501d342b0f2558b8a22af4c155f1a1e70c46a45f",
-        "square-bg": "sha256:5cb4730be20b9fede4584956f111a08757696ad8d79380842d83fd878e3e453f",
-        "circle-bg": "sha256:a2041e4fd06a4b8506c63c66184a49ddff35f2d6a22e59d92d03fce609fc5e2e"
+        "color": "sha256:bc03579bdf733497a3b4df781b5c8f0fe1f318489be1e501466be3286bebeb72",
+        "mono": "sha256:384b02b914d436e6628a462562eb8e6bf60514031e9a43109ccc7138b49dc4a9",
+        "square-bg": "sha256:4afb726a92c5a3acd3f29b789f1475cc8702842cd62e751a0e6e5d6e65be89e1",
+        "circle-bg": "sha256:5eb9672531df1f60e8971dd8917056044765a2dd67dbee3d52f774ec37e3ea67"
       }
     },
     {
@@ -6807,6 +6881,40 @@
       }
     },
     {
+      "slug": "opensearch-project",
+      "componentName": "OpensearchProject",
+      "displayName": "OpenSearch Project",
+      "category": "org",
+      "entityRefs": [
+        "org:opensearch-project/opensearch-project"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/opensearch.svg",
+      "rightsUrl": "https://opensearch.org/trademark-brand-policy/",
+      "lightContrast": 6.38,
+      "darkContrast": 3.12,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/opensearch-project.svg",
+        "mono": "mono/opensearch-project.svg",
+        "square-bg": "square-bg/opensearch-project.svg",
+        "circle-bg": "circle-bg/opensearch-project.svg"
+      },
+      "digests": {
+        "color": "sha256:77c2b187de7f47ebe4b9e2ff82b68222025649429100f72bdb70cee567e4d9dd",
+        "mono": "sha256:3f7c2927adef6aa03553a92087d0fe6a5ffab0e50397f7320c1601927e5367ca",
+        "square-bg": "sha256:b7a9404f51681ccca8ff3a45e4b268311384445dea637f01186e26b50c293ea6",
+        "circle-bg": "sha256:a7f90670cff6e90abbe732fea8276e856360e7f515bd4c456004b1b6bb24870a"
+      }
+    },
+    {
       "slug": "openwebui",
       "componentName": "OpenWebUI",
       "displayName": "Open WebUI",
@@ -7316,6 +7424,40 @@
         "mono": "sha256:5b17ef06d4a9212c7d800bbe597f23951aa811ee30b850549aa10a8dacdde344",
         "square-bg": "sha256:8a18adf3334bc1f0d2fe9e5f2ab29dfa5aa74e1bfa1d80457a1b123c1de0848c",
         "circle-bg": "sha256:e2dd7e2991ce554dacc4cd90915e6f762ce0bbaff4039b160915b5d32d1b6bd8"
+      }
+    },
+    {
+      "slug": "pruna-ai",
+      "componentName": "PrunaAi",
+      "displayName": "Pruna AI",
+      "category": "org",
+      "entityRefs": [
+        "org:pruna-ai/pruna-ai"
+      ],
+      "aliases": [],
+      "license": "MIT",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/prunaai-color.svg",
+      "rightsUrl": "https://www.pruna.ai/",
+      "lightContrast": 15.58,
+      "darkContrast": 19.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/pruna-ai.svg",
+        "mono": "mono/pruna-ai.svg",
+        "square-bg": "square-bg/pruna-ai.svg",
+        "circle-bg": "circle-bg/pruna-ai.svg"
+      },
+      "digests": {
+        "color": "sha256:4877a3265c9fe1282ca9e5b633151a61621669771001ccf62642566104af75b4",
+        "mono": "sha256:0e7ef52ff5d7f8dd99b6de4471d4af72c4a735da6aea84b0a1748276a1f1459a",
+        "square-bg": "sha256:f6800c4d60c9ebaeae43c9d276cb623e6a420f0c3406fbedc8776f19d9f5d69b",
+        "circle-bg": "sha256:b6810c86bb32b63815eabd6f9141cf757acbd97b26d20fddbb453f5d19f52c2c"
       }
     },
     {
@@ -8472,12 +8614,14 @@
       "componentName": "Suno",
       "displayName": "Suno",
       "category": "org",
-      "entityRefs": [],
+      "entityRefs": [
+        "org:suno/suno"
+      ],
       "aliases": [],
       "license": "MIT",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/suno.svg",
+      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/suno.svg",
       "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
       "lightContrast": null,
       "darkContrast": null,
@@ -8494,7 +8638,7 @@
       },
       "digests": {
         "color": "sha256:cfae97d11d783c718aad687b9530e6f295984677ee8ce35d55b0123dfcd9e9fb",
-        "mono": "sha256:ea51645a9550b232941a02ec7511346bccf73916cbc5842e60b98d3d0da9a1d2",
+        "mono": "sha256:4f42a10928d501007645e61d22edbc9482f25e4ef71ce9fb8767c3be3b223989",
         "square-bg": "sha256:b72dd9250e4bdb81a87f8e8187990fc63733af30e05a0e5b9067158c042c76ce",
         "circle-bg": "sha256:3ca238f0388d887bcef8436955fc305d8a0b6f67085aa625235dda961a4a605a"
       }
@@ -9886,6 +10030,40 @@
         "mono": "sha256:fb2a0170ce6c8dc9ee4d638969a752d01feb84ef340e4e412cd0c352b0402955",
         "square-bg": "sha256:2331cc8e256ef7f02974ed944a6a6084c16ecfc802ea280cc08f103174240f4a",
         "circle-bg": "sha256:97888742ce1d090fa115f474f76b39544741a3fa7ca793eb5655297d6fb6a0ab"
+      }
+    },
+    {
+      "slug": "zoom",
+      "componentName": "Zoom",
+      "displayName": "Zoom Communications",
+      "category": "org",
+      "entityRefs": [
+        "org:zoom/zoom"
+      ],
+      "aliases": [],
+      "license": "MIT",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/glincker/thesvg/main/public/icons/zoom/default.svg",
+      "rightsUrl": "https://github.com/glincker/thesvg/blob/main/LICENSE",
+      "lightContrast": 8.03,
+      "darkContrast": 19.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/zoom.svg",
+        "mono": "mono/zoom.svg",
+        "square-bg": "square-bg/zoom.svg",
+        "circle-bg": "circle-bg/zoom.svg"
+      },
+      "digests": {
+        "color": "sha256:a7835d90c01395791e32f9c2eea0eaa403964556da4ee8ea11f753805f6adcfd",
+        "mono": "sha256:74c1b419ff78e806cb7deef5a62f0f09eb449a913c455f921c1aa49a1e7172ad",
+        "square-bg": "sha256:cc55bf7ccf9796097080b8e786f4ba16394e1c0381ed71d537f189537dc093f0",
+        "circle-bg": "sha256:3e3f497b1d8dc9995dcee192c687933af40416754f7697586c8e3f6b029cc197"
       }
     }
   ]
