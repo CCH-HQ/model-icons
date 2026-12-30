@@ -230,6 +230,7 @@ export { Relace } from "./relace.js";
 export { Replicate } from "./replicate.js";
 export { Replit } from "./replit.js";
 export { Reve } from "./reve.js";
+export { Roboflow } from "./roboflow.js";
 export { RooCode } from "./roocode.js";
 export { Runway } from "./runway.js";
 export { RWKV } from "./rwkv.js";

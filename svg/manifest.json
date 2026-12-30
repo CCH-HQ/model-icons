@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.6",
-  "iconCount": 296,
-  "variantCount": 1184,
+  "packageVersion": "0.1.7",
+  "iconCount": 297,
+  "variantCount": 1188,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 154,
+    "org": 156,
     "provider": 72,
     "subbrand": 32,
-    "client": 38
+    "client": 37
   },
   "contrastStats": {
     "usesCurrentColor": 94,
     "lowContrastLight": 35,
-    "lowContrastDark": 22
+    "lowContrastDark": 23
   },
   "registryStats": {
-    "modelsIndexed": 3384,
-    "bindingsIndexed": 3411,
-    "exactLookupEntries": 4850,
-    "vendorsIndexed": 663
+    "modelsIndexed": 3500,
+    "bindingsIndexed": 3423,
+    "exactLookupEntries": 4974,
+    "vendorsIndexed": 683
   },
   "icons": [
     {
@@ -8018,21 +8018,23 @@
       "slug": "replit",
       "componentName": "Replit",
       "displayName": "Replit",
-      "category": "client",
-      "entityRefs": [],
+      "category": "org",
+      "entityRefs": [
+        "org:replit/replit"
+      ],
       "aliases": [],
-      "license": "MIT",
+      "license": "CC0-1.0",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/replit-color.svg",
-      "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
-      "lightContrast": 3.26,
-      "darkContrast": 6.11,
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/replit.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md",
+      "lightContrast": 3.22,
+      "darkContrast": 6.18,
       "usesCurrentColor": false,
       "lowContrastLight": false,
       "lowContrastDark": false,
-      "tileBackground": "#FFFFFF",
-      "tileForegroundHint": "dark",
+      "tileBackground": "#0F172A",
+      "tileForegroundHint": "light",
       "files": {
         "color": "color/replit.svg",
         "mono": "mono/replit.svg",
@@ -8040,10 +8042,10 @@
         "circle-bg": "circle-bg/replit.svg"
       },
       "digests": {
-        "color": "sha256:e357bebcd20e395a34300b3fbc0d0de5b800a6b01e1c06ff64725eaa4d126361",
-        "mono": "sha256:fdc58fdf82853c4bda806c705fe73af63d770b7f87e3fdd32b34dde755d465ed",
-        "square-bg": "sha256:451cfdf786cc6cb563162035552b088aa76220d8acf22e43fd325c939746a6de",
-        "circle-bg": "sha256:a3813272df11e444240abe3d1039575eb2f7646dff25b8aad69be0638c304bdf"
+        "color": "sha256:fabfe9f2177dda78237f643aa544b1da6c1cabb698f32f9bf09035c4588b0837",
+        "mono": "sha256:0e9e09c6c860c2a78efbda8fbdc70bfc1de5410d0b32cfb6565798cba3f93776",
+        "square-bg": "sha256:f57ae82bc8e8176e84b08ea8669acc32621b01eb902002c19638f11dd3810ddc",
+        "circle-bg": "sha256:3cc90b894ab17ee6ecb60498dd172d884fab02e1346045050e9b64ee9593faf9"
       }
     },
     {
@@ -8078,6 +8080,40 @@
         "mono": "sha256:15c2b649415499eaa5102a725f70a505b7fa272776513c3a80b03a3d238c8002",
         "square-bg": "sha256:92c6af75d1689aae81fe7d4aefba8959d617eb810116b03edf7e41c49b282abe",
         "circle-bg": "sha256:743c43cd8f8a8d5d9fb4d97690ce59e856d68744fe71bb248b28a97da006bcde"
+      }
+    },
+    {
+      "slug": "roboflow",
+      "componentName": "Roboflow",
+      "displayName": "Roboflow",
+      "category": "org",
+      "entityRefs": [
+        "org:roboflow/roboflow"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/roboflow.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md",
+      "lightContrast": 8.42,
+      "darkContrast": 2.36,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/roboflow.svg",
+        "mono": "mono/roboflow.svg",
+        "square-bg": "square-bg/roboflow.svg",
+        "circle-bg": "circle-bg/roboflow.svg"
+      },
+      "digests": {
+        "color": "sha256:53c0a0dee3fefee969101b49e6eecb1674cd98a3a89808de571c317029e4d120",
+        "mono": "sha256:2fe17d91dc263bd49021f3e2daa1e20dd4971910661d44a5829d7cf9fe363f95",
+        "square-bg": "sha256:c5ba3fd0bd39dd0ed130916e2969be485fa4bb742c9158a7c4dbe993699f25c0",
+        "circle-bg": "sha256:6d8a2401c8f2848f2fa78a1602d8e99469988d109f4a1ea79d7ed5e17097e1e0"
       }
     },
     {
