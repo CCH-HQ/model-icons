@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.10",
-  "iconCount": 304,
-  "variantCount": 1216,
+  "packageVersion": "0.1.11",
+  "iconCount": 306,
+  "variantCount": 1224,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 168,
+    "org": 170,
     "provider": 67,
     "subbrand": 32,
     "client": 37
   },
   "contrastStats": {
     "usesCurrentColor": 91,
-    "lowContrastLight": 37,
-    "lowContrastDark": 25
+    "lowContrastLight": 38,
+    "lowContrastDark": 26
   },
   "registryStats": {
-    "modelsIndexed": 3859,
-    "bindingsIndexed": 4012,
-    "exactLookupEntries": 5455,
-    "vendorsIndexed": 784
+    "modelsIndexed": 3945,
+    "bindingsIndexed": 4052,
+    "exactLookupEntries": 5568,
+    "vendorsIndexed": 803
   },
   "icons": [
     {
@@ -175,6 +175,40 @@
         "mono": "sha256:ed6b3f17bd44dc200ddc9c6f46d7a2c2d20768329700dfedf8c7ebfdab19d2e7",
         "square-bg": "sha256:e32bdd9467cd72b37d54e6254a79b7d649fd12a78368f56fcf13a9088b7ab72b",
         "circle-bg": "sha256:a4b1bc40b61cdecaab8d7a8c784075e2b6b5e9588c16d5db0f42f1f40dbbec39"
+      }
+    },
+    {
+      "slug": "agora",
+      "componentName": "Agora",
+      "displayName": "Agora",
+      "category": "org",
+      "entityRefs": [
+        "org:agora/agora"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.42.0/icons/agora.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 2.9,
+      "darkContrast": 6.87,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#0F172A",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/agora.svg",
+        "mono": "mono/agora.svg",
+        "square-bg": "square-bg/agora.svg",
+        "circle-bg": "circle-bg/agora.svg"
+      },
+      "digests": {
+        "color": "sha256:e48d09ee8ffc285a4a9dbc6a54d56dbe5e56dff4fa5e70ccc2cbd7260959a7c3",
+        "mono": "sha256:3501f6c84ae1e3d1262a233ef3ae2b99fe7f6a96a890c23bbe3f22fa9db5d3f5",
+        "square-bg": "sha256:a43e29b09201b5f83a1672ca88f0423f04af858ea4d22ed36538afa6b56e3ebd",
+        "circle-bg": "sha256:2c0eea361777be6e657a5833c66701029438f60432d8a19e0d5eaa34844a61dc"
       }
     },
     {
@@ -10549,6 +10583,40 @@
         "mono": "sha256:d0b0147e78b99c4b2dc9b56888c107a69b91002dc4327c916e8d686ddb8c917c",
         "square-bg": "sha256:7c6e51f9cadc7052abfbd0936cd2e254868f38986495eea2a636c11aa06c232e",
         "circle-bg": "sha256:83ab7e1f66ba54f15da334b011e8e3812e9d7ac724b8875a20069ce13a5bfb27"
+      }
+    },
+    {
+      "slug": "zed-industries",
+      "componentName": "ZedIndustries",
+      "displayName": "Zed Industries",
+      "category": "org",
+      "entityRefs": [
+        "org:zed-industries/zed-industries"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.42.0/icons/zedindustries.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 7.13,
+      "darkContrast": 2.79,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/zed-industries.svg",
+        "mono": "mono/zed-industries.svg",
+        "square-bg": "square-bg/zed-industries.svg",
+        "circle-bg": "circle-bg/zed-industries.svg"
+      },
+      "digests": {
+        "color": "sha256:9f6c15bfe69b8519590799ec48748f5556e8525071500a0aef721f4a122602cd",
+        "mono": "sha256:355d4f3a03416ffc714be307e28f7c88ba352f8998df7547ccba8afd607ac6a8",
+        "square-bg": "sha256:09914d4ee4bb69c3b61b54497cbcafbc74028ef3f7122d6749ca23bce03652ac",
+        "circle-bg": "sha256:fcf2ab8be34dd14cea7cd5771baf5b2e05f608e69ad01e2f8d37b1ebf754d3c1"
       }
     },
     {
