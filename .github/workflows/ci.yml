@@ -56,7 +56,7 @@ jobs:
             }
           ' "${TMP_DIR}"
           node --input-type=module -e '
-            import { matchIconByModel } from "file://" + process.argv[1] + "/node_modules/@cch-hq/model-icons/dist/core/index.mjs";
+            const { matchIconByModel } = await import("file://" + process.argv[1] + "/node_modules/@cch-hq/model-icons/dist/core/index.mjs");
             if (matchIconByModel("gemini-2.5-pro")?.slug !== "gemini") {
               throw new Error("ESM smoke test failed");
             }
