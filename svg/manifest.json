@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.1",
-  "iconCount": 287,
-  "variantCount": 1148,
+  "packageVersion": "0.1.2",
+  "iconCount": 288,
+  "variantCount": 1152,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 144,
+    "org": 145,
     "provider": 73,
     "subbrand": 32,
     "client": 38
   },
   "contrastStats": {
     "usesCurrentColor": 95,
-    "lowContrastLight": 33,
+    "lowContrastLight": 34,
     "lowContrastDark": 17
   },
   "registryStats": {
-    "modelsIndexed": 3018,
-    "bindingsIndexed": 2487,
-    "exactLookupEntries": 4304,
-    "vendorsIndexed": 592
+    "modelsIndexed": 3136,
+    "bindingsIndexed": 2514,
+    "exactLookupEntries": 4440,
+    "vendorsIndexed": 612
   },
   "icons": [
     {
@@ -4692,6 +4692,40 @@
         "mono": "sha256:796c73815ac4ff960bcc80bf597a4a9519f4e34623e4cb193a208aa87c2acbf3",
         "square-bg": "sha256:69cba4f400692da4042cd6aba69818fb9fdbdd02470abb76482c928df506d096",
         "circle-bg": "sha256:6ba42466594f2cd937427e3ad36a09cb9f92aa08e3d43655fedda008dbf8b797"
+      }
+    },
+    {
+      "slug": "kagi",
+      "componentName": "Kagi",
+      "displayName": "Kagi",
+      "category": "org",
+      "entityRefs": [
+        "org:kagi/kagi"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/kagi.svg",
+      "rightsUrl": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/LICENSE.md",
+      "lightContrast": 1.79,
+      "darkContrast": 11.1,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#0B0F17",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/kagi.svg",
+        "mono": "mono/kagi.svg",
+        "square-bg": "square-bg/kagi.svg",
+        "circle-bg": "circle-bg/kagi.svg"
+      },
+      "digests": {
+        "color": "sha256:d0a04d1a0a871a173b93cbeef0b1cf87ee908ad6f0987af43eba1d0dc000aa9f",
+        "mono": "sha256:270641d1a756deefa92dea9d01e3f2dee903b1232d300af6639ba0877b6e74bc",
+        "square-bg": "sha256:c51389552c13daaf1605a8ff0e64334e1516c7250327217f9c5f504b95cd396d",
+        "circle-bg": "sha256:a6080fc1909b33850255afb5fdc5881090dff318c7de68fd0e656edeab92b558"
       }
     },
     {

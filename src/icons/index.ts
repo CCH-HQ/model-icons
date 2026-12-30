@@ -132,6 +132,7 @@ export { InternLM } from "./internlm.js";
 export { IoNet } from "./ionet.js";
 export { Jimeng } from "./jimeng.js";
 export { Jina } from "./jina.js";
+export { Kagi } from "./kagi.js";
 export { Kakao } from "./kakao.js";
 export { KiloCode } from "./kilocode.js";
 export { Kimi } from "./kimi.js";
