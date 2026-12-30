@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.2",
-  "iconCount": 288,
-  "variantCount": 1152,
+  "packageVersion": "0.1.3",
+  "iconCount": 291,
+  "variantCount": 1164,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 145,
+    "org": 148,
     "provider": 73,
     "subbrand": 32,
     "client": 38
   },
   "contrastStats": {
     "usesCurrentColor": 95,
-    "lowContrastLight": 34,
-    "lowContrastDark": 17
+    "lowContrastLight": 35,
+    "lowContrastDark": 19
   },
   "registryStats": {
-    "modelsIndexed": 3136,
-    "bindingsIndexed": 2514,
-    "exactLookupEntries": 4440,
-    "vendorsIndexed": 612
+    "modelsIndexed": 3248,
+    "bindingsIndexed": 2532,
+    "exactLookupEntries": 4553,
+    "vendorsIndexed": 643
   },
   "icons": [
     {
@@ -2418,6 +2418,40 @@
         "mono": "sha256:9e7501df3619ae0701df07cad966d08c8b92feefc73f41a9e8ac5fd60bebc853",
         "square-bg": "sha256:750df24ac8d1e0b2cf54f90be0468c34c8156d537bdfe25eef0a36921008fca4",
         "circle-bg": "sha256:5a50febdac1a6737fbc05d02e4cdd7a1c84a6c7297788e906666ba38a9559a8a"
+      }
+    },
+    {
+      "slug": "datadog",
+      "componentName": "Datadog",
+      "displayName": "Datadog",
+      "category": "org",
+      "entityRefs": [
+        "org:datadog/datadog"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/datadog.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md",
+      "lightContrast": 8.6,
+      "darkContrast": 2.31,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/datadog.svg",
+        "mono": "mono/datadog.svg",
+        "square-bg": "square-bg/datadog.svg",
+        "circle-bg": "circle-bg/datadog.svg"
+      },
+      "digests": {
+        "color": "sha256:ed509665d85a90cf228a040360822aa65207939461fc73341a87a5f0c6a1c3f6",
+        "mono": "sha256:d8a21fd8a4048577f5a093b5a8f9d9c2c5074128aced41ddc5493cb2ec8eedde",
+        "square-bg": "sha256:429580a1019f216f3dbfb5400d02b176f119e1b1a7f52cca99e92cfad1f6a05a",
+        "circle-bg": "sha256:a28a2cf81c228d2a94409bc7ea754b23abaf385d5ff0c1e7573c9d53d4ada51f"
       }
     },
     {
@@ -8746,6 +8780,40 @@
       }
     },
     {
+      "slug": "telegram",
+      "componentName": "Telegram",
+      "displayName": "Telegram",
+      "category": "org",
+      "entityRefs": [
+        "org:telegram/telegram"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/telegram.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md",
+      "lightContrast": 2.77,
+      "darkContrast": 7.19,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#0F172A",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/telegram.svg",
+        "mono": "mono/telegram.svg",
+        "square-bg": "square-bg/telegram.svg",
+        "circle-bg": "circle-bg/telegram.svg"
+      },
+      "digests": {
+        "color": "sha256:6ed895ae3394f285010718e6a20d6e9d57490aa4fedc7dfd2e84a4426f4df376",
+        "mono": "sha256:ccdad103257d8b9965d7373e4709943fae17c81d48aff026fd0b893b34802711",
+        "square-bg": "sha256:9b2069c9394d93e0b5c8957ecac83a4807165046e4144eb3919e2743fbfa955a",
+        "circle-bg": "sha256:bfa8ca84eefef0793c905b2da43ee5d1b3bf94fbbc64bb73afb8ec8bccb9dbcf"
+      }
+    },
+    {
       "slug": "tencent",
       "componentName": "Tencent",
       "displayName": "Tencent",
@@ -9063,6 +9131,40 @@
         "mono": "sha256:b02acb87f9bb1a876d70d1c7527a7e15e8b326bc170962045971bdfda2b135db",
         "square-bg": "sha256:40cd6ecdc610ba3bc57a4dba7e70aa9cdfc4e7729f80b669f2a177782f099dff",
         "circle-bg": "sha256:f9ebfa2a380ae99a5f54204225c890e9d06a1c64fc7ff22675f23072c5fca60d"
+      }
+    },
+    {
+      "slug": "ultralytics",
+      "componentName": "Ultralytics",
+      "displayName": "Ultralytics",
+      "category": "org",
+      "entityRefs": [
+        "org:ultralytics/ultralytics"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/ultralytics.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md",
+      "lightContrast": 14.79,
+      "darkContrast": 1.35,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/ultralytics.svg",
+        "mono": "mono/ultralytics.svg",
+        "square-bg": "square-bg/ultralytics.svg",
+        "circle-bg": "circle-bg/ultralytics.svg"
+      },
+      "digests": {
+        "color": "sha256:eb8976aa1d7991c2a357e7b0a724e18e64b8509c7e46f4f0cf521a19607979eb",
+        "mono": "sha256:bde097d7bcff121b7208dac8b20ce10a6b300928e850294e03344875a8b2db34",
+        "square-bg": "sha256:f411a337455fd972beccee0ae587b2f25b978fdb4066ff64dc4a4f9cbb978d7a",
+        "circle-bg": "sha256:be2d4bbe473eab11d50bc6d0b38e928ded312efd33086183800f468977b5edb1"
       }
     },
     {
