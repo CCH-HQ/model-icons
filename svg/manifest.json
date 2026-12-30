@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.7",
-  "iconCount": 297,
-  "variantCount": 1188,
+  "packageVersion": "0.1.8",
+  "iconCount": 301,
+  "variantCount": 1204,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 156,
+    "org": 160,
     "provider": 72,
     "subbrand": 32,
     "client": 37
   },
   "contrastStats": {
     "usesCurrentColor": 94,
-    "lowContrastLight": 35,
+    "lowContrastLight": 36,
     "lowContrastDark": 23
   },
   "registryStats": {
-    "modelsIndexed": 3500,
-    "bindingsIndexed": 3423,
-    "exactLookupEntries": 4974,
-    "vendorsIndexed": 683
+    "modelsIndexed": 3777,
+    "bindingsIndexed": 3463,
+    "exactLookupEntries": 5266,
+    "vendorsIndexed": 755
   },
   "icons": [
     {
@@ -5882,6 +5882,40 @@
       }
     },
     {
+      "slug": "mediatek-research",
+      "componentName": "MediatekResearch",
+      "displayName": "MediaTek Research",
+      "category": "org",
+      "entityRefs": [
+        "org:mediatek-research/mediatek-research"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/mediatek.svg",
+      "rightsUrl": "https://www.mediatek.com/terms-of-use",
+      "lightContrast": 2.37,
+      "darkContrast": 8.38,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#111827",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/mediatek-research.svg",
+        "mono": "mono/mediatek-research.svg",
+        "square-bg": "square-bg/mediatek-research.svg",
+        "circle-bg": "circle-bg/mediatek-research.svg"
+      },
+      "digests": {
+        "color": "sha256:bc61aa819b5fa4b53edce7e7c2805f94bbff1f093e313b9f309a809f1aa9a918",
+        "mono": "sha256:4ee2a395918ed6a29083f35589d091f20d4b1d79424793009ca36ef4537e0909",
+        "square-bg": "sha256:92f6415f448a67dda986bdc658f4a94257a18e4d0f9b725d155e62f65ab70a13",
+        "circle-bg": "sha256:ef7fa69e07018d2f0e8576e379a81a76be09554fceea121c7469375f19b7269f"
+      }
+    },
+    {
       "slug": "meituan",
       "componentName": "Meituan",
       "displayName": "Meituan LongCat",
@@ -7531,6 +7565,40 @@
       }
     },
     {
+      "slug": "planet-labs",
+      "componentName": "PlanetLabs",
+      "displayName": "Planet Labs",
+      "category": "org",
+      "entityRefs": [
+        "org:planet-labs/planet-labs"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/planet.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 3.25,
+      "darkContrast": 6.12,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/planet-labs.svg",
+        "mono": "mono/planet-labs.svg",
+        "square-bg": "square-bg/planet-labs.svg",
+        "circle-bg": "circle-bg/planet-labs.svg"
+      },
+      "digests": {
+        "color": "sha256:45a164d5b9e01c532a48c2eb648fddf25c019ada13256acb96c5fbaa1831da0a",
+        "mono": "sha256:23cf20d6ed9ce27dca8253eee7d6877e8d2c1d5e865353ae5b16b9d461fec78e",
+        "square-bg": "sha256:c3bd1fc751f83915cb27fe8ae4895bf683bcfca3878476c91b7438315e80075e",
+        "circle-bg": "sha256:fb6306909bd74c1c02035bdc6615a49e036117a7cb76c425a558fa9ca2ea2932"
+      }
+    },
+    {
       "slug": "poe",
       "componentName": "Poe",
       "displayName": "Poe",
@@ -7766,6 +7834,40 @@
       }
     },
     {
+      "slug": "qodo",
+      "componentName": "Qodo",
+      "displayName": "Qodo",
+      "category": "org",
+      "entityRefs": [
+        "org:qodo/qodo"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/qodo.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 4.06,
+      "darkContrast": 4.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/qodo.svg",
+        "mono": "mono/qodo.svg",
+        "square-bg": "square-bg/qodo.svg",
+        "circle-bg": "circle-bg/qodo.svg"
+      },
+      "digests": {
+        "color": "sha256:dd4c7c10300383921816a532b28352949440f53dc27a0016c3e656cc3ec8a7d4",
+        "mono": "sha256:c8f7b713551ab212216622d026abce491cb51a61bd69f1287ee8f027a38e2570",
+        "square-bg": "sha256:d89c52525129045c42570013fff3925c80cf4a0c121f02ca308c1738f374ed53",
+        "circle-bg": "sha256:db8e91ec2f91437037e3114478a0b1f03d9cd351aceb53d1567620923e5ebb97"
+      }
+    },
+    {
       "slug": "qwen",
       "componentName": "Qwen",
       "displayName": "Qwen",
@@ -7878,6 +7980,40 @@
         "mono": "sha256:aadc208b1e36e5e11cef165d19d7ac67888e8cd3384fd5e25a770394a7efce6a",
         "square-bg": "sha256:d636f76507e97b59f8db0a7a217ec457fbfbae3899b8074b6bcf932b67b8ecff",
         "circle-bg": "sha256:44002da13003bebe1e1bbe85073d47b3ad489079d4f899e7327b74aafdce756b"
+      }
+    },
+    {
+      "slug": "redis",
+      "componentName": "Redis",
+      "displayName": "Redis",
+      "category": "org",
+      "entityRefs": [
+        "org:redis/redis"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/redis.svg",
+      "rightsUrl": "https://redis.io/legal/",
+      "lightContrast": 3.42,
+      "darkContrast": 5.81,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#141A23",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/redis.svg",
+        "mono": "mono/redis.svg",
+        "square-bg": "square-bg/redis.svg",
+        "circle-bg": "circle-bg/redis.svg"
+      },
+      "digests": {
+        "color": "sha256:f5f696dd7e0a05a78bf4080d93edd286ae22d7a8c4440218f4012766901ccd26",
+        "mono": "sha256:7219c1eeb9fdd48a58f52ebb62c54f857c5096ed72771c4324b6dc8e3daba12e",
+        "square-bg": "sha256:9bd5d2920960588060782bd4a8fb13b16e9864d390499f1a38c2eae204d1198a",
+        "circle-bg": "sha256:86f57e9e7e7a1d5d5fd71117c58bdbc8f5eeb8d097d5d36bd48d6a39a1da81a3"
       }
     },
     {
