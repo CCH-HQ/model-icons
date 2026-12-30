@@ -75,3 +75,57 @@ jobs:
               --title "${GITHUB_REF_NAME}" \
               --generate-notes
           fi
+
+      - name: Trigger official website icon & catalog refresh
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          WEBSITE_REFRESH_TOKEN: ${{ secrets.WEBSITE_REFRESH_TOKEN }}
+          TAG_NAME: ${{ github.ref_name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "${WEBSITE_REFRESH_TOKEN}" ]; then
+            echo "::warning::Secret WEBSITE_REFRESH_TOKEN is not configured; skipped triggering CCH-HQ/cchp-official-website pricing-refresh.yml. Configure a Fine-grained PAT with 'Actions: Read and write' on CCH-HQ/cchp-official-website."
+            {
+              echo "## Official Website Refresh Skipped (Missing Secret)"
+              echo ""
+              echo "- Configure repository secret \`WEBSITE_REFRESH_TOKEN\` (Fine-grained PAT with \`Actions: Read and write\` on \`CCH-HQ/cchp-official-website\`) to automatically refresh website icons after \`@cch-hq/model-icons\` publishes."
+            } >> "${GITHUB_STEP_SUMMARY}"
+            exit 0
+          fi
+
+          PKG_VERSION="${TAG_NAME#v}"
+          for attempt in 1 2 3 4 5 6; do
+            PUBLISHED_VER="$(npm view "@cch-hq/model-icons@${PKG_VERSION}" version 2>/dev/null || true)"
+            if [ "${PUBLISHED_VER}" = "${PKG_VERSION}" ]; then
+              echo "Confirmed @cch-hq/model-icons@${PKG_VERSION} is visible on npm registry."
+              break
+            fi
+            if [ "${attempt}" -lt 6 ]; then
+              echo "Waiting for @cch-hq/model-icons@${PKG_VERSION} on npm (attempt ${attempt}/6)..."
+              sleep 5
+            fi
+          done
+
+          for attempt in 1 2; do
+            if GH_TOKEN="${WEBSITE_REFRESH_TOKEN}" gh api \
+              --method POST \
+              "repos/CCH-HQ/cchp-official-website/actions/workflows/pricing-refresh.yml/dispatches" \
+              -f ref=main \
+              -f "inputs[source]=model-icons-release"; then
+              {
+                echo "## Triggered Official Website Refresh"
+                echo ""
+                echo "- **Target**: \`CCH-HQ/cchp-official-website\` (\`pricing-refresh.yml\` on \`main\`)"
+                echo "- **Source**: \`model-icons-release\` (\`@cch-hq/model-icons@${PKG_VERSION}\`)"
+              } >> "${GITHUB_STEP_SUMMARY}"
+              exit 0
+            fi
+            if [ "${attempt}" -lt 2 ]; then
+              echo "Website dispatch attempt ${attempt} failed; retrying in 5s..." >&2
+              sleep 5
+            fi
+          done
+
+          echo "::error::Failed to trigger CCH-HQ/cchp-official-website pricing-refresh.yml after 2 attempts. Verify WEBSITE_REFRESH_TOKEN has 'Actions: Read and write' on CCH-HQ/cchp-official-website."
+          exit 1
