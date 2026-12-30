@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.20",
-  "iconCount": 391,
-  "variantCount": 1564,
+  "packageVersion": "0.1.21",
+  "iconCount": 392,
+  "variantCount": 1568,
   "variants": [
     "color",
     "mono",
@@ -11,7 +11,7 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 197,
+    "org": 198,
     "provider": 126,
     "subbrand": 32,
     "client": 36
@@ -22,10 +22,10 @@
     "lowContrastDark": 41
   },
   "registryStats": {
-    "modelsIndexed": 4457,
-    "bindingsIndexed": 4464,
-    "exactLookupEntries": 6110,
-    "vendorsIndexed": 1019
+    "modelsIndexed": 4562,
+    "bindingsIndexed": 4476,
+    "exactLookupEntries": 6227,
+    "vendorsIndexed": 1039
   },
   "icons": [
     {
@@ -1617,6 +1617,40 @@
         "mono": "sha256:1eb0dfa9736c78a3a0e45edbe5862f45b4f4a9ff454ce6388ad0ac508fd9b34d",
         "square-bg": "sha256:95930d445054e58d313811505c51fba404642c5dad6968cfda26f0d05332199a",
         "circle-bg": "sha256:8d20376979fc029fd0310bab7184ccf70768178a13949a92a22fab0689632a8a"
+      }
+    },
+    {
+      "slug": "bandlab",
+      "componentName": "Bandlab",
+      "displayName": "BandLab",
+      "category": "org",
+      "entityRefs": [
+        "org:bandlab/bandlab"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.42.0/icons/bandlab.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 4.11,
+      "darkContrast": 4.84,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/bandlab.svg",
+        "mono": "mono/bandlab.svg",
+        "square-bg": "square-bg/bandlab.svg",
+        "circle-bg": "circle-bg/bandlab.svg"
+      },
+      "digests": {
+        "color": "sha256:5eb23f7892cd49044d0daa73828eae3006c868921fef265165c0e8dd3a66621a",
+        "mono": "sha256:90f71744d95ae4a420a09e942c13faefbcb92224c14029481e7a06cb16f91ad3",
+        "square-bg": "sha256:2559d3ce1335ef33f2acf937b33525ff850c39f32d7d09c7be8e6cb015b1fbcb",
+        "circle-bg": "sha256:26973dfaa5ace5f8479ff80a65ba82ee5315d0b533b6f5a31ea80a5067f60642"
       }
     },
     {

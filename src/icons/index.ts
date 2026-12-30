@@ -43,6 +43,7 @@ export { Baichuan } from "./baichuan.js";
 export { Baidu } from "./baidu.js";
 export { BaiduCloud } from "./baiducloud.js";
 export { Bailian } from "./bailian.js";
+export { Bandlab } from "./bandlab.js";
 export { Baseten } from "./baseten.js";
 export { Bedrock } from "./bedrock.js";
 export { Bfl } from "./bfl.js";
