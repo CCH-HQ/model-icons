@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.4",
-  "iconCount": 291,
-  "variantCount": 1164,
+  "packageVersion": "0.1.5",
+  "iconCount": 294,
+  "variantCount": 1176,
   "variants": [
     "color",
     "mono",
@@ -11,7 +11,7 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 149,
+    "org": 152,
     "provider": 72,
     "subbrand": 32,
     "client": 38
@@ -22,9 +22,9 @@
     "lowContrastDark": 20
   },
   "registryStats": {
-    "modelsIndexed": 3248,
-    "bindingsIndexed": 3360,
-    "exactLookupEntries": 4704,
+    "modelsIndexed": 3268,
+    "bindingsIndexed": 3373,
+    "exactLookupEntries": 4726,
     "vendorsIndexed": 645
   },
   "icons": [
@@ -1876,6 +1876,40 @@
       }
     },
     {
+      "slug": "codeforces",
+      "componentName": "Codeforces",
+      "displayName": "Codeforces",
+      "category": "org",
+      "entityRefs": [
+        "org:codeforces/codeforces"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/codeforces.svg",
+      "rightsUrl": "https://codeforces.com/",
+      "lightContrast": 3.78,
+      "darkContrast": 5.26,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#0B0F17",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/codeforces.svg",
+        "mono": "mono/codeforces.svg",
+        "square-bg": "square-bg/codeforces.svg",
+        "circle-bg": "circle-bg/codeforces.svg"
+      },
+      "digests": {
+        "color": "sha256:5a1f3ab96242793bfa1ac06c011326b19ee26dfdfe5fbe10c004198715d829d6",
+        "mono": "sha256:65df6ab1d970b2fcfa07920e0717684c63d16d44b1f32b0304c1d34b60d9e6e0",
+        "square-bg": "sha256:7ed4f3b64f9b0e99a3058321a69dd638e3cc6a3d4704f3e3169cefa6c5730a8a",
+        "circle-bg": "sha256:9177e729df6d91c7c9ebeb810c62673239225c363d988ddad92a38f1c9835cc5"
+      }
+    },
+    {
       "slug": "codegeex",
       "componentName": "CodeGeeX",
       "displayName": "CodeGeeX",
@@ -2143,6 +2177,40 @@
         "mono": "sha256:9c5029cce8cf76ee51a2e67bad8be48eb8627011b432f90d29b55bf445e7a73b",
         "square-bg": "sha256:7cb0a3e7ca6bee15cb68b853b8f1f5ed604eff75a6951ab3299b669963a8c547",
         "circle-bg": "sha256:45e372f086e636838a91242cff91dbf6a9bc49f057a2caec94a400366754de9b"
+      }
+    },
+    {
+      "slug": "comma-ai",
+      "componentName": "CommaAi",
+      "displayName": "comma.ai",
+      "category": "org",
+      "entityRefs": [
+        "org:comma-ai/comma-ai"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/comma.svg",
+      "rightsUrl": "https://comma.ai/",
+      "lightContrast": 3.37,
+      "darkContrast": 5.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#0B0F17",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/comma-ai.svg",
+        "mono": "mono/comma-ai.svg",
+        "square-bg": "square-bg/comma-ai.svg",
+        "circle-bg": "circle-bg/comma-ai.svg"
+      },
+      "digests": {
+        "color": "sha256:a49cb8ae62f152ca0c341bbf6f162d5a0573110a0571d80fcbe15866b6e8306e",
+        "mono": "sha256:3cbcd4f5a1836941b601185e97828d007889a54d50a7431b6e7f05c79934b68d",
+        "square-bg": "sha256:99e4320e3db9fecc75d28227667a28ff9890d0c8c5769e294205801d1656822a",
+        "circle-bg": "sha256:9e3ad64d7e09828a18be94b2f12479a9fb7f21829dce30592232cfa49ccd69f5"
       }
     },
     {
@@ -7358,6 +7426,40 @@
         "mono": "sha256:3fede59f28f1ea60256ba04e46e79a002e083e03fc79e4814e4685c301bf18a3",
         "square-bg": "sha256:46b6e004bdf768500e0109674c865826cb1ad2c65a9ed911fc270074929c8c06",
         "circle-bg": "sha256:3526166d8571e46f32dc374c9decb628b3b66f6f3001bbb9b46a42610e5ae85b"
+      }
+    },
+    {
+      "slug": "pipecat-ai",
+      "componentName": "PipecatAi",
+      "displayName": "Pipecat AI",
+      "category": "org",
+      "entityRefs": [
+        "org:pipecat-ai/pipecat-ai"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/pipecat.svg",
+      "rightsUrl": "https://www.pipecat.ai/",
+      "lightContrast": 3.68,
+      "darkContrast": 5.41,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#0B0F17",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/pipecat-ai.svg",
+        "mono": "mono/pipecat-ai.svg",
+        "square-bg": "square-bg/pipecat-ai.svg",
+        "circle-bg": "circle-bg/pipecat-ai.svg"
+      },
+      "digests": {
+        "color": "sha256:051fcddabc35c588896776e4b7c92146b8adcab2196b6df0f890eca21e427c47",
+        "mono": "sha256:4da66003b28e15f79fd51ed2f061da9684a4877328cf31b815695082269501ad",
+        "square-bg": "sha256:04abd0ef60464729e6e46bddab0e630675c55c554560fa1224cf26c67b86189f",
+        "circle-bg": "sha256:aa10cd55758f5dd473991b6f4c0d059d7cb1b929ef889da225bd7eb80dc87155"
       }
     },
     {
