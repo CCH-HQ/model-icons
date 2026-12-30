@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.9",
-  "iconCount": 301,
-  "variantCount": 1204,
+  "packageVersion": "0.1.10",
+  "iconCount": 304,
+  "variantCount": 1216,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 165,
+    "org": 168,
     "provider": 67,
     "subbrand": 32,
     "client": 37
   },
   "contrastStats": {
     "usesCurrentColor": 91,
-    "lowContrastLight": 36,
-    "lowContrastDark": 24
+    "lowContrastLight": 37,
+    "lowContrastDark": 25
   },
   "registryStats": {
-    "modelsIndexed": 3779,
-    "bindingsIndexed": 3998,
-    "exactLookupEntries": 5371,
-    "vendorsIndexed": 764
+    "modelsIndexed": 3859,
+    "bindingsIndexed": 4012,
+    "exactLookupEntries": 5455,
+    "vendorsIndexed": 784
   },
   "icons": [
     {
@@ -2972,6 +2972,40 @@
         "mono": "sha256:6fe7738e9fd78562a1cc50e8d40cbe53277ce769168d44959e0546bfaf64b636",
         "square-bg": "sha256:11899ebb59614f714394298eca88069342704b37973b7f746b068499dc554990",
         "circle-bg": "sha256:4f64af927fb480b6e6048b69236cf6ec2776d5ceca78c6df45ff3a3d882581cb"
+      }
+    },
+    {
+      "slug": "edge-impulse",
+      "componentName": "EdgeImpulse",
+      "displayName": "Edge Impulse",
+      "category": "org",
+      "entityRefs": [
+        "org:edge-impulse/edge-impulse"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/edgeimpulse.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 7.33,
+      "darkContrast": 2.72,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/edge-impulse.svg",
+        "mono": "mono/edge-impulse.svg",
+        "square-bg": "square-bg/edge-impulse.svg",
+        "circle-bg": "circle-bg/edge-impulse.svg"
+      },
+      "digests": {
+        "color": "sha256:f0365609d6af29026a3a41723b4f8486244d378b840ef89bccd2f01239afba86",
+        "mono": "sha256:1dac7c14d281d073923c70c909e0932dd66229ce775714925d1c87d05b303269",
+        "square-bg": "sha256:9c145fce03ff32a438f8aa3ed20d8d5b4e2ab9682549f47a69aeddf28be9f799",
+        "circle-bg": "sha256:f825048dd0661dc8b84329937c2b0353718e48120aaec7149012eafabba93127"
       }
     },
     {
@@ -7231,6 +7265,40 @@
       }
     },
     {
+      "slug": "orange",
+      "componentName": "Orange",
+      "displayName": "Orange",
+      "category": "org",
+      "entityRefs": [
+        "org:orange/orange"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/orange.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 2.63,
+      "darkContrast": 7.57,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#0B0F17",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/orange.svg",
+        "mono": "mono/orange.svg",
+        "square-bg": "square-bg/orange.svg",
+        "circle-bg": "circle-bg/orange.svg"
+      },
+      "digests": {
+        "color": "sha256:33f867c791e170fe95faf2c88fa421285050fd62c68e5035e292688eecfb66ee",
+        "mono": "sha256:632735be68e0495d1a33b7ee417ca2d63735e7fbdfeb5295dbd4725563259429",
+        "square-bg": "sha256:3637c54f9e91c96d0b9f418f121830994e6798d09e0a52c39414798f26b6b7a2",
+        "circle-bg": "sha256:55b02424cbcda290300fc114471653c576f199e789ce6b7ff9f543dd7eda79c6"
+      }
+    },
+    {
       "slug": "ovhcloud",
       "componentName": "OVHcloud",
       "displayName": "OVHcloud",
@@ -8568,6 +8636,40 @@
         "mono": "sha256:d8fe0136b738823351a6ccadaf639b64c4b89998588c010348c1c80fff11647b",
         "square-bg": "sha256:8f0fa930cea63d9021fcaab730e2b47b2fe7a9867dd2445dbd0e376042e7b992",
         "circle-bg": "sha256:5e1bf7c04856e56229724e842c19a692c397ba573fcbabebbea5c79408134f2c"
+      }
+    },
+    {
+      "slug": "siemens",
+      "componentName": "Siemens",
+      "displayName": "Siemens",
+      "category": "org",
+      "entityRefs": [
+        "org:siemens/siemens"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/siemens.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 3.49,
+      "darkContrast": 5.7,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/siemens.svg",
+        "mono": "mono/siemens.svg",
+        "square-bg": "square-bg/siemens.svg",
+        "circle-bg": "circle-bg/siemens.svg"
+      },
+      "digests": {
+        "color": "sha256:4bba3946ccd379daec7a2468f7b6b968e3a7b6971fa44da5a55f984d17dc6382",
+        "mono": "sha256:93ba7e2555851943168113172a55660daba5cbcfb01a3468f3cf8a70a7145076",
+        "square-bg": "sha256:809f8a89bca581312bef1cc1de5c528b4e9b47428d70193d4342ee7c070d05d5",
+        "circle-bg": "sha256:5547b3dc65d1eac4ad66f049f217cc8705308137a2e5cd29c54ddcb70878a8d0"
       }
     },
     {
