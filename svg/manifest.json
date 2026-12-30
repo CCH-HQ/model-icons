@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.5",
-  "iconCount": 294,
-  "variantCount": 1176,
+  "packageVersion": "0.1.6",
+  "iconCount": 296,
+  "variantCount": 1184,
   "variants": [
     "color",
     "mono",
@@ -11,7 +11,7 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 152,
+    "org": 154,
     "provider": 72,
     "subbrand": 32,
     "client": 38
@@ -19,13 +19,13 @@
   "contrastStats": {
     "usesCurrentColor": 94,
     "lowContrastLight": 35,
-    "lowContrastDark": 20
+    "lowContrastDark": 22
   },
   "registryStats": {
-    "modelsIndexed": 3268,
-    "bindingsIndexed": 3373,
-    "exactLookupEntries": 4726,
-    "vendorsIndexed": 645
+    "modelsIndexed": 3384,
+    "bindingsIndexed": 3411,
+    "exactLookupEntries": 4850,
+    "vendorsIndexed": 663
   },
   "icons": [
     {
@@ -7085,6 +7085,40 @@
       }
     },
     {
+      "slug": "oppo",
+      "componentName": "Oppo",
+      "displayName": "OPPO",
+      "category": "org",
+      "entityRefs": [
+        "org:oppo/oppo"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/oppo.svg",
+      "rightsUrl": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/LICENSE.md",
+      "lightContrast": 6.65,
+      "darkContrast": 2.99,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/oppo.svg",
+        "mono": "mono/oppo.svg",
+        "square-bg": "square-bg/oppo.svg",
+        "circle-bg": "circle-bg/oppo.svg"
+      },
+      "digests": {
+        "color": "sha256:25b373aaaa1f0289ffe5d7d2be7e86ced16d2eee8729385021fe6a725d8ca7b0",
+        "mono": "sha256:57d25697da274d29c726c19cb8e5e3f999de8aa74454a8d7d71aa8f5044192d0",
+        "square-bg": "sha256:768dca942cf95a317c0a116342c8299eaa5c9b4f2905a97dac553c41ec66bd7a",
+        "circle-bg": "sha256:ade091448089d3f836cde13655be34cc6e04c69c8ce8dd3494da32e77afe61df"
+      }
+    },
+    {
       "slug": "oracle",
       "componentName": "Oracle",
       "displayName": "Oracle",
@@ -9587,6 +9621,40 @@
         "mono": "sha256:c277968b88e728c867958d5f684deaf01704788ac924cb1c6254c9fecb3c3fae",
         "square-bg": "sha256:9fa4a40c3e8fdcfcfc1e94ade7fc00699773aa4a989b1e9cc8cbe0c93b21d1ef",
         "circle-bg": "sha256:3da7658bcc3da438de0526e86a06050660a4f78fbcfeaf766048f129f770d054"
+      }
+    },
+    {
+      "slug": "viggle",
+      "componentName": "Viggle",
+      "displayName": "Viggle",
+      "category": "org",
+      "entityRefs": [
+        "org:viggle/viggle"
+      ],
+      "aliases": [],
+      "license": "MIT",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/viggle.svg",
+      "rightsUrl": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/LICENSE",
+      "lightContrast": 17.74,
+      "darkContrast": 1.12,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/viggle.svg",
+        "mono": "mono/viggle.svg",
+        "square-bg": "square-bg/viggle.svg",
+        "circle-bg": "circle-bg/viggle.svg"
+      },
+      "digests": {
+        "color": "sha256:8b8ffc0901bbc9a01dc2a793075075e6e0f53539cb68ece1fc1199a5f9d3726f",
+        "mono": "sha256:9d8aee6a8964e80f24a72cd925059df8f2447036fe5350163e7830f5b70f486b",
+        "square-bg": "sha256:6fc7af100809d35abab22128c4b032e7e6d0199a20ab7838f3a496f16e944fd3",
+        "circle-bg": "sha256:b08164179908146f41e66c7fc5792d6091e56ceeacfc386f4aede88f30d13819"
       }
     },
     {
