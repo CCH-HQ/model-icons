@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.8",
+  "packageVersion": "0.1.9",
   "iconCount": 301,
   "variantCount": 1204,
   "variants": [
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 160,
-    "provider": 72,
+    "org": 165,
+    "provider": 67,
     "subbrand": 32,
     "client": 37
   },
   "contrastStats": {
-    "usesCurrentColor": 94,
+    "usesCurrentColor": 91,
     "lowContrastLight": 36,
-    "lowContrastDark": 23
+    "lowContrastDark": 24
   },
   "registryStats": {
-    "modelsIndexed": 3777,
-    "bindingsIndexed": 3463,
-    "exactLookupEntries": 5266,
-    "vendorsIndexed": 755
+    "modelsIndexed": 3779,
+    "bindingsIndexed": 3998,
+    "exactLookupEntries": 5371,
+    "vendorsIndexed": 764
   },
   "icons": [
     {
@@ -1671,17 +1671,19 @@
       "slug": "chutes",
       "componentName": "Chutes",
       "displayName": "Chutes",
-      "category": "provider",
-      "entityRefs": [],
+      "category": "org",
+      "entityRefs": [
+        "org:chutes/chutes"
+      ],
       "aliases": [],
       "license": "MIT",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/chutes.svg",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/chutes.svg",
       "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
-      "lightContrast": null,
-      "darkContrast": null,
-      "usesCurrentColor": true,
+      "lightContrast": 5.17,
+      "darkContrast": 3.85,
+      "usesCurrentColor": false,
       "lowContrastLight": false,
       "lowContrastDark": false,
       "tileBackground": "#FFFFFF",
@@ -1693,10 +1695,10 @@
         "circle-bg": "circle-bg/chutes.svg"
       },
       "digests": {
-        "color": "sha256:9ba241eb23e7cce4edda029b54924b18fdbc633878fea34eea2ecaf55cad1638",
-        "mono": "sha256:957ac492a960eb698af8eecda49e64ec75970253428a89e6e4b8ea62f5a59e57",
-        "square-bg": "sha256:df413f74616f3423161a36e44ab198299788e77f93c776241d03f53676d4abe1",
-        "circle-bg": "sha256:81db37c6523bb0a346a04baa2980d9e48d84c23220ad4fee275625c7ff9cd938"
+        "color": "sha256:f0d825d61d124205ced348019ce62bef18bf688ecadbafd4bf123c97d36823d6",
+        "mono": "sha256:df2da3497e1466e37e220a6ea35d48f3f52d1ddf50a41f6efabe8c4fa5398444",
+        "square-bg": "sha256:9628b93bdeac755fd60236bf8ea57673109a114bc5696ad8fd333a0c41a71636",
+        "circle-bg": "sha256:cbb2d9a191188be00f14e925f5fc83f871861886b62208dd87945e33a5c6f78e"
       }
     },
     {
@@ -2836,19 +2838,21 @@
       "slug": "digitalocean",
       "componentName": "DigitalOcean",
       "displayName": "DigitalOcean",
-      "category": "provider",
-      "entityRefs": [],
+      "category": "org",
+      "entityRefs": [
+        "org:digitalocean/digitalocean"
+      ],
       "aliases": [
         "digital-ocean"
       ],
-      "license": "MIT",
+      "license": "CC0-1.0",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/digitalocean.svg",
-      "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
-      "lightContrast": null,
-      "darkContrast": null,
-      "usesCurrentColor": true,
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/digitalocean.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md",
+      "lightContrast": 3.8,
+      "darkContrast": 5.24,
+      "usesCurrentColor": false,
       "lowContrastLight": false,
       "lowContrastDark": false,
       "tileBackground": "#FFFFFF",
@@ -2860,10 +2864,10 @@
         "circle-bg": "circle-bg/digitalocean.svg"
       },
       "digests": {
-        "color": "sha256:155ff65449938ec8b1f537a159e0608e583227bba82a2faf3b1397e09c072a02",
-        "mono": "sha256:66b6cd1ec431d36f34f7f9ac4c070684a0c6391cea804adcb388e68d62951ad5",
-        "square-bg": "sha256:abcc0ea9aa9cf9190ae415d5eacad7768663438c507d938005e1a76ae54444ae",
-        "circle-bg": "sha256:195f590034a56853b98f653a23d7815a0798a049498a09a7274eb5f9152902d2"
+        "color": "sha256:881b2eee2557d4eb9402fc682555b9d5d42d5d21f1d41b6be0c09f020f002e65",
+        "mono": "sha256:beb2839de67ab59619f7858a94542d032aef8bcedf8e0cb0ae2385d4140fe8d6",
+        "square-bg": "sha256:df1c80f088abb0eaa9a6d9171bd7c048781a2f78f637fad8f199ae8a4ecdc546",
+        "circle-bg": "sha256:07d065256dc4dd03f65ed59506101e05fe84354ffeb02c7774e1be28398df81f"
       }
     },
     {
@@ -3181,22 +3185,24 @@
       "slug": "featherless",
       "componentName": "Featherless",
       "displayName": "Featherless AI",
-      "category": "provider",
-      "entityRefs": [],
+      "category": "org",
+      "entityRefs": [
+        "org:featherless/featherless"
+      ],
       "aliases": [
         "featherless-ai"
       ],
       "license": "MIT",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/featherless-color.svg",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/featherless-color.svg",
       "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
       "lightContrast": 1.28,
       "darkContrast": 15.49,
       "usesCurrentColor": false,
       "lowContrastLight": true,
       "lowContrastDark": false,
-      "tileBackground": "#0B0F17",
+      "tileBackground": "#111827",
       "tileForegroundHint": "light",
       "files": {
         "color": "color/featherless.svg",
@@ -3207,8 +3213,8 @@
       "digests": {
         "color": "sha256:c195e2c5c128832bf89ee5d9b25b4db516757f12c8bf0459d46c9cf994224020",
         "mono": "sha256:99416703ad6241b6118289533735339f81cc28fede035742c43ac1c90fd4867b",
-        "square-bg": "sha256:15613755292523ff58d359d9f68cca9c11ca3e8d930dbf72e752e34fe0250da1",
-        "circle-bg": "sha256:a940a6196309485f9c01d2d48bec917da9908e021087a732744913615af821bf"
+        "square-bg": "sha256:8a2bf5449aa5747ab8c25f77d2016c1e2c14c5779c9cff72d7c7e1b184f685ae",
+        "circle-bg": "sha256:f628c876efb34dfcca91657e5b98c2122635e1d854a4bf64ac11d8c29096923d"
       }
     },
     {
@@ -7602,13 +7608,15 @@
       "slug": "poe",
       "componentName": "Poe",
       "displayName": "Poe",
-      "category": "provider",
-      "entityRefs": [],
+      "category": "org",
+      "entityRefs": [
+        "org:poe/poe"
+      ],
       "aliases": [],
       "license": "MIT",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/poe-color.svg",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/poe-color.svg",
       "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
       "lightContrast": 4.01,
       "darkContrast": 7.63,
@@ -7624,10 +7632,10 @@
         "circle-bg": "circle-bg/poe.svg"
       },
       "digests": {
-        "color": "sha256:0bbe6fd2cdea170bd2635e07f2c73bf2951654d1ef61eb64238f42fc3d07f064",
-        "mono": "sha256:ffeb458b3064998c275e98a7578f9e0d5a9f09c68b461e75f724e64dc14bc676",
-        "square-bg": "sha256:d2f0e750aa1dd96528f7849897eaa2c045a860e4461b7bb326b623f9f14910d3",
-        "circle-bg": "sha256:41c4286a1ecaccc8b68d7eb42e3b8c674bdd5fa2c6d2a693fea317b7626a2a3e"
+        "color": "sha256:845295b863a98a7312a82ada966e175ca1e16747983a093d75271fb15b828009",
+        "mono": "sha256:464ac49d531ec46d3a84aaa727df294936f7e0a676f121e125aaac90a02a6045",
+        "square-bg": "sha256:bba6173acd66aad63ec0791e37ce74a0c790d84d27eb644b62cfd7dc2086056c",
+        "circle-bg": "sha256:3cb2bac7278f0a15a7d7bc6ebdcdf89303ce648545b95b9a3b8ff3fe0108c5b4"
       }
     },
     {
@@ -10445,19 +10453,21 @@
       "slug": "zenmux",
       "componentName": "ZenMux",
       "displayName": "ZenMux",
-      "category": "provider",
-      "entityRefs": [],
+      "category": "org",
+      "entityRefs": [
+        "org:zenmux/zenmux"
+      ],
       "aliases": [],
       "license": "MIT",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/zenmux.svg",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/zenmux.svg",
       "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
-      "lightContrast": null,
-      "darkContrast": null,
-      "usesCurrentColor": true,
+      "lightContrast": 17.74,
+      "darkContrast": 1.12,
+      "usesCurrentColor": false,
       "lowContrastLight": false,
-      "lowContrastDark": false,
+      "lowContrastDark": true,
       "tileBackground": "#FFFFFF",
       "tileForegroundHint": "dark",
       "files": {
@@ -10467,8 +10477,8 @@
         "circle-bg": "circle-bg/zenmux.svg"
       },
       "digests": {
-        "color": "sha256:7368c6ce2d603e73da2279c3f23a68d24d2e12d16d97e6b5381a01a50eb639c8",
-        "mono": "sha256:57a72a8c01d5956ef18956aa138710637791d069d23ea2069ea9273af174a3e2",
+        "color": "sha256:3d405db7f655c6e2011aae84f99d39506277b6b16d9b381b5e5cd644624a4d84",
+        "mono": "sha256:6f407e35cc46377ecce3662eb33ea4bb46ff8cd403a6791da08b82d282e9089c",
         "square-bg": "sha256:c70a22038c757146e1700d892f989c7547fcdcbece0b3d52873eb39d40332a74",
         "circle-bg": "sha256:b60497171ca1653f16c208068f5efb66172d775e8ccda1003c5611eb43b48c9a"
       }
