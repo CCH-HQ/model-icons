@@ -198,6 +198,7 @@ export { NousResearch } from "./nousresearch.js";
 export { Nova } from "./nova.js";
 export { NovelAI } from "./novelai.js";
 export { Novita } from "./novita.js";
+export { Nubank } from "./nubank.js";
 export { Nvidia } from "./nvidia.js";
 export { Ollama } from "./ollama.js";
 export { OpenAI } from "./openai.js";

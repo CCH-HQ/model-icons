@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.14",
-  "iconCount": 316,
-  "variantCount": 1264,
+  "packageVersion": "0.1.15",
+  "iconCount": 317,
+  "variantCount": 1268,
   "variants": [
     "color",
     "mono",
@@ -11,7 +11,7 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 180,
+    "org": 181,
     "provider": 67,
     "subbrand": 32,
     "client": 37
@@ -19,13 +19,13 @@
   "contrastStats": {
     "usesCurrentColor": 91,
     "lowContrastLight": 40,
-    "lowContrastDark": 27
+    "lowContrastDark": 28
   },
   "registryStats": {
-    "modelsIndexed": 4182,
-    "bindingsIndexed": 4126,
-    "exactLookupEntries": 5759,
-    "vendorsIndexed": 902
+    "modelsIndexed": 4274,
+    "bindingsIndexed": 4153,
+    "exactLookupEntries": 5859,
+    "vendorsIndexed": 924
   },
   "icons": [
     {
@@ -6986,6 +6986,40 @@
         "mono": "sha256:a0027af63a8f86a34629e0b0e4ed143c8179e107870ecf9c042396af9d858d9a",
         "square-bg": "sha256:00b03b0dfe433fa53f151a3d88adfacfab9ccb1e81f8e420f4d5ec3787e715da",
         "circle-bg": "sha256:202863d892356840d509bfa52780235bca60650986567e2eda977149cae0eaac"
+      }
+    },
+    {
+      "slug": "nubank",
+      "componentName": "Nubank",
+      "displayName": "Nubank",
+      "category": "org",
+      "entityRefs": [
+        "org:nubank/nubank"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.42.0/icons/nubank.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 7.21,
+      "darkContrast": 2.76,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/nubank.svg",
+        "mono": "mono/nubank.svg",
+        "square-bg": "square-bg/nubank.svg",
+        "circle-bg": "circle-bg/nubank.svg"
+      },
+      "digests": {
+        "color": "sha256:c6a87522fa08a12becafc1b589da35508f3fc4570d2a22b9385ae772e5992e1c",
+        "mono": "sha256:4d555537fefd16da846862a8ed8b9a15db79077287ea77ec88faf2403e0dc9b7",
+        "square-bg": "sha256:b41e6ac06bf66d3d53c12589e62e9eefd736cb77755f95fbbd0f3c1181f56673",
+        "circle-bg": "sha256:ae6113601c95b73801d2de3c67ed7032758b3b6260220711d1705788097eb4b5"
       }
     },
     {
