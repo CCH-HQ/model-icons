@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.18",
-  "iconCount": 330,
-  "variantCount": 1320,
+  "packageVersion": "0.1.19",
+  "iconCount": 337,
+  "variantCount": 1348,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 188,
+    "org": 195,
     "provider": 74,
     "subbrand": 32,
     "client": 36
   },
   "contrastStats": {
     "usesCurrentColor": 95,
-    "lowContrastLight": 43,
-    "lowContrastDark": 29
+    "lowContrastLight": 45,
+    "lowContrastDark": 34
   },
   "registryStats": {
-    "modelsIndexed": 4363,
-    "bindingsIndexed": 4351,
-    "exactLookupEntries": 5978,
-    "vendorsIndexed": 983
+    "modelsIndexed": 4457,
+    "bindingsIndexed": 4373,
+    "exactLookupEntries": 6103,
+    "vendorsIndexed": 1003
   },
   "icons": [
     {
@@ -985,6 +985,40 @@
         "mono": "sha256:918ebe9d15f3c1b5a31710162f966b24b0a0947e934a2ae88627f96d8dbf81dd",
         "square-bg": "sha256:473fd8107f54daa2a9704361def73d2160cb632f9794de80addfb6b1c29eb6bf",
         "circle-bg": "sha256:bd18613e7a5dc52f08a4cb8b33baf334661d528eb526f22ce0470afe7876f595"
+      }
+    },
+    {
+      "slug": "atlassian",
+      "componentName": "Atlassian",
+      "displayName": "Atlassian",
+      "category": "org",
+      "entityRefs": [
+        "org:atlassian/atlassian"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.42.0/icons/atlassian.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 6.82,
+      "darkContrast": 2.92,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/atlassian.svg",
+        "mono": "mono/atlassian.svg",
+        "square-bg": "square-bg/atlassian.svg",
+        "circle-bg": "circle-bg/atlassian.svg"
+      },
+      "digests": {
+        "color": "sha256:9f1b943c5d015f95c703326bcf74471a6388e04d1c9e275a3347d19a5149656b",
+        "mono": "sha256:6117ee68a12bcd15d96843cfbabd38f2d917c6b11542aa46ccf39b82660a6f7d",
+        "square-bg": "sha256:e1fe0445475cdc3fbcbdd82173f939644a78434f8d40667004b42c14c839fb4c",
+        "circle-bg": "sha256:cde4fcbbd4f98bf4f7e50402cbb52add67d619bddd332bd848586114d1e4d7c1"
       }
     },
     {
@@ -3288,6 +3322,40 @@
       }
     },
     {
+      "slug": "esri",
+      "componentName": "Esri",
+      "displayName": "Esri",
+      "category": "org",
+      "entityRefs": [
+        "org:esri/esri"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.42.0/icons/esri.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 21,
+      "darkContrast": 1.06,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/esri.svg",
+        "mono": "mono/esri.svg",
+        "square-bg": "square-bg/esri.svg",
+        "circle-bg": "circle-bg/esri.svg"
+      },
+      "digests": {
+        "color": "sha256:aedff9011de9c6322082d7315ccc803d541560dce1352d0dfc22f27103469eec",
+        "mono": "sha256:7d07bb5b78d2a16523bd8f381af0e3759be801be36b793984d4d45904fd8f803",
+        "square-bg": "sha256:07c9eb000e916e5d5bab247fd6739c3b1212df964017d0c7c5a48588ceb3b7b0",
+        "circle-bg": "sha256:2408bd3dff6f7e92a7e523438853237f9b1d386bdbae91de43b38e582f2f4f33"
+      }
+    },
+    {
       "slug": "essential",
       "componentName": "Essential",
       "displayName": "Essential AI",
@@ -4345,6 +4413,40 @@
       }
     },
     {
+      "slug": "hubspot",
+      "componentName": "Hubspot",
+      "displayName": "HubSpot",
+      "category": "org",
+      "entityRefs": [
+        "org:hubspot/hubspot"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.42.0/icons/hubspot.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 2.57,
+      "darkContrast": 7.75,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#111827",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/hubspot.svg",
+        "mono": "mono/hubspot.svg",
+        "square-bg": "square-bg/hubspot.svg",
+        "circle-bg": "circle-bg/hubspot.svg"
+      },
+      "digests": {
+        "color": "sha256:9014891e5495db20e0c119aec20fd530cd9fbd15f3b45fa93d580e3d210dea25",
+        "mono": "sha256:61f6ffb41301ecad93af6558cace0c71bc848e74caf7f19c9f41848ea719c2b5",
+        "square-bg": "sha256:59b1bb1b6ac9a4b1de1dcc75cb6c3f998de1ae7e09c03d453a77dc4f1557ca58",
+        "circle-bg": "sha256:5a5a21a6f14347cb8b53a3431fb04fbda447502d88b24d312b122e8da48f2720"
+      }
+    },
+    {
       "slug": "huggingface",
       "componentName": "HuggingFace",
       "displayName": "Hugging Face",
@@ -4935,6 +5037,40 @@
         "mono": "sha256:4a0160ee6bda3c349b462410787e1af44476f5794b285d3a032df045dd3eaecd",
         "square-bg": "sha256:ed0d63d2bbd85026ce42c7e834176fe3f76719d6a75f7d9722d7b95f8ddaa357",
         "circle-bg": "sha256:84fc13b7d310420c4523e1a6f2e33f3a000aa8df03e393ad79cb09b2ca366a3d"
+      }
+    },
+    {
+      "slug": "intercom",
+      "componentName": "Intercom",
+      "displayName": "Intercom",
+      "category": "org",
+      "entityRefs": [
+        "org:intercom/intercom"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.42.0/icons/intercom.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 1.24,
+      "darkContrast": 16.02,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#111827",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/intercom.svg",
+        "mono": "mono/intercom.svg",
+        "square-bg": "square-bg/intercom.svg",
+        "circle-bg": "circle-bg/intercom.svg"
+      },
+      "digests": {
+        "color": "sha256:b8941119cbd55392c9a4f00188309d0ff88be1f7f7f5291d97f37b257cbdbfe7",
+        "mono": "sha256:5f60b2e0a209aa90dc749f2592d10c7866e7fa15f02fcc178869a9e17179708d",
+        "square-bg": "sha256:6ff717dc15a6393c8c7ccc63811b8da6f3d47b06f73ebcad3d93e3e5b5cbdd13",
+        "circle-bg": "sha256:013008d725c2e22950831ab84b26e1f6210c4c1542ddb0187d6991a6ebb22d5f"
       }
     },
     {
@@ -8900,6 +9036,40 @@
       }
     },
     {
+      "slug": "roblox",
+      "componentName": "Roblox",
+      "displayName": "Roblox",
+      "category": "org",
+      "entityRefs": [
+        "org:roblox/roblox"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.42.0/icons/roblox.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 21,
+      "darkContrast": 1.06,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/roblox.svg",
+        "mono": "mono/roblox.svg",
+        "square-bg": "square-bg/roblox.svg",
+        "circle-bg": "circle-bg/roblox.svg"
+      },
+      "digests": {
+        "color": "sha256:b2d978a9c1cb8453a0c476e396280460750ae0702a6810555f8cb67b1dab49c9",
+        "mono": "sha256:671193493c956e85ab2709903d309691941235ee91be7ed6deb022cad2a598af",
+        "square-bg": "sha256:1daeb57f68ad3bb3000d12cd0c8f5e59d69f90a700b41be25aa4915a4081060a",
+        "circle-bg": "sha256:1ba1abb323d255df63ee65a3c6dac3d1ea6dcb702118728806293f5a0c03f3ac"
+      }
+    },
+    {
       "slug": "roboflow",
       "componentName": "Roboflow",
       "displayName": "Roboflow",
@@ -9207,6 +9377,40 @@
         "mono": "sha256:5254b3abc3cb79ebc6bd9d8427e4aef4e3cd93e79b9e4f87489a34452cb6e02d",
         "square-bg": "sha256:c7236cbc63668b52efbba5cabcbb54579a0c305f83fa0c9e568c7b3ec84325e1",
         "circle-bg": "sha256:509e8681c0ae98668dedd3bedafab856d20941d31e7015d1dfbb57b986b76812"
+      }
+    },
+    {
+      "slug": "sentry",
+      "componentName": "Sentry",
+      "displayName": "Sentry",
+      "category": "org",
+      "entityRefs": [
+        "org:sentry/sentry"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.42.0/icons/sentry.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 12.53,
+      "darkContrast": 1.59,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/sentry.svg",
+        "mono": "mono/sentry.svg",
+        "square-bg": "square-bg/sentry.svg",
+        "circle-bg": "circle-bg/sentry.svg"
+      },
+      "digests": {
+        "color": "sha256:5710beff2c1073e1a070a27878d1d4730f9bde3eb07168913debbdf1f0ae4fec",
+        "mono": "sha256:e6045fa11878623ff85f38db38392149d182e481d6841bfe8e7c94909df520c3",
+        "square-bg": "sha256:8e41a23c6dd37c8e51ba402cc382daf309754891f274e18c80908246405bcd28",
+        "circle-bg": "sha256:8dbab75261b3fcff885baba2d37df65fa637f1ae0ab364b89b78800770157236"
       }
     },
     {
@@ -11399,6 +11603,40 @@
         "mono": "sha256:355d4f3a03416ffc714be307e28f7c88ba352f8998df7547ccba8afd607ac6a8",
         "square-bg": "sha256:09914d4ee4bb69c3b61b54497cbcafbc74028ef3f7122d6749ca23bce03652ac",
         "circle-bg": "sha256:fcf2ab8be34dd14cea7cd5771baf5b2e05f608e69ad01e2f8d37b1ebf754d3c1"
+      }
+    },
+    {
+      "slug": "zendesk",
+      "componentName": "Zendesk",
+      "displayName": "Zendesk",
+      "category": "org",
+      "entityRefs": [
+        "org:zendesk/zendesk"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.42.0/icons/zendesk.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 13.13,
+      "darkContrast": 1.51,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/zendesk.svg",
+        "mono": "mono/zendesk.svg",
+        "square-bg": "square-bg/zendesk.svg",
+        "circle-bg": "circle-bg/zendesk.svg"
+      },
+      "digests": {
+        "color": "sha256:478598564d033353fde29e061be222222778b274fb041b86f01db034a6afb839",
+        "mono": "sha256:c896fbc8e634329acf180094af8193f387153cd0c56f1848b93742ed01d7c169",
+        "square-bg": "sha256:54c646894647ae0a9479b7b6fd4ac137ca33c7b553e3f76ef2ab7baa0c11c92a",
+        "circle-bg": "sha256:777f4829111b5d5857861c5ff179e131b9fa7a1856089a9205c9b371800d1353"
       }
     },
     {
