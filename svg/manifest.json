@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.11",
-  "iconCount": 306,
-  "variantCount": 1224,
+  "packageVersion": "0.1.12",
+  "iconCount": 313,
+  "variantCount": 1252,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 170,
+    "org": 177,
     "provider": 67,
     "subbrand": 32,
     "client": 37
   },
   "contrastStats": {
     "usesCurrentColor": 91,
-    "lowContrastLight": 38,
+    "lowContrastLight": 40,
     "lowContrastDark": 26
   },
   "registryStats": {
-    "modelsIndexed": 3945,
-    "bindingsIndexed": 4052,
-    "exactLookupEntries": 5568,
-    "vendorsIndexed": 803
+    "modelsIndexed": 4019,
+    "bindingsIndexed": 4070,
+    "exactLookupEntries": 5642,
+    "vendorsIndexed": 862
   },
   "icons": [
     {
@@ -3437,6 +3437,40 @@
       }
     },
     {
+      "slug": "fraunhofer",
+      "componentName": "Fraunhofer",
+      "displayName": "Fraunhofer IAIS",
+      "category": "org",
+      "entityRefs": [
+        "org:fraunhofer/fraunhofer"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://github.com/simple-icons/simple-icons/blob/16.42.0/icons/fraunhofergesellschaft.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 3.45,
+      "darkContrast": 5.77,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/fraunhofer.svg",
+        "mono": "mono/fraunhofer.svg",
+        "square-bg": "square-bg/fraunhofer.svg",
+        "circle-bg": "circle-bg/fraunhofer.svg"
+      },
+      "digests": {
+        "color": "sha256:d1af3e33199750b2ad5cfc2c48cbc670ec7ea0a544479de25afaf77fd3c67578",
+        "mono": "sha256:8e03be0cc70a3254b313c7bb54a6f1060e8c501b8d535a8f6b23c1a4d388e488",
+        "square-bg": "sha256:33eeeaf3c2ceffe18198661e09c7539d7efc90f7e87a9b0b65d1730fbfc282cd",
+        "circle-bg": "sha256:75d014e3d02b2cdf8945774377c9f8f7e92d8e97f39616fd71949f49eb7e3277"
+      }
+    },
+    {
       "slug": "friendli",
       "componentName": "Friendli",
       "displayName": "FriendliAI",
@@ -5919,6 +5953,40 @@
         "mono": "sha256:496724ca5dc297b646881cb754cc474ca414fed46c4fb938a186ec88cfc45749",
         "square-bg": "sha256:7003d72c495fb73e5e79c0d15bf1b45a926d9c3d7cea0ee4b658eabb2360b95d",
         "circle-bg": "sha256:2f01d0a6cbc191eeb6271755aa8d9669a03b4d607732487a4fd9e18cd9aa9030"
+      }
+    },
+    {
+      "slug": "max-planck",
+      "componentName": "MaxPlanck",
+      "displayName": "Max Planck Institute for Intelligent Systems",
+      "category": "org",
+      "entityRefs": [
+        "org:max-planck/max-planck"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://github.com/simple-icons/simple-icons/blob/16.42.0/icons/maxplanckgesellschaft.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 6.29,
+      "darkContrast": 3.16,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/max-planck.svg",
+        "mono": "mono/max-planck.svg",
+        "square-bg": "square-bg/max-planck.svg",
+        "circle-bg": "circle-bg/max-planck.svg"
+      },
+      "digests": {
+        "color": "sha256:28f3611c75a9d0ff5fbdf6ac5b8da4f27554e667dfde77a8a8f472380ae61431",
+        "mono": "sha256:6a442e23b36bde9baf4d3daadb62da982b6972ce4b8c31514358272f8a120179",
+        "square-bg": "sha256:04f99dc87c332c4e31bb0b0067ac64a59e0d8840b977afdd67e9da15cacefc14",
+        "circle-bg": "sha256:72178080a8d548559ea85ea9e55e405eea2eaba1a3630324316cd7a2f9b5a811"
       }
     },
     {
@@ -8991,6 +9059,40 @@
       }
     },
     {
+      "slug": "spotify-research",
+      "componentName": "SpotifyResearch",
+      "displayName": "Spotify Research",
+      "category": "org",
+      "entityRefs": [
+        "org:spotify-research/spotify-research"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://github.com/simple-icons/simple-icons/blob/16.42.0/icons/spotify.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 1.92,
+      "darkContrast": 10.37,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#0B0F17",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/spotify-research.svg",
+        "mono": "mono/spotify-research.svg",
+        "square-bg": "square-bg/spotify-research.svg",
+        "circle-bg": "circle-bg/spotify-research.svg"
+      },
+      "digests": {
+        "color": "sha256:ee7f8a499f94d2d1765c8c20d163beed908bf70c33c15ae31225dee9def3b29c",
+        "mono": "sha256:30c15cd2e5040bb953be0a0d92d4de70cad3215c20cb0c838c9a0e0ed21e9635",
+        "square-bg": "sha256:d1b337f60820c8e70dea3074ce5f94662a7dc7c0e96a282b5e8ee5a11fe6e39c",
+        "circle-bg": "sha256:07e4181291b1e2eda28658322457a6b3e721b579eee9de96e378529caee65e5f"
+      }
+    },
+    {
       "slug": "stability",
       "componentName": "Stability",
       "displayName": "Stability AI",
@@ -9445,6 +9547,40 @@
         "mono": "sha256:cd9874d8106eafad3df55e1d18d517712f706b434d4e140058a9bda71430379a",
         "square-bg": "sha256:28eaeeaec29821256f0c107dfb6de5607678695bfe3de609bfc106b81cd615c7",
         "circle-bg": "sha256:cd07f8a0409a9bfbe3270e6d192de574cb685263fd8ff7b68bd0f0e69d971d83"
+      }
+    },
+    {
+      "slug": "toshiba",
+      "componentName": "Toshiba",
+      "displayName": "Toshiba Corporation",
+      "category": "org",
+      "entityRefs": [
+        "org:toshiba/toshiba"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://github.com/simple-icons/simple-icons/blob/16.42.0/icons/toshiba.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 4,
+      "darkContrast": 4.98,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/toshiba.svg",
+        "mono": "mono/toshiba.svg",
+        "square-bg": "square-bg/toshiba.svg",
+        "circle-bg": "circle-bg/toshiba.svg"
+      },
+      "digests": {
+        "color": "sha256:c618754e89db16de73fe75bf0731f77839483a467af6b9b52a695fdde34d28d2",
+        "mono": "sha256:1f6f5025ab1f81b9901e6b622ab7486e7b080f989d0a4049b738488d427b5626",
+        "square-bg": "sha256:f567349e15bc4528226e858babb3dd5c6c9b422e1d3f61549d29ea5c282451b0",
+        "circle-bg": "sha256:7b040420b4ed049aacdfdb84b8f3a1081810f85609a816b1f5f8dd4bdcd23a6b"
       }
     },
     {
@@ -10586,6 +10722,40 @@
       }
     },
     {
+      "slug": "zalando",
+      "componentName": "Zalando",
+      "displayName": "Zalando Research",
+      "category": "org",
+      "entityRefs": [
+        "org:zalando/zalando"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://github.com/simple-icons/simple-icons/blob/16.42.0/icons/zalando.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 2.89,
+      "darkContrast": 6.89,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#0B0F17",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/zalando.svg",
+        "mono": "mono/zalando.svg",
+        "square-bg": "square-bg/zalando.svg",
+        "circle-bg": "circle-bg/zalando.svg"
+      },
+      "digests": {
+        "color": "sha256:64003801c3d660250242f92fad53e49edc9b33ca555a915292b7a1966920c00e",
+        "mono": "sha256:fc9e4a4e8f5ac8e864ee4fa888be8e579b8c907d4978dc1b2c54b6c9b2d9b39b",
+        "square-bg": "sha256:629715d0ee1cb754cbcdb47e230b8b65d21d31402afb422b3e16b993ac4e7b72",
+        "circle-bg": "sha256:3f79e48e72e23b0e973b9744eae9d99c5e44bc9220313ad795e5cdf9145ef051"
+      }
+    },
+    {
       "slug": "zed-industries",
       "componentName": "ZedIndustries",
       "displayName": "Zed Industries",
@@ -10690,6 +10860,74 @@
         "mono": "sha256:fb2a0170ce6c8dc9ee4d638969a752d01feb84ef340e4e412cd0c352b0402955",
         "square-bg": "sha256:2331cc8e256ef7f02974ed944a6a6084c16ecfc802ea280cc08f103174240f4a",
         "circle-bg": "sha256:97888742ce1d090fa115f474f76b39544741a3fa7ca793eb5655297d6fb6a0ab"
+      }
+    },
+    {
+      "slug": "zilliz",
+      "componentName": "Zilliz",
+      "displayName": "Zilliz",
+      "category": "org",
+      "entityRefs": [
+        "org:zilliz/zilliz"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://github.com/simple-icons/simple-icons/blob/16.42.0/icons/zilliz.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 5.34,
+      "darkContrast": 3.72,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/zilliz.svg",
+        "mono": "mono/zilliz.svg",
+        "square-bg": "square-bg/zilliz.svg",
+        "circle-bg": "circle-bg/zilliz.svg"
+      },
+      "digests": {
+        "color": "sha256:7f88726efcd129088fb2b05345361a0bfe557f8122983cdbbdc3263cb5090562",
+        "mono": "sha256:b12cd2959e86286982a52d0ba6816ec394fd84a58c3cc4e52e063046bfac6424",
+        "square-bg": "sha256:517b6c8de25dfca74f36365386ccd27cf5d85f29827c9599abbc7081fe246ae0",
+        "circle-bg": "sha256:df03668db48da08221c37ab97e0ebe386c008b180bd99f32709948188be5a41f"
+      }
+    },
+    {
+      "slug": "zoho",
+      "componentName": "Zoho",
+      "displayName": "Zoho Corporation",
+      "category": "org",
+      "entityRefs": [
+        "org:zoho/zoho"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://github.com/simple-icons/simple-icons/blob/16.42.0/icons/zoho.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 4.57,
+      "darkContrast": 4.35,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/zoho.svg",
+        "mono": "mono/zoho.svg",
+        "square-bg": "square-bg/zoho.svg",
+        "circle-bg": "circle-bg/zoho.svg"
+      },
+      "digests": {
+        "color": "sha256:eb8f3ce67bf8273954b5515b25d8e6de10e6a99db67fb61df318c5d690c8b1f8",
+        "mono": "sha256:cb5a216ffd9b060792682c7e866e543b133b7fc644da741c88491ea27cb197f0",
+        "square-bg": "sha256:428779a5d552d82d7f3c4ec09cee19b803278058e3f54d6962a38988d151e691",
+        "circle-bg": "sha256:0ce308c9e7ed9bc069b2b8d6b3cbbf2a5d9ceba7ea564b6cdea47d4d9836abf1"
       }
     },
     {
