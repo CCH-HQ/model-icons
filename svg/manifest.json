@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.15",
-  "iconCount": 317,
-  "variantCount": 1268,
+  "packageVersion": "0.1.16",
+  "iconCount": 320,
+  "variantCount": 1280,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 181,
-    "provider": 67,
+    "org": 185,
+    "provider": 66,
     "subbrand": 32,
     "client": 37
   },
   "contrastStats": {
-    "usesCurrentColor": 91,
-    "lowContrastLight": 40,
+    "usesCurrentColor": 90,
+    "lowContrastLight": 41,
     "lowContrastDark": 28
   },
   "registryStats": {
-    "modelsIndexed": 4274,
-    "bindingsIndexed": 4153,
-    "exactLookupEntries": 5859,
-    "vendorsIndexed": 924
+    "modelsIndexed": 4311,
+    "bindingsIndexed": 4299,
+    "exactLookupEntries": 5905,
+    "vendorsIndexed": 937
   },
   "icons": [
     {
@@ -2802,6 +2802,40 @@
         "mono": "sha256:edfdd318e26f43b813613265b5f7f31f0d5b04432448a25ab32a5f902aa4a511",
         "square-bg": "sha256:54962164d32475da4a4d360510d7417775baf0562c4c0efcedca8bd1ec95a2e1",
         "circle-bg": "sha256:d8919d8d4367c11f16b41001bc4f32eb4c059824f61ca1d2c5497a2d1cb448c7"
+      }
+    },
+    {
+      "slug": "deno-deploy",
+      "componentName": "DenoDeploy",
+      "displayName": "Deno Deploy",
+      "category": "org",
+      "entityRefs": [
+        "org:deno-deploy/deno-deploy"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/denodeploy.svg",
+      "rightsUrl": "https://deno.com/deploy",
+      "lightContrast": 5.02,
+      "darkContrast": 3.97,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#0B0F17",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/deno-deploy.svg",
+        "mono": "mono/deno-deploy.svg",
+        "square-bg": "square-bg/deno-deploy.svg",
+        "circle-bg": "circle-bg/deno-deploy.svg"
+      },
+      "digests": {
+        "color": "sha256:46876a6415b9ad6fad101f93cc5d6c67ace6fda2d955eb7140a93dbd1357ad4d",
+        "mono": "sha256:30906b06e80d64e2dc2d0147ff57b048343559a7fe16bc5a02b97320ec3063c7",
+        "square-bg": "sha256:8c16ae6e9a677f3af3aaa93efd47b85ad3834f4d16b93cf7b51f53037596f039",
+        "circle-bg": "sha256:11c2d085adc541448222a2179088746caac656a3d3f84c617b2b62ca3690210f"
       }
     },
     {
@@ -6686,6 +6720,40 @@
       }
     },
     {
+      "slug": "netlify",
+      "componentName": "Netlify",
+      "displayName": "Netlify",
+      "category": "org",
+      "entityRefs": [
+        "org:netlify/netlify"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/netlify.svg",
+      "rightsUrl": "https://www.netlify.com/",
+      "lightContrast": 2.81,
+      "darkContrast": 7.08,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#0B0F17",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/netlify.svg",
+        "mono": "mono/netlify.svg",
+        "square-bg": "square-bg/netlify.svg",
+        "circle-bg": "circle-bg/netlify.svg"
+      },
+      "digests": {
+        "color": "sha256:77862e46edd07c1ac376193fded41e090375fb64b950903b08dad843e3634cc9",
+        "mono": "sha256:b9c6a41a78f73fd80704b42ecae50c134aa894490559a7af4a5a1a7ee3be9686",
+        "square-bg": "sha256:5848c83d64324a9fd50d45f2cf2a6241c3605b01a01daf8b100046ee3bfcc619",
+        "circle-bg": "sha256:8de310d2697b96f9909c41f66fff00da7a76d879bd5541a56424fa27ed18c581"
+      }
+    },
+    {
       "slug": "newapi",
       "componentName": "NewAPI",
       "displayName": "New API",
@@ -8402,21 +8470,23 @@
       "slug": "replicate",
       "componentName": "Replicate",
       "displayName": "Replicate",
-      "category": "provider",
-      "entityRefs": [],
+      "category": "org",
+      "entityRefs": [
+        "org:replicate/replicate"
+      ],
       "aliases": [],
-      "license": "MIT",
+      "license": "CC0-1.0",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/replicate.svg",
-      "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
-      "lightContrast": null,
-      "darkContrast": null,
-      "usesCurrentColor": true,
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/replicate.svg",
+      "rightsUrl": "https://replicate.com/",
+      "lightContrast": 4.63,
+      "darkContrast": 4.3,
+      "usesCurrentColor": false,
       "lowContrastLight": false,
       "lowContrastDark": false,
-      "tileBackground": "#FFFFFF",
-      "tileForegroundHint": "dark",
+      "tileBackground": "#0B0F17",
+      "tileForegroundHint": "light",
       "files": {
         "color": "color/replicate.svg",
         "mono": "mono/replicate.svg",
@@ -8424,10 +8494,10 @@
         "circle-bg": "circle-bg/replicate.svg"
       },
       "digests": {
-        "color": "sha256:584104fbd2b1c9955232efd0a6d1985941c201f904275a8d6a7f58727534e004",
-        "mono": "sha256:f75f816ec1bbeac304a727d7216198585bf09c2eb35f420a59d4ede4b619f769",
-        "square-bg": "sha256:d994450b8188bf7bfdfcb34344f9055c7c5924b46fa1019e86941ffff66054a5",
-        "circle-bg": "sha256:bea4801a0ba6cd47ad92190f6964497b87e0e8beec8b369f16af5d0296f7fc4d"
+        "color": "sha256:75edbca868074271dc11573c62a1d19e0e06392aa7c3636d5f27110526cda713",
+        "mono": "sha256:1e0c8b7add7a97e4dbe0b19402b721d4b3871ff84d392deef11ccae99dc4614a",
+        "square-bg": "sha256:465fcf68a48a7bf9603c9ee15b33bcfd76e9c9e733f73aaf1fc2a820fafec459",
+        "circle-bg": "sha256:a74fad119d2aa893f1b976c656f3697c9d0c012204e71f97f6efe59d972567aa"
       }
     },
     {
@@ -9994,6 +10064,40 @@
         "mono": "sha256:75a7a93dd3b19fe5fcaad96f65710761329b08d5e5fdf7f98750a69cc29da825",
         "square-bg": "sha256:735e5d21d3bcb9448ec834b4d69cf1604dda8d8c16c22a3d70364d821c4e481c",
         "circle-bg": "sha256:7dee1effd1132bb6398ce7e9fefb845522f0e63f2007ceb9a7bd5d68020721ec"
+      }
+    },
+    {
+      "slug": "upstash",
+      "componentName": "Upstash",
+      "displayName": "Upstash",
+      "category": "org",
+      "entityRefs": [
+        "org:upstash/upstash"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/upstash.svg",
+      "rightsUrl": "https://upstash.com/",
+      "lightContrast": 3.07,
+      "darkContrast": 6.48,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#0B0F17",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/upstash.svg",
+        "mono": "mono/upstash.svg",
+        "square-bg": "square-bg/upstash.svg",
+        "circle-bg": "circle-bg/upstash.svg"
+      },
+      "digests": {
+        "color": "sha256:7b0d4b3993d5db0c6f16c963e45adabc92ade84f0e57ee680449a4f2182dd1bf",
+        "mono": "sha256:77b0f0cc923cf71f018d777c950cb5987c83224bda9b16ce40e8e69f5d26c91a",
+        "square-bg": "sha256:a35d827ae095d6d1906aa7a09f2dd04ae7aa0f7d8fee14c70a7e0a40793e224a",
+        "circle-bg": "sha256:b5b080681ad1c602ca92e1b1c1c79c11100ba7f719fc0cb542a9694bfc488d71"
       }
     },
     {
