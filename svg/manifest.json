@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.3",
+  "packageVersion": "0.1.4",
   "iconCount": 291,
   "variantCount": 1164,
   "variants": [
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 148,
-    "provider": 73,
+    "org": 149,
+    "provider": 72,
     "subbrand": 32,
     "client": 38
   },
   "contrastStats": {
-    "usesCurrentColor": 95,
+    "usesCurrentColor": 94,
     "lowContrastLight": 35,
-    "lowContrastDark": 19
+    "lowContrastDark": 20
   },
   "registryStats": {
     "modelsIndexed": 3248,
-    "bindingsIndexed": 2532,
-    "exactLookupEntries": 4553,
-    "vendorsIndexed": 643
+    "bindingsIndexed": 3360,
+    "exactLookupEntries": 4704,
+    "vendorsIndexed": 645
   },
   "icons": [
     {
@@ -9375,9 +9375,11 @@
     {
       "slug": "vercel",
       "componentName": "Vercel",
-      "displayName": "Vercel AI Gateway",
-      "category": "provider",
-      "entityRefs": [],
+      "displayName": "Vercel",
+      "category": "org",
+      "entityRefs": [
+        "org:vercel/vercel"
+      ],
       "aliases": [
         "vercelaigateway",
         "vercel-ai-gateway"
@@ -9385,13 +9387,13 @@
       "license": "MIT",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/vercel.svg",
+      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/vercel.svg",
       "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
-      "lightContrast": null,
-      "darkContrast": null,
-      "usesCurrentColor": true,
+      "lightContrast": 21,
+      "darkContrast": 1.06,
+      "usesCurrentColor": false,
       "lowContrastLight": false,
-      "lowContrastDark": false,
+      "lowContrastDark": true,
       "tileBackground": "#FFFFFF",
       "tileForegroundHint": "dark",
       "files": {
@@ -9401,10 +9403,10 @@
         "circle-bg": "circle-bg/vercel.svg"
       },
       "digests": {
-        "color": "sha256:180002a15e860024df8ddc3923d1cf7dec18a925a2b72d1e7a71523a337437a3",
-        "mono": "sha256:cdd339d9edd7efa680ac2b5f0a8e4746d8ce340e182ab2eb9714f8c9e46011a8",
-        "square-bg": "sha256:bcf616d223a6c9224c611db81da197047f92088ad8d2d05784f63a980506c50e",
-        "circle-bg": "sha256:81d71cd8c9e47ed49b6f3e3722336c9610a5faef1d07b4fdba2b0dc12cf4b65c"
+        "color": "sha256:6904ead3f3d9a3cf90edad3117af1def4119df3cbaaefe4b5eef6517c8663fc6",
+        "mono": "sha256:e7ff36b0ba1c6dcfc5d73da4df69f1e320a40a3fa3560376db4e7b62fa12987e",
+        "square-bg": "sha256:ce3e3faec51836f8eec8532c2da9edc43cc8900bc7960ea778f66c619e659db3",
+        "circle-bg": "sha256:b0e28543e62cd6b2cfba07a3fc2cd340245db5745fd6a747cd8db8170afabd8c"
       }
     },
     {
