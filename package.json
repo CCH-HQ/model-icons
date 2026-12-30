@@ -1,0 +1,109 @@
+{
+  "name": "@cch-hq/model-icons",
+  "version": "0.1.0",
+  "description": "Registry-backed AI model, vendor, provider, and coding-client SVG icon library with 4 sanitized variants, WCAG automatic light/dark contrast adaptation, and React components.",
+  "keywords": [
+    "ai",
+    "llm",
+    "model-icons",
+    "icons",
+    "svg",
+    "react",
+    "openai",
+    "anthropic",
+    "claude",
+    "gemini",
+    "deepseek",
+    "qwen",
+    "wcag",
+    "model-registry",
+    "cch-hq"
+  ],
+  "homepage": "https://github.com/CCH-HQ/model-icons#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CCH-HQ/model-icons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CCH-HQ/model-icons/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./core": {
+      "types": "./dist/core/index.d.ts",
+      "import": "./dist/core/index.mjs",
+      "require": "./dist/core/index.cjs"
+    },
+    "./react": {
+      "types": "./dist/react/index.d.ts",
+      "import": "./dist/react/index.mjs",
+      "require": "./dist/react/index.cjs"
+    },
+    "./svg-data": {
+      "types": "./dist/svg-data/index.d.ts",
+      "import": "./dist/svg-data/index.mjs",
+      "require": "./dist/svg-data/index.cjs"
+    },
+    "./icons": {
+      "types": "./dist/icons/index.d.ts",
+      "import": "./dist/icons/index.mjs",
+      "require": "./dist/icons/index.cjs"
+    },
+    "./icons/*": {
+      "types": "./dist/icons/*.d.ts",
+      "import": "./dist/icons/*.mjs",
+      "require": "./dist/icons/*.cjs"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./svg/*": "./svg/*",
+    "./manifest.json": "./svg/manifest.json"
+  },
+  "files": [
+    "dist",
+    "svg",
+    "LICENSE",
+    "TRADEMARKS.md",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "prepublishOnly": "bun run build",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.15",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.8",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

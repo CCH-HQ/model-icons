@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Typecheck, Test & Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Run typecheck
+        run: bun run typecheck
+
+      - name: Run tests
+        run: bun test
+
+      - name: Build package
+        run: bun run build
+
+      - name: Smoke-test npm package tarball
+        run: |
+          TARBALL="$(npm pack --silent)"
+          echo "Packed: ${TARBALL}"
+          TMP_DIR="$(mktemp -d)"
+          npm --prefix "${TMP_DIR}" install --no-save "${PWD}/${TARBALL}"
+          node -e '
+            const core = require(process.argv[1] + "/node_modules/@cch-hq/model-icons/dist/core/index.cjs");
+            if (core.matchVendorByModel("claude-sonnet-4-5")?.vendorSlug !== "anthropic") {
+              throw new Error("CJS smoke test failed");
+            }
+          ' "${TMP_DIR}"
+          node --input-type=module -e '
+            import { matchIconByModel } from "file://" + process.argv[1] + "/node_modules/@cch-hq/model-icons/dist/core/index.mjs";
+            if (matchIconByModel("gemini-2.5-pro")?.slug !== "gemini") {
+              throw new Error("ESM smoke test failed");
+            }
+          ' "${TMP_DIR}"
+          rm -rf "${TMP_DIR}" "${TARBALL}"
