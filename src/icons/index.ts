@@ -256,6 +256,7 @@ export { SiliconFlow } from "./siliconflow.js";
 export { SillyTavern } from "./sillytavern.js";
 export { Skywork } from "./skywork.js";
 export { Snowflake } from "./snowflake.js";
+export { Snyk } from "./snyk.js";
 export { SophNet } from "./sophnet.js";
 export { Sora } from "./sora.js";
 export { Spark } from "./spark.js";

@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.13",
-  "iconCount": 315,
-  "variantCount": 1260,
+  "packageVersion": "0.1.14",
+  "iconCount": 316,
+  "variantCount": 1264,
   "variants": [
     "color",
     "mono",
@@ -11,7 +11,7 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 179,
+    "org": 180,
     "provider": 67,
     "subbrand": 32,
     "client": 37
@@ -19,13 +19,13 @@
   "contrastStats": {
     "usesCurrentColor": 91,
     "lowContrastLight": 40,
-    "lowContrastDark": 26
+    "lowContrastDark": 27
   },
   "registryStats": {
-    "modelsIndexed": 4124,
-    "bindingsIndexed": 4111,
-    "exactLookupEntries": 5700,
-    "vendorsIndexed": 882
+    "modelsIndexed": 4182,
+    "bindingsIndexed": 4126,
+    "exactLookupEntries": 5759,
+    "vendorsIndexed": 902
   },
   "icons": [
     {
@@ -8985,6 +8985,40 @@
         "mono": "sha256:715c4b86ac3beb52b0460bdb67984ad40958226d199c6fa7edaf7ca5b7caeb5d",
         "square-bg": "sha256:e7c62fd71f8ebb8624e8ab781af1e429f3d4793011be129598331ac9efb5a4b0",
         "circle-bg": "sha256:4edd9ac86d853470cd31811893204bd7ab063b6b0bbc30674ef90587a257ce19"
+      }
+    },
+    {
+      "slug": "snyk",
+      "componentName": "Snyk",
+      "displayName": "Snyk",
+      "category": "org",
+      "entityRefs": [
+        "org:snyk/snyk"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/snyk.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 8.29,
+      "darkContrast": 2.4,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/snyk.svg",
+        "mono": "mono/snyk.svg",
+        "square-bg": "square-bg/snyk.svg",
+        "circle-bg": "circle-bg/snyk.svg"
+      },
+      "digests": {
+        "color": "sha256:05005566438545ca6afdcc7f0bcf39bc25b257c0ee840dcc94a1f96246de2ba8",
+        "mono": "sha256:896372526cbdd7407e93080ab1c4190496c846c74308c2886cd35be571d87c51",
+        "square-bg": "sha256:c36fc81bdfe90f1b7a22fea64ba8d3419b0dc94752b65d7191fc67117a38510b",
+        "circle-bg": "sha256:73f434bf6b93dd2bf99d73a5073809a1800cc4156b7767a6e57f36e1a9eb0d9a"
       }
     },
     {
