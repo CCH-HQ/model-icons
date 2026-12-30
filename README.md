@@ -6,6 +6,13 @@
 
 [简体中文](./README.zh-CN.md)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CCH-HQ/model-icons/main/assets/hero-orbit.gif" alt="@cch-hq/model-icons Orbit Showcase" width="720" />
+</p>
+<p align="center">
+  <sub>Interactive <code>&lt;motion-orbit-cards&gt;</code> &amp; <code>@cch-hq/model-icons</code> Web Component showcase: <a href="./demo/index.html"><code>demo/index.html</code></a> (drag, click to reveal, or use ←/→ keys).</sub>
+</p>
+
 ## Features
 
 - **282+ curated icons × 4 sanitized SVG variants** (`color`, `mono`, `square-bg`, `circle-bg`) — 1,128 SVGs total, sanitized with strict XML allowlisting and globally unique asset-prefixed DOM IDs (zero `<defs>` / `<linearGradient>` collisions when rendering many icons inline).

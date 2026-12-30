@@ -6,6 +6,13 @@
 
 [English](./README.md)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CCH-HQ/model-icons/main/assets/hero-orbit.gif" alt="@cch-hq/model-icons Orbit Showcase" width="720" />
+</p>
+<p align="center">
+  <sub>交互式 <code>&lt;motion-orbit-cards&gt;</code> 与 <code>@cch-hq/model-icons</code> 轨道卡片演示：<a href="./demo/index.html"><code>demo/index.html</code></a>（支持拖拽惯性旋转、点击展开与 ←/→ 方向键控制）。</sub>
+</p>
+
 ## 核心特性
 
 - **282+ 精选图标 × 4 种净化 SVG 变体**（`color`、`mono`、`square-bg`、`circle-bg`，共 1,128 个 SVG）——严格 XML 白名单净化，全局唯一前缀 DOM ID（多图标同屏内联零渐变/裁切 ID 冲突）。
