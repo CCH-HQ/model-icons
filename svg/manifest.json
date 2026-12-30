@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.12",
-  "iconCount": 313,
-  "variantCount": 1252,
+  "packageVersion": "0.1.13",
+  "iconCount": 315,
+  "variantCount": 1260,
   "variants": [
     "color",
     "mono",
@@ -11,7 +11,7 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 177,
+    "org": 179,
     "provider": 67,
     "subbrand": 32,
     "client": 37
@@ -22,10 +22,10 @@
     "lowContrastDark": 26
   },
   "registryStats": {
-    "modelsIndexed": 4019,
-    "bindingsIndexed": 4070,
-    "exactLookupEntries": 5642,
-    "vendorsIndexed": 862
+    "modelsIndexed": 4124,
+    "bindingsIndexed": 4111,
+    "exactLookupEntries": 5700,
+    "vendorsIndexed": 882
   },
   "icons": [
     {
@@ -2802,6 +2802,40 @@
         "mono": "sha256:edfdd318e26f43b813613265b5f7f31f0d5b04432448a25ab32a5f902aa4a511",
         "square-bg": "sha256:54962164d32475da4a4d360510d7417775baf0562c4c0efcedca8bd1ec95a2e1",
         "circle-bg": "sha256:d8919d8d4367c11f16b41001bc4f32eb4c059824f61ca1d2c5497a2d1cb448c7"
+      }
+    },
+    {
+      "slug": "deutsche-telekom",
+      "componentName": "DeutscheTelekom",
+      "displayName": "Deutsche Telekom",
+      "category": "org",
+      "entityRefs": [
+        "org:deutsche-telekom/deutsche-telekom"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/deutschetelekom.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 4.68,
+      "darkContrast": 4.25,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/deutsche-telekom.svg",
+        "mono": "mono/deutsche-telekom.svg",
+        "square-bg": "square-bg/deutsche-telekom.svg",
+        "circle-bg": "circle-bg/deutsche-telekom.svg"
+      },
+      "digests": {
+        "color": "sha256:247c025af6e68e8aada357454ddb0adcd127ae3bee784a3b3ad4fe3b906895a3",
+        "mono": "sha256:fd7a0d0bca0a80bd35078d1813b841ac0ca5db99f67aca7fe77b6ec9379f4d9a",
+        "square-bg": "sha256:0111fe632421c65f8431c74aa6b6bbf26ba69514992dc1e53e8e8bc8f5b83552",
+        "circle-bg": "sha256:79c9874add8bf28e9a204e03c2d190c89fabc7516f24f81a5f56473757d2dc0e"
       }
     },
     {
@@ -6718,6 +6752,40 @@
       }
     },
     {
+      "slug": "nokia-bell-labs",
+      "componentName": "NokiaBellLabs",
+      "displayName": "Nokia Bell Labs",
+      "category": "org",
+      "entityRefs": [
+        "org:nokia-bell-labs/nokia-bell-labs"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/nokia.svg",
+      "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+      "lightContrast": 5.38,
+      "darkContrast": 3.7,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/nokia-bell-labs.svg",
+        "mono": "mono/nokia-bell-labs.svg",
+        "square-bg": "square-bg/nokia-bell-labs.svg",
+        "circle-bg": "circle-bg/nokia-bell-labs.svg"
+      },
+      "digests": {
+        "color": "sha256:71749816e26d18dc60ac8511cc25c8ae80d6706b0062873125999dcab238291f",
+        "mono": "sha256:050494bdfbc1cd66c04d772ed9c2eea398b72d1925ae85f8a5b60f2b53a6b688",
+        "square-bg": "sha256:364477f99686cb4147dd8625eb49c283a999b14d440b146605cc61d3b0e21997",
+        "circle-bg": "sha256:a98f81b053ebc5635d692e600ae1f51ef9291b0680319cae3aa97752d4381370"
+      }
+    },
+    {
       "slug": "notebooklm",
       "componentName": "NotebookLM",
       "displayName": "NotebookLM",
@@ -9694,12 +9762,14 @@
       "componentName": "Udio",
       "displayName": "Udio",
       "category": "org",
-      "entityRefs": [],
+      "entityRefs": [
+        "org:udio/udio"
+      ],
       "aliases": [],
       "license": "MIT",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/udio-color.svg",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/udio-color.svg",
       "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
       "lightContrast": 4.7,
       "darkContrast": 4.23,
@@ -9715,8 +9785,8 @@
         "circle-bg": "circle-bg/udio.svg"
       },
       "digests": {
-        "color": "sha256:4e5d3ba79d447144b85d1b92dd809dbe1934d6c8c2cf554f4480388a1c2d8bbb",
-        "mono": "sha256:b02acb87f9bb1a876d70d1c7527a7e15e8b326bc170962045971bdfda2b135db",
+        "color": "sha256:9dca1ca9ad87fd7203dd81f33607124bd3967ff52e1e56b2bffe31b19a448cca",
+        "mono": "sha256:dce3052f58b47a3ddd8d4827394de9e184a8af35b6518447d75f8989281f44ed",
         "square-bg": "sha256:40cd6ecdc610ba3bc57a4dba7e70aa9cdfc4e7729f80b669f2a177782f099dff",
         "circle-bg": "sha256:f9ebfa2a380ae99a5f54204225c890e9d06a1c64fc7ff22675f23072c5fca60d"
       }
