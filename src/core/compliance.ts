@@ -18,17 +18,18 @@ export function checkIconCompliance(slugOrRef: string): IconComplianceReport {
   const trimmed = slugOrRef.trim();
   const normalized = trimmed.toLowerCase();
 
-  // 1. Direct match against shipped allowed icons
+  // 1. Direct match against shipped allowed / attributed icons
   const resolved = matchIconByVendor(trimmed);
   if (resolved) {
     const { meta } = resolved;
-    const isPermissiveWithNotice = meta.license.toUpperCase() !== "CC0-1.0";
+    const isPermissiveWithNotice =
+      meta.license.toUpperCase() !== "CC0-1.0" || meta.redistribution === "attributed";
     return {
       query: slugOrRef,
       found: true,
       slug: meta.slug,
       displayName: meta.displayName,
-      allowed: meta.redistribution === "allowed",
+      allowed: meta.redistribution === "allowed" || meta.redistribution === "attributed",
       redistribution: meta.redistribution,
       license: meta.license,
       rightsUrl: meta.rightsUrl,

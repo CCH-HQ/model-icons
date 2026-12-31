@@ -79,7 +79,7 @@ export const ModelIcon: FC<ModelIconProps> = ({
   variant = "color",
   theme = "auto",
   lowContrastFallback = "square-bg",
-  minContrast = 3.0,
+  minContrast,
   size = 24,
   baseUrl,
   fallback = "monogram",

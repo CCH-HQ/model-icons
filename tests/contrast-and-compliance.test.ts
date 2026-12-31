@@ -8,6 +8,7 @@ import {
   resolveAdaptivePair,
   resolveAdaptiveVariant,
 } from "../src/core/index.js";
+import { COMPLIANCE_BY_REF } from "../src/generated/catalog-data.js";
 
 function hexLuminance(hex: string): number {
   const clean = hex.replace("#", "");
@@ -124,6 +125,13 @@ describe("WCAG automatic contrast switching", () => {
     });
   });
 
+  it("keeps vibrant saturated brand marks transparent on light surfaces (>= 1.65:1) instead of wrapping in a dark tile", () => {
+    const nvidia = matchIconByVendor("nvidia")!;
+    expect(resolveAdaptiveVariant(nvidia, { variant: "color", theme: "light" })).toBe("color");
+    const cloudflare = matchIconByVendor("cloudflare")!;
+    expect(resolveAdaptiveVariant(cloudflare, { variant: "color", theme: "light" })).toBe("color");
+  });
+
   it("never overrides explicitly requested square-bg or circle-bg variants", () => {
     const qwen = matchIconByVendor("qwen")!;
     expect(resolveAdaptivePair(qwen, { variant: "square-bg" })).toEqual({
@@ -150,7 +158,12 @@ describe("Compliance & Attribution helpers", () => {
   });
 
   it("reports linkOnly status for non-bundled proprietary registry orgs", () => {
-    const report = checkIconCompliance("org:twelvelabs/twelvelabs");
+    const linkOnlyEntry = Object.entries(COMPLIANCE_BY_REF).find(
+      ([, entry]) => entry.redistribution === "linkOnly",
+    );
+    expect(linkOnlyEntry).toBeDefined();
+    const [ref] = linkOnlyEntry!;
+    const report = checkIconCompliance(ref);
     expect(report.allowed).toBe(false);
     expect(report.redistribution).toBe("linkOnly");
   });

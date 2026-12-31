@@ -7,6 +7,7 @@ import type {
 } from "../types.js";
 
 const DEFAULT_MIN_CONTRAST = 3.0;
+const DEFAULT_LIGHT_MIN_CONTRAST = 1.65;
 
 function unwrapMeta(icon: ResolvedIcon | IconMeta): IconMeta {
   return "meta" in icon ? icon.meta : icon;
@@ -15,9 +16,13 @@ function unwrapMeta(icon: ResolvedIcon | IconMeta): IconMeta {
 /**
  * Resolves the optimal SVG variant for an icon on a given surface theme (`light` or `dark`).
  *
- * - For `variant === "color"`: checks WCAG 2.1 contrast against `#FFFFFF` (light) or
- *   `#09090B` (dark). If below `minContrast` (default `3.0`), switches to
- *   `lowContrastFallback` (`"square-bg"` or `"circle-bg"` or `"mono"`).
+ * - For `variant === "color"`:
+ *   - On `light` surfaces (`#FFFFFF`), vibrant saturated brand logos (`>= 1.65`, e.g. NVIDIA green,
+ *     Cloudflare orange, Alibaba orange, Perplexity teal) stay crisp as transparent `"color"`
+ *     without wrapping in an ugly dark box. Only genuinely white/ultra-pale marks (`< 1.65`)
+ *     fall back to `lowContrastFallback`.
+ *   - On `dark` surfaces (`#09090B`), full WCAG `3.0` protection switches dark-ink marks to
+ *     `lowContrastFallback` (`"square-bg"` — white tile — or `"circle-bg"` or `"mono"`).
  * - For `usesCurrentColor` icons:
  *   - In `renderMode: "inline"`, `currentColor` inherits CSS text color and stays legible
  *     in both themes, so `"color"` is kept.
@@ -35,7 +40,9 @@ export function resolveAdaptiveVariant(
   const variant = options.variant ?? "color";
   const theme = options.theme ?? "light";
   const lowContrastFallback = options.lowContrastFallback ?? "square-bg";
-  const minContrast = options.minContrast ?? DEFAULT_MIN_CONTRAST;
+  const minContrast =
+    options.minContrast ??
+    (theme === "light" ? DEFAULT_LIGHT_MIN_CONTRAST : DEFAULT_MIN_CONTRAST);
   const renderMode = options.renderMode ?? "inline";
 
   if (variant === "square-bg" || variant === "circle-bg") {

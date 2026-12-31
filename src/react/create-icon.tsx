@@ -34,7 +34,7 @@ export const AdaptiveIconView: FC<AdaptiveIconRenderInput> = ({
   variant = "color",
   theme = "auto",
   lowContrastFallback = "square-bg",
-  minContrast = 3.0,
+  minContrast,
   size = 24,
   baseUrl,
   title,
