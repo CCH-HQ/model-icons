@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.27",
-  "iconCount": 428,
-  "variantCount": 1712,
+  "packageVersion": "0.1.28",
+  "iconCount": 436,
+  "variantCount": 1744,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 217,
-    "provider": 143,
+    "org": 221,
+    "provider": 147,
     "subbrand": 32,
     "client": 36
   },
   "contrastStats": {
     "usesCurrentColor": 117,
-    "lowContrastLight": 55,
-    "lowContrastDark": 54
+    "lowContrastLight": 57,
+    "lowContrastDark": 58
   },
   "registryStats": {
-    "modelsIndexed": 4852,
+    "modelsIndexed": 4916,
     "bindingsIndexed": 4620,
-    "exactLookupEntries": 6555,
-    "vendorsIndexed": 1146
+    "exactLookupEntries": 6615,
+    "vendorsIndexed": 1162
   },
   "icons": [
     {
@@ -2691,6 +2691,76 @@
       }
     },
     {
+      "slug": "cloudinary",
+      "componentName": "Cloudinary",
+      "displayName": "Cloudinary",
+      "category": "org",
+      "entityRefs": [
+        "org:cloudinary/cloudinary"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/cloudinary.svg",
+      "rightsUrl": "https://cloudinary.com/",
+      "lightContrast": 7.29,
+      "darkContrast": 2.73,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#F8FAFC",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/cloudinary.svg",
+        "mono": "mono/cloudinary.svg",
+        "square-bg": "square-bg/cloudinary.svg",
+        "circle-bg": "circle-bg/cloudinary.svg"
+      },
+      "digests": {
+        "color": "sha256:58c0b17e290877f216aa185e5d33334fc92e09af1360c3cf9c789e7be7c96375",
+        "mono": "sha256:c350cef90beb7e80a412437f63f20fb44e449c2237cff21f5c7f39ce78877d61",
+        "square-bg": "sha256:9e6016260bcbb413f912558890cd04173d25a87ad23588cbe4708a559b363df9",
+        "circle-bg": "sha256:d9fccf7107de9c441d36699c6263260de723ddc6e647340cab6c64222a2a1415"
+      }
+    },
+    {
+      "slug": "cloudinary-api",
+      "componentName": "CloudinaryApi",
+      "displayName": "Cloudinary Programmable Media",
+      "category": "provider",
+      "entityRefs": [
+        "provider:cloudinary/cloudinary-api"
+      ],
+      "aliases": [
+        "cloudinary/cloudinary-api"
+      ],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/cloudinary.svg",
+      "rightsUrl": "https://cloudinary.com/",
+      "lightContrast": 7.29,
+      "darkContrast": 2.73,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#F8FAFC",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/cloudinary-api.svg",
+        "mono": "mono/cloudinary-api.svg",
+        "square-bg": "square-bg/cloudinary-api.svg",
+        "circle-bg": "circle-bg/cloudinary-api.svg"
+      },
+      "digests": {
+        "color": "sha256:58c0b17e290877f216aa185e5d33334fc92e09af1360c3cf9c789e7be7c96375",
+        "mono": "sha256:c350cef90beb7e80a412437f63f20fb44e449c2237cff21f5c7f39ce78877d61",
+        "square-bg": "sha256:9e6016260bcbb413f912558890cd04173d25a87ad23588cbe4708a559b363df9",
+        "circle-bg": "sha256:d9fccf7107de9c441d36699c6263260de723ddc6e647340cab6c64222a2a1415"
+      }
+    },
+    {
       "slug": "clova-studio",
       "componentName": "ClovaStudio",
       "displayName": "NAVER Cloud CLOVA Studio",
@@ -4870,6 +4940,76 @@
       }
     },
     {
+      "slug": "fly-cloud",
+      "componentName": "FlyCloud",
+      "displayName": "Fly.io Cloud",
+      "category": "provider",
+      "entityRefs": [
+        "provider:fly-io/fly-cloud"
+      ],
+      "aliases": [
+        "fly-io/fly-cloud"
+      ],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/flydotio.svg",
+      "rightsUrl": "https://docs.fly.io/about/brand",
+      "lightContrast": 15.57,
+      "darkContrast": 1.28,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#F8FAFC",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/fly-cloud.svg",
+        "mono": "mono/fly-cloud.svg",
+        "square-bg": "square-bg/fly-cloud.svg",
+        "circle-bg": "circle-bg/fly-cloud.svg"
+      },
+      "digests": {
+        "color": "sha256:afee7c3b45bce816bfc9a83cb8adde7ab3e059ab31b9cd4b74c2115f7309e100",
+        "mono": "sha256:49564d956527faa85b8498f234a7ea5bfa835747e3bde967f8c4f2b30f0b396a",
+        "square-bg": "sha256:c277d0498526ffaecdc78ec3d6f2067b49cae11020e64b336798ac0175eccdd4",
+        "circle-bg": "sha256:2553d9adb70372e91afffdecfad72a9b4f56e1e043f20d816e073125fbf69184"
+      }
+    },
+    {
+      "slug": "fly-io",
+      "componentName": "FlyIo",
+      "displayName": "Fly.io",
+      "category": "org",
+      "entityRefs": [
+        "org:fly-io/fly-io"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/flydotio.svg",
+      "rightsUrl": "https://docs.fly.io/about/brand",
+      "lightContrast": 15.57,
+      "darkContrast": 1.28,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#F8FAFC",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/fly-io.svg",
+        "mono": "mono/fly-io.svg",
+        "square-bg": "square-bg/fly-io.svg",
+        "circle-bg": "circle-bg/fly-io.svg"
+      },
+      "digests": {
+        "color": "sha256:afee7c3b45bce816bfc9a83cb8adde7ab3e059ab31b9cd4b74c2115f7309e100",
+        "mono": "sha256:49564d956527faa85b8498f234a7ea5bfa835747e3bde967f8c4f2b30f0b396a",
+        "square-bg": "sha256:c277d0498526ffaecdc78ec3d6f2067b49cae11020e64b336798ac0175eccdd4",
+        "circle-bg": "sha256:2553d9adb70372e91afffdecfad72a9b4f56e1e043f20d816e073125fbf69184"
+      }
+    },
+    {
       "slug": "fraunhofer",
       "componentName": "Fraunhofer",
       "displayName": "Fraunhofer IAIS",
@@ -5750,6 +5890,76 @@
         "mono": "sha256:855719f2ee2951623ac829623787ca9f24b72b471fabc8fb60dbb513a5e7339b",
         "square-bg": "sha256:a32ec8ff3b5e6bf18bd75b06cdf53b12b2f744764a920a06df23b0b7d159a507",
         "circle-bg": "sha256:6b0dff6f460fb03fb3d0f8f249baafe3c5c6e139744a21ba2750ffe846c0b0b4"
+      }
+    },
+    {
+      "slug": "hetzner",
+      "componentName": "Hetzner",
+      "displayName": "Hetzner Online",
+      "category": "org",
+      "entityRefs": [
+        "org:hetzner/hetzner"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/hetzner.svg",
+      "rightsUrl": "https://www.hetzner.com/",
+      "lightContrast": 5.36,
+      "darkContrast": 3.71,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#F8FAFC",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/hetzner.svg",
+        "mono": "mono/hetzner.svg",
+        "square-bg": "square-bg/hetzner.svg",
+        "circle-bg": "circle-bg/hetzner.svg"
+      },
+      "digests": {
+        "color": "sha256:58fa38bdddee95d5af754624f12e1f20c169a5932842b308350c8f316672420d",
+        "mono": "sha256:d880b1cbca04812500144e7cefacd04c8752257dc3c5a51690a869a2f8a81886",
+        "square-bg": "sha256:0d761d8e5974fdfeeb0737ee6a58d731a6fb3b03d9aed0996aafc12b91e7747e",
+        "circle-bg": "sha256:80b4acf0caad571e30b52d930b3f8b8f94942b1527719664fa756b56c5c3f2e1"
+      }
+    },
+    {
+      "slug": "hetzner-cloud",
+      "componentName": "HetznerCloud",
+      "displayName": "Hetzner Cloud",
+      "category": "provider",
+      "entityRefs": [
+        "provider:hetzner/hetzner-cloud"
+      ],
+      "aliases": [
+        "hetzner/hetzner-cloud"
+      ],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/hetzner.svg",
+      "rightsUrl": "https://www.hetzner.com/",
+      "lightContrast": 5.36,
+      "darkContrast": 3.71,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#F8FAFC",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/hetzner-cloud.svg",
+        "mono": "mono/hetzner-cloud.svg",
+        "square-bg": "square-bg/hetzner-cloud.svg",
+        "circle-bg": "circle-bg/hetzner-cloud.svg"
+      },
+      "digests": {
+        "color": "sha256:58fa38bdddee95d5af754624f12e1f20c169a5932842b308350c8f316672420d",
+        "mono": "sha256:d880b1cbca04812500144e7cefacd04c8752257dc3c5a51690a869a2f8a81886",
+        "square-bg": "sha256:0d761d8e5974fdfeeb0737ee6a58d731a6fb3b03d9aed0996aafc12b91e7747e",
+        "circle-bg": "sha256:80b4acf0caad571e30b52d930b3f8b8f94942b1527719664fa756b56c5c3f2e1"
       }
     },
     {
@@ -13402,6 +13612,76 @@
         "mono": "sha256:90779567c235f645bfeace37a09fa2265d2632f28ddc739a1457a5f8208d406c",
         "square-bg": "sha256:972ec74e2e17f83488edf5dc39d78a0e57ede0f5bd17913b5f886e506bca26e0",
         "circle-bg": "sha256:78a783d4a94b6507285db876e9c22ccf390b6602954685bcac54b989d7a775fb"
+      }
+    },
+    {
+      "slug": "turso",
+      "componentName": "Turso",
+      "displayName": "Turso",
+      "category": "org",
+      "entityRefs": [
+        "org:turso/turso"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/turso.svg",
+      "rightsUrl": "https://turso.tech/",
+      "lightContrast": 1.34,
+      "darkContrast": 14.86,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#0F172A",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/turso.svg",
+        "mono": "mono/turso.svg",
+        "square-bg": "square-bg/turso.svg",
+        "circle-bg": "circle-bg/turso.svg"
+      },
+      "digests": {
+        "color": "sha256:a4c79166818a5900657e40b51b2d4186fe2c47e7770f3a6c408976a810fadf2a",
+        "mono": "sha256:0a28aea1b549c2f5d5886c3fa739660577b86ca9c0aeaf393f97e822c96ec241",
+        "square-bg": "sha256:4e449e210a050a8ac2c3f937ddcb5113b3f17f02ad91c5bdf86c67cefce66dd8",
+        "circle-bg": "sha256:e1e885bf6a0073b90502d83636c1880b5fe294a860c3371c8549918d1bdccc93"
+      }
+    },
+    {
+      "slug": "turso-cloud",
+      "componentName": "TursoCloud",
+      "displayName": "Turso Cloud",
+      "category": "provider",
+      "entityRefs": [
+        "provider:turso/turso-cloud"
+      ],
+      "aliases": [
+        "turso/turso-cloud"
+      ],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/turso.svg",
+      "rightsUrl": "https://turso.tech/",
+      "lightContrast": 1.34,
+      "darkContrast": 14.86,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#0F172A",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/turso-cloud.svg",
+        "mono": "mono/turso-cloud.svg",
+        "square-bg": "square-bg/turso-cloud.svg",
+        "circle-bg": "circle-bg/turso-cloud.svg"
+      },
+      "digests": {
+        "color": "sha256:a4c79166818a5900657e40b51b2d4186fe2c47e7770f3a6c408976a810fadf2a",
+        "mono": "sha256:0a28aea1b549c2f5d5886c3fa739660577b86ca9c0aeaf393f97e822c96ec241",
+        "square-bg": "sha256:4e449e210a050a8ac2c3f937ddcb5113b3f17f02ad91c5bdf86c67cefce66dd8",
+        "circle-bg": "sha256:e1e885bf6a0073b90502d83636c1880b5fe294a860c3371c8549918d1bdccc93"
       }
     },
     {
