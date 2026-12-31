@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.26",
-  "iconCount": 424,
-  "variantCount": 1696,
+  "packageVersion": "0.1.27",
+  "iconCount": 428,
+  "variantCount": 1712,
   "variants": [
     "color",
     "mono",
@@ -11,7 +11,7 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 213,
+    "org": 217,
     "provider": 143,
     "subbrand": 32,
     "client": 36
@@ -19,13 +19,13 @@
   "contrastStats": {
     "usesCurrentColor": 117,
     "lowContrastLight": 55,
-    "lowContrastDark": 53
+    "lowContrastDark": 54
   },
   "registryStats": {
-    "modelsIndexed": 4798,
-    "bindingsIndexed": 4609,
-    "exactLookupEntries": 6501,
-    "vendorsIndexed": 1126
+    "modelsIndexed": 4852,
+    "bindingsIndexed": 4620,
+    "exactLookupEntries": 6555,
+    "vendorsIndexed": 1146
   },
   "icons": [
     {
@@ -2232,6 +2232,40 @@
       }
     },
     {
+      "slug": "carto",
+      "componentName": "Carto",
+      "displayName": "CARTO",
+      "category": "org",
+      "entityRefs": [
+        "org:carto/carto"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/carto.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 4.52,
+      "darkContrast": 4.4,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/carto.svg",
+        "mono": "mono/carto.svg",
+        "square-bg": "square-bg/carto.svg",
+        "circle-bg": "circle-bg/carto.svg"
+      },
+      "digests": {
+        "color": "sha256:fe5b1f2cbf4718a0570c3efbd1c3def6cdb39c559a307ca071688f6eecf3078c",
+        "mono": "sha256:386a0e4fdbc8873d68ab3f65d8d1141f00376d5458b6fa399e469c0e231d4b3b",
+        "square-bg": "sha256:d96638ec0222438da990a7fccdfa169c8ec39a855d8aa07baf79585433297aab",
+        "circle-bg": "sha256:c3292a34c198cf10427b5347462d3254ae4714e62abf31d36427e6dc167c1b54"
+      }
+    },
+    {
       "slug": "cerebras",
       "componentName": "Cerebras",
       "displayName": "Cerebras",
@@ -4116,6 +4150,40 @@
         "mono": "sha256:1dac7c14d281d073923c70c909e0932dd66229ce775714925d1c87d05b303269",
         "square-bg": "sha256:9c145fce03ff32a438f8aa3ed20d8d5b4e2ab9682549f47a69aeddf28be9f799",
         "circle-bg": "sha256:f825048dd0661dc8b84329937c2b0353718e48120aaec7149012eafabba93127"
+      }
+    },
+    {
+      "slug": "egnyte",
+      "componentName": "Egnyte",
+      "displayName": "Egnyte",
+      "category": "org",
+      "entityRefs": [
+        "org:egnyte/egnyte"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/egnyte.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 3.65,
+      "darkContrast": 5.46,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/egnyte.svg",
+        "mono": "mono/egnyte.svg",
+        "square-bg": "square-bg/egnyte.svg",
+        "circle-bg": "circle-bg/egnyte.svg"
+      },
+      "digests": {
+        "color": "sha256:19111559692b6214f821bed3b9813e3aab7aa3e93663d24792877cad57161bda",
+        "mono": "sha256:26699145c0f0182b2475757a14e8fe430ad68269740a18f0fb1f72988edc18eb",
+        "square-bg": "sha256:1015cc3b2b94d45f3b0b3347d7c94e344ebb233540db0b54574b129d370d1b91",
+        "circle-bg": "sha256:4890a150648854fe6a786bc620560aff091173f0c150cd1f5f9fd2719cdc325e"
       }
     },
     {
@@ -8152,6 +8220,40 @@
         "mono": "sha256:496724ca5dc297b646881cb754cc474ca414fed46c4fb938a186ec88cfc45749",
         "square-bg": "sha256:7003d72c495fb73e5e79c0d15bf1b45a926d9c3d7cea0ee4b658eabb2360b95d",
         "circle-bg": "sha256:2f01d0a6cbc191eeb6271755aa8d9669a03b4d607732487a4fd9e18cd9aa9030"
+      }
+    },
+    {
+      "slug": "mapbox",
+      "componentName": "Mapbox",
+      "displayName": "Mapbox",
+      "category": "org",
+      "entityRefs": [
+        "org:mapbox/mapbox"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/mapbox.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 21,
+      "darkContrast": 1.06,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/mapbox.svg",
+        "mono": "mono/mapbox.svg",
+        "square-bg": "square-bg/mapbox.svg",
+        "circle-bg": "circle-bg/mapbox.svg"
+      },
+      "digests": {
+        "color": "sha256:06ed515e6acbe8a9679fe9d128184684eabc8ba0872fd54e7470afcca8fba420",
+        "mono": "sha256:8c5a2cba45d63d584f522ce2aa8e345b472d8fb354b76b38707edcf01cdb77de",
+        "square-bg": "sha256:cfd891f114d3da7da3e97c9a02a7cd7893b4ec8af5fbaa1eb627ce932c03fdee",
+        "circle-bg": "sha256:7f0a31381846bd03bfae4a51135cfa96476c18b4291587ca8eb7443312463f7a"
       }
     },
     {
@@ -13408,6 +13510,40 @@
         "mono": "sha256:dce3052f58b47a3ddd8d4827394de9e184a8af35b6518447d75f8989281f44ed",
         "square-bg": "sha256:40cd6ecdc610ba3bc57a4dba7e70aa9cdfc4e7729f80b669f2a177782f099dff",
         "circle-bg": "sha256:f9ebfa2a380ae99a5f54204225c890e9d06a1c64fc7ff22675f23072c5fca60d"
+      }
+    },
+    {
+      "slug": "uipath",
+      "componentName": "Uipath",
+      "displayName": "UiPath",
+      "category": "org",
+      "entityRefs": [
+        "org:uipath/uipath"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/uipath.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 3.53,
+      "darkContrast": 5.64,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/uipath.svg",
+        "mono": "mono/uipath.svg",
+        "square-bg": "square-bg/uipath.svg",
+        "circle-bg": "circle-bg/uipath.svg"
+      },
+      "digests": {
+        "color": "sha256:c8846ae831458e4acba1f0e9a8bb596a5ebf2c2662503e692b7befdada60bc70",
+        "mono": "sha256:4862691b2584d37d072a1ff3ab7f5be3347f72ef2545e25b3d7951d1d49723de",
+        "square-bg": "sha256:af969f988cd5c63cfc3603d3bfd42a72d03231f3dc39da8948a28662abb7fdcd",
+        "circle-bg": "sha256:90c1528551eea0a636f545f8c8170afb30e1f59fb151e4287fcb49862035ca48"
       }
     },
     {
