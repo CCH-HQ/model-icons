@@ -21,6 +21,7 @@ export { AionLabsApi } from "./aion-labs-api.js";
 export { AlephAlpha } from "./aleph-alpha.js";
 export { Alibaba } from "./alibaba.js";
 export { AlibabaCloud } from "./alibabacloud.js";
+export { Allegro } from "./allegro.js";
 export { AllenAI } from "./allenai.js";
 export { AMD } from "./amd.js";
 export { Amp } from "./amp.js";

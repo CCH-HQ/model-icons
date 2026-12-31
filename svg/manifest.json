@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.22",
-  "iconCount": 409,
-  "variantCount": 1636,
+  "packageVersion": "0.1.23",
+  "iconCount": 410,
+  "variantCount": 1640,
   "variants": [
     "color",
     "mono",
@@ -11,7 +11,7 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 200,
+    "org": 201,
     "provider": 141,
     "subbrand": 32,
     "client": 36
@@ -22,10 +22,10 @@
     "lowContrastDark": 47
   },
   "registryStats": {
-    "modelsIndexed": 4562,
+    "modelsIndexed": 4620,
     "bindingsIndexed": 4569,
-    "exactLookupEntries": 6228,
-    "vendorsIndexed": 1054
+    "exactLookupEntries": 6286,
+    "vendorsIndexed": 1074
   },
   "icons": [
     {
@@ -824,6 +824,40 @@
         "mono": "sha256:a6dafbe610d5d6f7ae898a6f1cde3d125270397973c4658fd31e40f0949bb45e",
         "square-bg": "sha256:43f5b654f52ec05a46faf879d7fe3481a545fff6d9bea5addbdc182d20d6863e",
         "circle-bg": "sha256:27806d5a70bf2596f6f8b81b033129e820b057e30620d63b267920006abc266f"
+      }
+    },
+    {
+      "slug": "allegro",
+      "componentName": "Allegro",
+      "displayName": "Allegro ML Research",
+      "category": "org",
+      "entityRefs": [
+        "org:allegro/allegro"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/allegro.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 3.13,
+      "darkContrast": 6.36,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#111827",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/allegro.svg",
+        "mono": "mono/allegro.svg",
+        "square-bg": "square-bg/allegro.svg",
+        "circle-bg": "circle-bg/allegro.svg"
+      },
+      "digests": {
+        "color": "sha256:219fd7aff0cc1265f046f1d5081de5ed8e1ee58f1d6e473d4022d010ea9f848b",
+        "mono": "sha256:8fa436de843c091bd52bf14eafde291354510ed08200469026d53678c2250aee",
+        "square-bg": "sha256:53c86ad71439e3f07a61a38aa713fadd161fbe360b6b9304424ea524d0898d87",
+        "circle-bg": "sha256:6d489490dac3fcc0ab69ea5caf1b7ab1e4f8d646ea38a0551b7bf64fded68208"
       }
     },
     {
