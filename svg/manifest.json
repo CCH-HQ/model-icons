@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.24",
-  "iconCount": 414,
-  "variantCount": 1656,
+  "packageVersion": "0.1.25",
+  "iconCount": 416,
+  "variantCount": 1664,
   "variants": [
     "color",
     "mono",
@@ -11,7 +11,7 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 207,
+    "org": 209,
     "provider": 139,
     "subbrand": 32,
     "client": 36
@@ -19,13 +19,13 @@
   "contrastStats": {
     "usesCurrentColor": 117,
     "lowContrastLight": 53,
-    "lowContrastDark": 49
+    "lowContrastDark": 51
   },
   "registryStats": {
-    "modelsIndexed": 4679,
-    "bindingsIndexed": 4595,
-    "exactLookupEntries": 6366,
-    "vendorsIndexed": 1091
+    "modelsIndexed": 4798,
+    "bindingsIndexed": 4609,
+    "exactLookupEntries": 6501,
+    "vendorsIndexed": 1111
   },
   "icons": [
     {
@@ -8085,6 +8085,40 @@
       }
     },
     {
+      "slug": "matternet",
+      "componentName": "Matternet",
+      "displayName": "Matternet",
+      "category": "org",
+      "entityRefs": [
+        "org:matternet/matternet"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/matternet.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 16.4,
+      "darkContrast": 1.21,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/matternet.svg",
+        "mono": "mono/matternet.svg",
+        "square-bg": "square-bg/matternet.svg",
+        "circle-bg": "circle-bg/matternet.svg"
+      },
+      "digests": {
+        "color": "sha256:dd2cd6c28230f3092929b315c3a7f8383337465312576b713bbead0b1a8daf56",
+        "mono": "sha256:6b61b891e22c256862f12fdce3969aa4087dc35c46453a051dda997ad0f6a38a",
+        "square-bg": "sha256:e050944d7b0fea55cd050095a6c8b78cefa3c74abafffa08d342a26ff8b9695e",
+        "circle-bg": "sha256:6bd3c4f108d7ffd6f74565b5b9dc0160acb2d883c2d7c688e0b371bd55a2fad8"
+      }
+    },
+    {
       "slug": "max-planck",
       "componentName": "MaxPlanck",
       "displayName": "Max Planck Institute for Intelligent Systems",
@@ -9928,6 +9962,40 @@
         "mono": "sha256:ebb2166dd84b826d48d2cc07fb6bd1072ce1d4cbc3b48813a7ba1832bd0b205f",
         "square-bg": "sha256:776c63aa7db7780d527cd4fbdf068338ceb9f54ad872561800ce5f8522fc55f7",
         "circle-bg": "sha256:b5f242d80844fcae296f9c4e2c363f9392cae0874ab8f86e9e85feb87911d51c"
+      }
+    },
+    {
+      "slug": "palantir",
+      "componentName": "Palantir",
+      "displayName": "Palantir Technologies",
+      "category": "org",
+      "entityRefs": [
+        "org:palantir/palantir"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/palantir.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 18.89,
+      "darkContrast": 1.05,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/palantir.svg",
+        "mono": "mono/palantir.svg",
+        "square-bg": "square-bg/palantir.svg",
+        "circle-bg": "circle-bg/palantir.svg"
+      },
+      "digests": {
+        "color": "sha256:5def38c9b8b01b092f57d0be95ab8bddec91f7b9de1804eab8bade88e7b79d92",
+        "mono": "sha256:eb42a2f3ef0d09b8844d7cc595cf34a2d7fe8ed40f4e29efacb2b59db048af3a",
+        "square-bg": "sha256:f8092da1976ea9e168794d97dd166ba97c31e8e5acd868191b57683cc6241e3f",
+        "circle-bg": "sha256:8e7661036c99a93d32b2a38b1f14c7e72efc122fda56f37cec23111f09537bb4"
       }
     },
     {
