@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.23",
-  "iconCount": 410,
-  "variantCount": 1640,
+  "packageVersion": "0.1.24",
+  "iconCount": 414,
+  "variantCount": 1656,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 201,
-    "provider": 141,
+    "org": 207,
+    "provider": 139,
     "subbrand": 32,
     "client": 36
   },
   "contrastStats": {
     "usesCurrentColor": 117,
     "lowContrastLight": 53,
-    "lowContrastDark": 47
+    "lowContrastDark": 49
   },
   "registryStats": {
-    "modelsIndexed": 4620,
-    "bindingsIndexed": 4569,
-    "exactLookupEntries": 6286,
-    "vendorsIndexed": 1074
+    "modelsIndexed": 4679,
+    "bindingsIndexed": 4595,
+    "exactLookupEntries": 6366,
+    "vendorsIndexed": 1091
   },
   "icons": [
     {
@@ -3317,21 +3317,26 @@
       "slug": "crusoe",
       "componentName": "Crusoe",
       "displayName": "Crusoe",
-      "category": "provider",
-      "entityRefs": [],
-      "aliases": [],
+      "category": "org",
+      "entityRefs": [
+        "org:crusoe/crusoe",
+        "provider:crusoe/crusoe"
+      ],
+      "aliases": [
+        "crusoe/crusoe"
+      ],
       "license": "MIT",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/crusoe-color.svg",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/crusoe-color.svg",
       "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
       "lightContrast": 6.67,
       "darkContrast": 11.73,
       "usesCurrentColor": false,
       "lowContrastLight": false,
       "lowContrastDark": false,
-      "tileBackground": "#FFFFFF",
-      "tileForegroundHint": "dark",
+      "tileBackground": "#111827",
+      "tileForegroundHint": "light",
       "files": {
         "color": "color/crusoe.svg",
         "mono": "mono/crusoe.svg",
@@ -3339,10 +3344,10 @@
         "circle-bg": "circle-bg/crusoe.svg"
       },
       "digests": {
-        "color": "sha256:5f2ff37d073da6d9b54bc4db2183c2f07c8b8acd15b0194c2734342ff6a6d3ec",
+        "color": "sha256:ea78cee0c1ca89178562f5817ae364e03a72289453d8f5f29c28bcac6aca7cd9",
         "mono": "sha256:fe846c921ac89fc30cc3f994eb2f38f2c89789434e9106cb57c16bcd0351b2f9",
-        "square-bg": "sha256:de705cf6b9a8b005ca6e937af44ca9411c83f701cef3d661cb5340e9ec18fb1e",
-        "circle-bg": "sha256:5dfcc36eba7f345c8124c2be749703e30687a4f380c114a2faf7be8031430536"
+        "square-bg": "sha256:4ba09efc26f6309fd18f2973e2cfd9ef8bba2c3b4e8c33d5591895a27b11febd",
+        "circle-bg": "sha256:4b3b57ffa56b8c6d6dcdb7e12bc42aa2b391dc0d39936c852c13226857fdc796"
       }
     },
     {
@@ -7276,13 +7281,18 @@
       "slug": "langfuse",
       "componentName": "LangFuse",
       "displayName": "Langfuse",
-      "category": "provider",
-      "entityRefs": [],
-      "aliases": [],
+      "category": "org",
+      "entityRefs": [
+        "org:langfuse/langfuse",
+        "provider:langfuse/langfuse"
+      ],
+      "aliases": [
+        "langfuse/langfuse"
+      ],
       "license": "MIT",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/langfuse-color.svg",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/langfuse-color.svg",
       "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
       "lightContrast": 3.01,
       "darkContrast": 7.13,
@@ -10656,6 +10666,43 @@
       }
     },
     {
+      "slug": "qdrant",
+      "componentName": "Qdrant",
+      "displayName": "Qdrant",
+      "category": "org",
+      "entityRefs": [
+        "org:qdrant/qdrant",
+        "provider:qdrant/qdrant"
+      ],
+      "aliases": [
+        "qdrant/qdrant"
+      ],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/qdrant.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 4.77,
+      "darkContrast": 4.17,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/qdrant.svg",
+        "mono": "mono/qdrant.svg",
+        "square-bg": "square-bg/qdrant.svg",
+        "circle-bg": "circle-bg/qdrant.svg"
+      },
+      "digests": {
+        "color": "sha256:801960b554b8a57f89b4410d0eeec106d5d0cbd521095d4ff42dda48d7539697",
+        "mono": "sha256:245472b7f24519fcb2194ecd0f6f431d61f28c5e0b2a6eae5d3445f8fcd612d4",
+        "square-bg": "sha256:071c5edd901d2a916c64680d47201edb3f7fe14d347de762f6f95d010b6f1bb9",
+        "circle-bg": "sha256:bc97cd93cdad57b216f199af1336e9bac667d5bd7f438da27e6c0f73fccaf87e"
+      }
+    },
+    {
       "slug": "qiniu",
       "componentName": "Qiniu",
       "displayName": "Qiniu AI",
@@ -10800,6 +10847,43 @@
         "mono": "sha256:4aaf374a444629c1862ea68180553934969569326b54d63e3f258066d69d7049",
         "square-bg": "sha256:30d8a2ccc688c33055b6e5324257695631caced1b7f7b42ce9e267c06f2ed976",
         "circle-bg": "sha256:3c6869f7f07d33631cc6eb1935229d8cbbe34d03fe1ecd5ddae77b08ab7c339f"
+      }
+    },
+    {
+      "slug": "railway",
+      "componentName": "Railway",
+      "displayName": "Railway",
+      "category": "org",
+      "entityRefs": [
+        "org:railway/railway",
+        "provider:railway/railway"
+      ],
+      "aliases": [
+        "railway/railway"
+      ],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/railway.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 19.48,
+      "darkContrast": 1.02,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/railway.svg",
+        "mono": "mono/railway.svg",
+        "square-bg": "square-bg/railway.svg",
+        "circle-bg": "circle-bg/railway.svg"
+      },
+      "digests": {
+        "color": "sha256:6a1bda582ddf16fe81884bf6205258ecb9eaa25f873dcc15496032adc6c1ee93",
+        "mono": "sha256:059681620ee768b076f0dbc6966891b38ba5f00b3ff29a036bb2a7c6082c6f20",
+        "square-bg": "sha256:a8490296a7a1ab5a90eaa5545db3835fc1b0deb29915ec463abefad82024ec48",
+        "circle-bg": "sha256:98dfcad8b9b2ade1934a5ac594a11312dc6c27f8be5cd851e9d9a4cf401cf9f2"
       }
     },
     {
@@ -11112,6 +11196,43 @@
         "mono": "sha256:0edeac17721068667cb60cc19ad172d5edca80d862d4e468e52adb0ac5fdb204",
         "square-bg": "sha256:49f4dfb56d4a8e2205f6a11989c7e765c510448534aae1f652195fc9d93d5536",
         "circle-bg": "sha256:36ed27984c309fd20151021697a397142b170e992cf3f31558f39777862c5cb7"
+      }
+    },
+    {
+      "slug": "render",
+      "componentName": "Render",
+      "displayName": "Render",
+      "category": "org",
+      "entityRefs": [
+        "org:render/render",
+        "provider:render/render"
+      ],
+      "aliases": [
+        "render/render"
+      ],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/render.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 21,
+      "darkContrast": 1.06,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/render.svg",
+        "mono": "mono/render.svg",
+        "square-bg": "square-bg/render.svg",
+        "circle-bg": "circle-bg/render.svg"
+      },
+      "digests": {
+        "color": "sha256:0da8553671101f7067b3950b556ecc0af2a91f22edaec31d866633f5acbdc5a3",
+        "mono": "sha256:79417f1908317ad962538beff19735c08b9c00aaafc7fbc7c2df7f406a828d4e",
+        "square-bg": "sha256:4a7a940467615153a31cc189391f31a30324f3de6b94545253dd640446e37a53",
+        "circle-bg": "sha256:7737fa472c1ee95e5229c275917b1275a96934e5ff3853184128a160c7055206"
       }
     },
     {
@@ -13112,6 +13233,43 @@
         "mono": "sha256:e796363b6dc6d65a4cba6cbc41fe16c6353f863f0f9590a6324620eea1362f82",
         "square-bg": "sha256:2ce7dcae22594d81f166d24f7f203630a5da20f77852d83ceaa28204bda19dca",
         "circle-bg": "sha256:372662ffc0c25c4297d52b1e341e6fdf32085f2f01c0b0429991eaaaf094b4fe"
+      }
+    },
+    {
+      "slug": "unstructured",
+      "componentName": "Unstructured",
+      "displayName": "Unstructured",
+      "category": "org",
+      "entityRefs": [
+        "org:unstructured/unstructured",
+        "provider:unstructured/unstructured"
+      ],
+      "aliases": [
+        "unstructured/unstructured"
+      ],
+      "license": "MIT",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/unstructured-color.svg",
+      "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
+      "lightContrast": 21,
+      "darkContrast": 12.04,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#0F172A",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/unstructured.svg",
+        "mono": "mono/unstructured.svg",
+        "square-bg": "square-bg/unstructured.svg",
+        "circle-bg": "circle-bg/unstructured.svg"
+      },
+      "digests": {
+        "color": "sha256:f1644983e81ab33955fb7c8b444a31089d823ee57ca618f66b59529565d4bfca",
+        "mono": "sha256:cc90f5ddbced7dd5e70b7cf83bbe2f42daac3216f01428e52d017ae260b09347",
+        "square-bg": "sha256:6f0312fda5a69f921f2cb5c859f4999951741d32bbd744c7bb2942f50e3d7726",
+        "circle-bg": "sha256:228d3c289bcd6c55b6d115ebfc9edb7ca166c6f2c72774f0ae241f52ddb8a290"
       }
     },
     {
