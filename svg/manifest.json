@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.25",
-  "iconCount": 416,
-  "variantCount": 1664,
+  "packageVersion": "0.1.26",
+  "iconCount": 424,
+  "variantCount": 1696,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 209,
-    "provider": 139,
+    "org": 213,
+    "provider": 143,
     "subbrand": 32,
     "client": 36
   },
   "contrastStats": {
     "usesCurrentColor": 117,
-    "lowContrastLight": 53,
-    "lowContrastDark": 51
+    "lowContrastLight": 55,
+    "lowContrastDark": 53
   },
   "registryStats": {
     "modelsIndexed": 4798,
     "bindingsIndexed": 4609,
     "exactLookupEntries": 6501,
-    "vendorsIndexed": 1111
+    "vendorsIndexed": 1126
   },
   "icons": [
     {
@@ -4874,6 +4874,76 @@
       }
     },
     {
+      "slug": "gcore",
+      "componentName": "Gcore",
+      "displayName": "Gcore",
+      "category": "org",
+      "entityRefs": [
+        "org:gcore/gcore"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/gcore.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 3.34,
+      "darkContrast": 5.96,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#0F172A",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/gcore.svg",
+        "mono": "mono/gcore.svg",
+        "square-bg": "square-bg/gcore.svg",
+        "circle-bg": "circle-bg/gcore.svg"
+      },
+      "digests": {
+        "color": "sha256:42ee4be35bb4e0886c379dcb5cec311d925ec1f96eda628604803137805c60f3",
+        "mono": "sha256:0278bed0c8b97e7ed13f348137c9a5e4c09e8d62f00ed88a4633a4c72f25bd8a",
+        "square-bg": "sha256:ab97c3dc83f5c1a876dac188738402cd3d3b4d26a031b069673fcdd3ce85c634",
+        "circle-bg": "sha256:bfac0c007573744206d47d55bd0716031b354402e99a35ba1a9000724700436a"
+      }
+    },
+    {
+      "slug": "gcore-cloud",
+      "componentName": "GcoreCloud",
+      "displayName": "Gcore Cloud",
+      "category": "provider",
+      "entityRefs": [
+        "provider:gcore/gcore-cloud"
+      ],
+      "aliases": [
+        "gcore/gcore-cloud"
+      ],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/gcore.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 3.34,
+      "darkContrast": 5.96,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#0F172A",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/gcore-cloud.svg",
+        "mono": "mono/gcore-cloud.svg",
+        "square-bg": "square-bg/gcore-cloud.svg",
+        "circle-bg": "circle-bg/gcore-cloud.svg"
+      },
+      "digests": {
+        "color": "sha256:42ee4be35bb4e0886c379dcb5cec311d925ec1f96eda628604803137805c60f3",
+        "mono": "sha256:0278bed0c8b97e7ed13f348137c9a5e4c09e8d62f00ed88a4633a4c72f25bd8a",
+        "square-bg": "sha256:ab97c3dc83f5c1a876dac188738402cd3d3b4d26a031b069673fcdd3ce85c634",
+        "circle-bg": "sha256:bfac0c007573744206d47d55bd0716031b354402e99a35ba1a9000724700436a"
+      }
+    },
+    {
       "slug": "gemini",
       "componentName": "Gemini",
       "displayName": "Google Gemini Developer API",
@@ -8218,6 +8288,76 @@
         "mono": "sha256:4ee2a395918ed6a29083f35589d091f20d4b1d79424793009ca36ef4537e0909",
         "square-bg": "sha256:92f6415f448a67dda986bdc658f4a94257a18e4d0f9b725d155e62f65ab70a13",
         "circle-bg": "sha256:ef7fa69e07018d2f0e8576e379a81a76be09554fceea121c7469375f19b7269f"
+      }
+    },
+    {
+      "slug": "meilisearch",
+      "componentName": "Meilisearch",
+      "displayName": "Meilisearch",
+      "category": "org",
+      "entityRefs": [
+        "org:meilisearch/meilisearch"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/meilisearch.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 2.85,
+      "darkContrast": 6.98,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#0F172A",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/meilisearch.svg",
+        "mono": "mono/meilisearch.svg",
+        "square-bg": "square-bg/meilisearch.svg",
+        "circle-bg": "circle-bg/meilisearch.svg"
+      },
+      "digests": {
+        "color": "sha256:33bd5a1943824201f0126329183d18be9355df97937e5334a92a179117ab3464",
+        "mono": "sha256:37762c8f41874133ca7dd6d04fb6d43c884f4f135293227f76383bdf597ddbdb",
+        "square-bg": "sha256:9ed2a1326033f54b8ae910277c04220d1309fe1c45f0c40327bcc05030fbc267",
+        "circle-bg": "sha256:0a7596a4b28082a4c3efb009304e7fb3e4b2987ba39e2b674628b774d09db839"
+      }
+    },
+    {
+      "slug": "meilisearch-cloud",
+      "componentName": "MeilisearchCloud",
+      "displayName": "Meilisearch Cloud",
+      "category": "provider",
+      "entityRefs": [
+        "provider:meilisearch/meilisearch-cloud"
+      ],
+      "aliases": [
+        "meilisearch/meilisearch-cloud"
+      ],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/meilisearch.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 2.85,
+      "darkContrast": 6.98,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#0F172A",
+      "tileForegroundHint": "light",
+      "files": {
+        "color": "color/meilisearch-cloud.svg",
+        "mono": "mono/meilisearch-cloud.svg",
+        "square-bg": "square-bg/meilisearch-cloud.svg",
+        "circle-bg": "circle-bg/meilisearch-cloud.svg"
+      },
+      "digests": {
+        "color": "sha256:33bd5a1943824201f0126329183d18be9355df97937e5334a92a179117ab3464",
+        "mono": "sha256:37762c8f41874133ca7dd6d04fb6d43c884f4f135293227f76383bdf597ddbdb",
+        "square-bg": "sha256:9ed2a1326033f54b8ae910277c04220d1309fe1c45f0c40327bcc05030fbc267",
+        "circle-bg": "sha256:0a7596a4b28082a4c3efb009304e7fb3e4b2987ba39e2b674628b774d09db839"
       }
     },
     {
@@ -12665,6 +12805,76 @@
       }
     },
     {
+      "slug": "temporal",
+      "componentName": "Temporal",
+      "displayName": "Temporal Technologies",
+      "category": "org",
+      "entityRefs": [
+        "org:temporal/temporal"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/temporal.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 21,
+      "darkContrast": 1.06,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#F8FAFC",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/temporal.svg",
+        "mono": "mono/temporal.svg",
+        "square-bg": "square-bg/temporal.svg",
+        "circle-bg": "circle-bg/temporal.svg"
+      },
+      "digests": {
+        "color": "sha256:0be8b2e2f47646d8b0e110aed16d29fde6ea93d9688215c1d52fd5226a6166a7",
+        "mono": "sha256:1a8eb3039c1fc7fd5cd0680c8e685d013b135b4fcb61a25c1b2100650e5073e3",
+        "square-bg": "sha256:efb5f393f366c6cdaa765662e7cfd020d2d81d08c55736eb070ed863c4866f98",
+        "circle-bg": "sha256:cef55483bcb17a5adaac92128c279c405f496f21f3cc4589296fb31077a33b86"
+      }
+    },
+    {
+      "slug": "temporal-cloud",
+      "componentName": "TemporalCloud",
+      "displayName": "Temporal Cloud",
+      "category": "provider",
+      "entityRefs": [
+        "provider:temporal/temporal-cloud"
+      ],
+      "aliases": [
+        "temporal/temporal-cloud"
+      ],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/temporal.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 21,
+      "darkContrast": 1.06,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#F8FAFC",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/temporal-cloud.svg",
+        "mono": "mono/temporal-cloud.svg",
+        "square-bg": "square-bg/temporal-cloud.svg",
+        "circle-bg": "circle-bg/temporal-cloud.svg"
+      },
+      "digests": {
+        "color": "sha256:0be8b2e2f47646d8b0e110aed16d29fde6ea93d9688215c1d52fd5226a6166a7",
+        "mono": "sha256:1a8eb3039c1fc7fd5cd0680c8e685d013b135b4fcb61a25c1b2100650e5073e3",
+        "square-bg": "sha256:efb5f393f366c6cdaa765662e7cfd020d2d81d08c55736eb070ed863c4866f98",
+        "circle-bg": "sha256:cef55483bcb17a5adaac92128c279c405f496f21f3cc4589296fb31077a33b86"
+      }
+    },
+    {
       "slug": "tencent",
       "componentName": "Tencent",
       "displayName": "Tencent",
@@ -14734,6 +14944,76 @@
         "mono": "sha256:74c1b419ff78e806cb7deef5a62f0f09eb449a913c455f921c1aa49a1e7172ad",
         "square-bg": "sha256:cc55bf7ccf9796097080b8e786f4ba16394e1c0381ed71d537f189537dc093f0",
         "circle-bg": "sha256:3e3f497b1d8dc9995dcee192c687933af40416754f7697586c8e3f6b029cc197"
+      }
+    },
+    {
+      "slug": "zyte",
+      "componentName": "Zyte",
+      "displayName": "Zyte",
+      "category": "org",
+      "entityRefs": [
+        "org:zyte/zyte"
+      ],
+      "aliases": [],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/zyte.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 5.13,
+      "darkContrast": 3.88,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#F8FAFC",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/zyte.svg",
+        "mono": "mono/zyte.svg",
+        "square-bg": "square-bg/zyte.svg",
+        "circle-bg": "circle-bg/zyte.svg"
+      },
+      "digests": {
+        "color": "sha256:75aae641deaad2e563c78d4df63d95aab5223121700ff159195c33dd9d7b3a40",
+        "mono": "sha256:10fed51c5b8380fadf9bfb8f83895562de56a13d35d5b1cff00dd827c4500239",
+        "square-bg": "sha256:ba1ca27ac3d4914dc50ceb858265e0ec523a319500b49d81c9d5dee1a41c5264",
+        "circle-bg": "sha256:bd271a589764f03cd5356518b7c9a4f8e2310eb34d6ac3e2806f32cbdd70ea9c"
+      }
+    },
+    {
+      "slug": "zyte-api",
+      "componentName": "ZyteApi",
+      "displayName": "Zyte API",
+      "category": "provider",
+      "entityRefs": [
+        "provider:zyte/zyte-api"
+      ],
+      "aliases": [
+        "zyte/zyte-api"
+      ],
+      "license": "CC0-1.0",
+      "redistribution": "allowed",
+      "origin": "authorized_redrawn",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/zyte.svg",
+      "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+      "lightContrast": 5.13,
+      "darkContrast": 3.88,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#F8FAFC",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/zyte-api.svg",
+        "mono": "mono/zyte-api.svg",
+        "square-bg": "square-bg/zyte-api.svg",
+        "circle-bg": "circle-bg/zyte-api.svg"
+      },
+      "digests": {
+        "color": "sha256:75aae641deaad2e563c78d4df63d95aab5223121700ff159195c33dd9d7b3a40",
+        "mono": "sha256:10fed51c5b8380fadf9bfb8f83895562de56a13d35d5b1cff00dd827c4500239",
+        "square-bg": "sha256:ba1ca27ac3d4914dc50ceb858265e0ec523a319500b49d81c9d5dee1a41c5264",
+        "circle-bg": "sha256:bd271a589764f03cd5356518b7c9a4f8e2310eb34d6ac3e2806f32cbdd70ea9c"
       }
     }
   ]

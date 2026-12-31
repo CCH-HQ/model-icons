@@ -1,6 +1,6 @@
 {
   "name": "@cch-hq/model-icons",
-  "version": "0.1.25",
+  "version": "0.1.26",
   "description": "Registry-backed AI model, vendor, provider, and coding-client SVG icon library with 4 sanitized variants, WCAG automatic light/dark contrast adaptation, and React components.",
   "keywords": [
     "ai",

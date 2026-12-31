@@ -13,7 +13,7 @@ export interface NonAllowedComplianceEntry {
   source: string | null;
 }
 
-export const ICON_SLUGS: readonly string[] = ["01-ai","adobe","adobefirefly","agnes-ai","agnes-api","agora","agora-convo-ai","ai-endpoints","ai-gateway","ai-services","ai21","ai21-studio","ai302","ai360","aihubmix","aimass","aimlapi","aion-labs","aion-labs-api","aleph-alpha","alibaba","alibabacloud","allegro","allenai","amd","amp","antgroup","anthropic","antigravity","anyscale","api","api-platform","apple","arcee","arcee-api","assemblyai","assemblyai-api","atlassian","aws","aya","azure","azureai","baai","baichuan","baidu","baiducloud","bailian","bandlab","baseten","bedrock","bfl","bfl-api","braintrust","brave","brave-search-api","bria","burncloud","bytedance","canva","cartesia","cartesia-api","cerebras","cerebras-inference","character-ai","chatglm","cherrystudio","chutes","civitai","civo","claude","claudecode","cline","cloudflare","clova-studio","codeforces","codegeex","codex","cogvideo","cogview","cohere","cohere-api","cometapi","comfy-org","comfyui","comma-ai","commanda","commandcode","connect","coqui","cortex","coze","crowdin","crusoe","cursor","dalle","databricks","datadog","decart","deepcogito","deepgram","deepgram-api","deepinfra","deepl","deepl-api","deepmind","deepseek","deno-deploy","deutsche-telekom","devin","dify","digitalocean","dothoosh","dotsstudio","doubao","edge-impulse","eleven-api","elevenlabs","empiriolabs","esri","essential","exa","exa-api","exoscale","fal","fal-ai","fastgpt","featherless","firecrawl","firecrawl-api","fireworks","fireworks-api","fishaudio","fishaudio-api","flux","fraunhofer","friendli","gemini","geminicli","gemma","github","githubcopilot","glmv","gmicloud","google","goose","gradient-ai","gradio","greenpt","grok","groq","groqcloud","hailuo","haiper","haiper-api","hedra","hedra-api","hermesagent","higress","huawei","hubspot","huggingface","huggingfacetb","hume","hume-api","hunyuan","hyperbolic","ibm","ideogram","ideogram-api","iflytek","iflytekcloud","inception","inception-api","inceptron","inclusionai","indexteam","inference","inference-api","inference-net","infermatic","infinigence","inflection","intercom","internlm","ionet","jimeng","jina","jina-api","kagi","kakao","kilocode","kimi","kiro","kling","kling-api","kluster","kolors","koyeb","krea","krea-api","kwaipilot","la-plateforme","lambda","langchain","langfuse","langsmith","lg-ai","lightricks","ling","liquid","liquid-api","livekit","llama","llamacloud-api","llamaindex","llava","llmgateway","lmstudio","lobebase","lobehub","longcat-api","lovable","ltx","luma","luma-api","magic","manus","matternet","max-planck","mcp","mediatek-research","meituan","meshy","meshy-api","meta","metaai","microsoft","midjourney","mimo-api","minimax","mistral","modelscope","mojeek","moonshot","morph","mosaic-ai","muse","myshell","n8n","nanobanana","naver","nebius","netlify","newapi","nextbit","nokia-bell-labs","notebooklm","notion","nousresearch","nova","novelai","novita","novita-ai","nubank","nvidia","nvidia-nim","ollama","openai","openai-api","openchat","openclaw","opencode","openhands","openrouter","opensearch-project","openwebui","oppo","oracle","oracle-cloud","orange","ovhcloud","palantir","parasail","perceptron","perplexity","perplexity-api","phala","pi","pika","pinecone","pipecat-ai","pixverse","pixverse-api","planet-labs","platform","poe","poe-api","poolside","poolside-api","ppio","pruna-ai","pruna-api","prunaai","qdrant","qiniu","qoder","qodo","qwen","railway","recraft","recraft-api","redhatai","redis","reflection","reflection-api","reka","reka-api","relace","render","replicate","replit","reve","roblox","roboflow","roocode","runway","runway-api","rwkv","sakana","salesforce","sambacloud","sambanova","sensenova","sensetime","sentry","servicenow","siemens","siliconflow","sillytavern","skywork","snowflake","snyk","sophnet","sora","spark","speechmatics","speechmatics-api","spotify-research","stability","stepfun","streamlake","submodel","suno","sync","sync-api","tavily","tavily-api","telegram","tencent","tencentcloud","tii","together","together-api","token-factory","topaz","topaz-api","toshiba","trae","tripo-api","tripo3d","typesafe","typesafe-api","udio","ultralytics","unionalpha","unsloth","unstructured","upstage","upstage-api","upstash","v0","veed","venice","vercel","vertexai","vidu","vidu-api","viggle","vivo","vllm","volcengine","voyageai","voyageai-api","wafer","wandb","watsonx-ai","wenxin","windsurf","workersai","xai","xiaomi","xinference","xuanyuan","yandex","yi","yuanbao","zai","zalando","zed-industries","zendesk","zenmux","zhipu","zilliz","zilliz-cloud","zoho","zoom"];
+export const ICON_SLUGS: readonly string[] = ["01-ai","adobe","adobefirefly","agnes-ai","agnes-api","agora","agora-convo-ai","ai-endpoints","ai-gateway","ai-services","ai21","ai21-studio","ai302","ai360","aihubmix","aimass","aimlapi","aion-labs","aion-labs-api","aleph-alpha","alibaba","alibabacloud","allegro","allenai","amd","amp","antgroup","anthropic","antigravity","anyscale","api","api-platform","apple","arcee","arcee-api","assemblyai","assemblyai-api","atlassian","aws","aya","azure","azureai","baai","baichuan","baidu","baiducloud","bailian","bandlab","baseten","bedrock","bfl","bfl-api","braintrust","brave","brave-search-api","bria","burncloud","bytedance","canva","cartesia","cartesia-api","cerebras","cerebras-inference","character-ai","chatglm","cherrystudio","chutes","civitai","civo","claude","claudecode","cline","cloudflare","clova-studio","codeforces","codegeex","codex","cogvideo","cogview","cohere","cohere-api","cometapi","comfy-org","comfyui","comma-ai","commanda","commandcode","connect","coqui","cortex","coze","crowdin","crusoe","cursor","dalle","databricks","datadog","decart","deepcogito","deepgram","deepgram-api","deepinfra","deepl","deepl-api","deepmind","deepseek","deno-deploy","deutsche-telekom","devin","dify","digitalocean","dothoosh","dotsstudio","doubao","edge-impulse","eleven-api","elevenlabs","empiriolabs","esri","essential","exa","exa-api","exoscale","fal","fal-ai","fastgpt","featherless","firecrawl","firecrawl-api","fireworks","fireworks-api","fishaudio","fishaudio-api","flux","fraunhofer","friendli","gcore","gcore-cloud","gemini","geminicli","gemma","github","githubcopilot","glmv","gmicloud","google","goose","gradient-ai","gradio","greenpt","grok","groq","groqcloud","hailuo","haiper","haiper-api","hedra","hedra-api","hermesagent","higress","huawei","hubspot","huggingface","huggingfacetb","hume","hume-api","hunyuan","hyperbolic","ibm","ideogram","ideogram-api","iflytek","iflytekcloud","inception","inception-api","inceptron","inclusionai","indexteam","inference","inference-api","inference-net","infermatic","infinigence","inflection","intercom","internlm","ionet","jimeng","jina","jina-api","kagi","kakao","kilocode","kimi","kiro","kling","kling-api","kluster","kolors","koyeb","krea","krea-api","kwaipilot","la-plateforme","lambda","langchain","langfuse","langsmith","lg-ai","lightricks","ling","liquid","liquid-api","livekit","llama","llamacloud-api","llamaindex","llava","llmgateway","lmstudio","lobebase","lobehub","longcat-api","lovable","ltx","luma","luma-api","magic","manus","matternet","max-planck","mcp","mediatek-research","meilisearch","meilisearch-cloud","meituan","meshy","meshy-api","meta","metaai","microsoft","midjourney","mimo-api","minimax","mistral","modelscope","mojeek","moonshot","morph","mosaic-ai","muse","myshell","n8n","nanobanana","naver","nebius","netlify","newapi","nextbit","nokia-bell-labs","notebooklm","notion","nousresearch","nova","novelai","novita","novita-ai","nubank","nvidia","nvidia-nim","ollama","openai","openai-api","openchat","openclaw","opencode","openhands","openrouter","opensearch-project","openwebui","oppo","oracle","oracle-cloud","orange","ovhcloud","palantir","parasail","perceptron","perplexity","perplexity-api","phala","pi","pika","pinecone","pipecat-ai","pixverse","pixverse-api","planet-labs","platform","poe","poe-api","poolside","poolside-api","ppio","pruna-ai","pruna-api","prunaai","qdrant","qiniu","qoder","qodo","qwen","railway","recraft","recraft-api","redhatai","redis","reflection","reflection-api","reka","reka-api","relace","render","replicate","replit","reve","roblox","roboflow","roocode","runway","runway-api","rwkv","sakana","salesforce","sambacloud","sambanova","sensenova","sensetime","sentry","servicenow","siemens","siliconflow","sillytavern","skywork","snowflake","snyk","sophnet","sora","spark","speechmatics","speechmatics-api","spotify-research","stability","stepfun","streamlake","submodel","suno","sync","sync-api","tavily","tavily-api","telegram","temporal","temporal-cloud","tencent","tencentcloud","tii","together","together-api","token-factory","topaz","topaz-api","toshiba","trae","tripo-api","tripo3d","typesafe","typesafe-api","udio","ultralytics","unionalpha","unsloth","unstructured","upstage","upstage-api","upstash","v0","veed","venice","vercel","vertexai","vidu","vidu-api","viggle","vivo","vllm","volcengine","voyageai","voyageai-api","wafer","wandb","watsonx-ai","wenxin","windsurf","workersai","xai","xiaomi","xinference","xuanyuan","yandex","yi","yuanbao","zai","zalando","zed-industries","zendesk","zenmux","zhipu","zilliz","zilliz-cloud","zoho","zoom","zyte","zyte-api"];
 
 export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
   "01-ai": {
@@ -3229,6 +3229,52 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "gcore": {
+    "slug": "gcore",
+    "componentName": "Gcore",
+    "displayName": "Gcore",
+    "category": "org",
+    "entityRefs": [
+      "org:gcore/gcore"
+    ],
+    "aliases": [],
+    "license": "CC0-1.0",
+    "redistribution": "allowed",
+    "origin": "authorized_redrawn",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/gcore.svg",
+    "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+    "lightContrast": 3.34,
+    "darkContrast": 5.96,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#0F172A",
+    "tileForegroundHint": "light"
+  },
+  "gcore-cloud": {
+    "slug": "gcore-cloud",
+    "componentName": "GcoreCloud",
+    "displayName": "Gcore Cloud",
+    "category": "provider",
+    "entityRefs": [
+      "provider:gcore/gcore-cloud"
+    ],
+    "aliases": [
+      "gcore/gcore-cloud"
+    ],
+    "license": "CC0-1.0",
+    "redistribution": "allowed",
+    "origin": "authorized_redrawn",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/gcore.svg",
+    "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+    "lightContrast": 3.34,
+    "darkContrast": 5.96,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#0F172A",
+    "tileForegroundHint": "light"
+  },
   "gemini": {
     "slug": "gemini",
     "componentName": "Gemini",
@@ -5434,6 +5480,52 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "lowContrastLight": true,
     "lowContrastDark": false,
     "tileBackground": "#111827",
+    "tileForegroundHint": "light"
+  },
+  "meilisearch": {
+    "slug": "meilisearch",
+    "componentName": "Meilisearch",
+    "displayName": "Meilisearch",
+    "category": "org",
+    "entityRefs": [
+      "org:meilisearch/meilisearch"
+    ],
+    "aliases": [],
+    "license": "CC0-1.0",
+    "redistribution": "allowed",
+    "origin": "authorized_redrawn",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/meilisearch.svg",
+    "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+    "lightContrast": 2.85,
+    "darkContrast": 6.98,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#0F172A",
+    "tileForegroundHint": "light"
+  },
+  "meilisearch-cloud": {
+    "slug": "meilisearch-cloud",
+    "componentName": "MeilisearchCloud",
+    "displayName": "Meilisearch Cloud",
+    "category": "provider",
+    "entityRefs": [
+      "provider:meilisearch/meilisearch-cloud"
+    ],
+    "aliases": [
+      "meilisearch/meilisearch-cloud"
+    ],
+    "license": "CC0-1.0",
+    "redistribution": "allowed",
+    "origin": "authorized_redrawn",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/meilisearch.svg",
+    "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+    "lightContrast": 2.85,
+    "darkContrast": 6.98,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#0F172A",
     "tileForegroundHint": "light"
   },
   "meituan": {
@@ -8356,6 +8448,52 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#0F172A",
     "tileForegroundHint": "light"
   },
+  "temporal": {
+    "slug": "temporal",
+    "componentName": "Temporal",
+    "displayName": "Temporal Technologies",
+    "category": "org",
+    "entityRefs": [
+      "org:temporal/temporal"
+    ],
+    "aliases": [],
+    "license": "CC0-1.0",
+    "redistribution": "allowed",
+    "origin": "authorized_redrawn",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/temporal.svg",
+    "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+    "lightContrast": 21,
+    "darkContrast": 1.06,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#F8FAFC",
+    "tileForegroundHint": "dark"
+  },
+  "temporal-cloud": {
+    "slug": "temporal-cloud",
+    "componentName": "TemporalCloud",
+    "displayName": "Temporal Cloud",
+    "category": "provider",
+    "entityRefs": [
+      "provider:temporal/temporal-cloud"
+    ],
+    "aliases": [
+      "temporal/temporal-cloud"
+    ],
+    "license": "CC0-1.0",
+    "redistribution": "allowed",
+    "origin": "authorized_redrawn",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/temporal.svg",
+    "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+    "lightContrast": 21,
+    "darkContrast": 1.06,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#F8FAFC",
+    "tileForegroundHint": "dark"
+  },
   "tencent": {
     "slug": "tencent",
     "componentName": "Tencent",
@@ -9731,6 +9869,52 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
+  },
+  "zyte": {
+    "slug": "zyte",
+    "componentName": "Zyte",
+    "displayName": "Zyte",
+    "category": "org",
+    "entityRefs": [
+      "org:zyte/zyte"
+    ],
+    "aliases": [],
+    "license": "CC0-1.0",
+    "redistribution": "allowed",
+    "origin": "authorized_redrawn",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/zyte.svg",
+    "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+    "lightContrast": 5.13,
+    "darkContrast": 3.88,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#F8FAFC",
+    "tileForegroundHint": "dark"
+  },
+  "zyte-api": {
+    "slug": "zyte-api",
+    "componentName": "ZyteApi",
+    "displayName": "Zyte API",
+    "category": "provider",
+    "entityRefs": [
+      "provider:zyte/zyte-api"
+    ],
+    "aliases": [
+      "zyte/zyte-api"
+    ],
+    "license": "CC0-1.0",
+    "redistribution": "allowed",
+    "origin": "authorized_redrawn",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/zyte.svg",
+    "rightsUrl": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/LICENSE.md",
+    "lightContrast": 5.13,
+    "darkContrast": 3.88,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#F8FAFC",
+    "tileForegroundHint": "dark"
   }
 };
 
@@ -10737,6 +10921,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "iconSlug": null,
     "aliases": []
   },
+  "brightdata": {
+    "slug": "brightdata",
+    "displayName": "Bright Data",
+    "orgRef": "org:brightdata/brightdata",
+    "iconSlug": null,
+    "aliases": []
+  },
   "browsecomp-zh": {
     "slug": "browsecomp-zh",
     "displayName": "BrowseComp-ZH Team",
@@ -11271,6 +11462,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "iconSlug": null,
     "aliases": []
   },
+  "confident-ai": {
+    "slug": "confident-ai",
+    "displayName": "Confident AI",
+    "orgRef": "org:confident-ai/confident-ai",
+    "iconSlug": null,
+    "aliases": []
+  },
   "conll": {
     "slug": "conll",
     "displayName": "SIGNLL CoNLL Shared Task Committee",
@@ -11412,6 +11610,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
       "CyberAgent AI Lab",
       "CALM"
     ]
+  },
+  "daily": {
+    "slug": "daily",
+    "displayName": "Daily",
+    "orgRef": "org:daily/daily",
+    "iconSlug": null,
+    "aliases": []
   },
   "dailyomni": {
     "slug": "dailyomni",
@@ -12322,6 +12527,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "iconSlug": null,
     "aliases": []
   },
+  "gcore": {
+    "slug": "gcore",
+    "displayName": "Gcore",
+    "orgRef": "org:gcore/gcore",
+    "iconSlug": "gcore",
+    "aliases": []
+  },
   "gedit-bench": {
     "slug": "gedit-bench",
     "displayName": "GEdit-Bench Maintainers",
@@ -13055,6 +13267,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "infovqa",
     "displayName": "InfographicVQA Maintainers",
     "orgRef": "org:infovqa/infovqa",
+    "iconSlug": null,
+    "aliases": []
+  },
+  "inngest": {
+    "slug": "inngest",
+    "displayName": "Inngest",
+    "orgRef": "org:inngest/inngest",
     "iconSlug": null,
     "aliases": []
   },
@@ -14104,6 +14323,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "displayName": "MegaDepth",
     "orgRef": "org:megadepth/megadepth",
     "iconSlug": null,
+    "aliases": []
+  },
+  "meilisearch": {
+    "slug": "meilisearch",
+    "displayName": "Meilisearch",
+    "orgRef": "org:meilisearch/meilisearch",
+    "iconSlug": "meilisearch",
     "aliases": []
   },
   "meituan": {
@@ -15348,6 +15574,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
       "Oak Ridge Leadership Computing Facility"
     ]
   },
+  "orq-ai": {
+    "slug": "orq-ai",
+    "displayName": "Orq.ai",
+    "orgRef": "org:orq-ai/orq-ai",
+    "iconSlug": null,
+    "aliases": []
+  },
   "os-atlas": {
     "slug": "os-atlas",
     "displayName": "OS-Atlas",
@@ -15404,6 +15637,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "owkin",
     "displayName": "Owkin",
     "orgRef": "org:owkin/owkin",
+    "iconSlug": null,
+    "aliases": []
+  },
+  "oxylabs": {
+    "slug": "oxylabs",
+    "displayName": "Oxylabs",
+    "orgRef": "org:oxylabs/oxylabs",
     "iconSlug": null,
     "aliases": []
   },
@@ -16418,6 +16658,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "iconSlug": "sakana",
     "aliases": []
   },
+  "salad": {
+    "slug": "salad",
+    "displayName": "Salad Technologies",
+    "orgRef": "org:salad/salad",
+    "iconSlug": null,
+    "aliases": []
+  },
   "salesforce": {
     "slug": "salesforce",
     "displayName": "Salesforce AI Research",
@@ -16542,6 +16789,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "scienceqa",
     "displayName": "ScienceQA Team",
     "orgRef": "org:scienceqa/scienceqa",
+    "iconSlug": null,
+    "aliases": []
+  },
+  "scrapegraphai": {
+    "slug": "scrapegraphai",
+    "displayName": "ScrapeGraphAI",
+    "orgRef": "org:scrapegraphai/scrapegraphai",
     "iconSlug": null,
     "aliases": []
   },
@@ -17488,6 +17742,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "iconSlug": null,
     "aliases": []
   },
+  "temporal": {
+    "slug": "temporal",
+    "displayName": "Temporal Technologies",
+    "orgRef": "org:temporal/temporal",
+    "iconSlug": "temporal",
+    "aliases": []
+  },
   "ten-framework": {
     "slug": "ten-framework",
     "displayName": "TEN Framework",
@@ -17678,6 +17939,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
       "Trelis Research",
       "Trelis Studio"
     ]
+  },
+  "trigger-dev": {
+    "slug": "trigger-dev",
+    "displayName": "Trigger.dev",
+    "orgRef": "org:trigger-dev/trigger-dev",
+    "iconSlug": null,
+    "aliases": []
   },
   "trillion-labs": {
     "slug": "trillion-labs",
@@ -17993,6 +18261,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
       "VEED.IO",
       "VEED API"
     ]
+  },
+  "vellum": {
+    "slug": "vellum",
+    "displayName": "Vellum",
+    "orgRef": "org:vellum/vellum",
+    "iconSlug": null,
+    "aliases": []
   },
   "venice": {
     "slug": "venice",
@@ -18546,6 +18821,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
       "ZenMux AI"
     ]
   },
+  "zenrows": {
+    "slug": "zenrows",
+    "displayName": "ZenRows",
+    "orgRef": "org:zenrows/zenrows",
+    "iconSlug": null,
+    "aliases": []
+  },
   "zep": {
     "slug": "zep",
     "displayName": "Zep",
@@ -18628,6 +18910,13 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "displayName": "Zyphra",
     "orgRef": "org:zyphra/zyphra",
     "iconSlug": null,
+    "aliases": []
+  },
+  "zyte": {
+    "slug": "zyte",
+    "displayName": "Zyte",
+    "orgRef": "org:zyte/zyte",
+    "iconSlug": "zyte",
     "aliases": []
   }
 };
@@ -19359,6 +19648,17 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://www.brightband.com/"
   },
+  "org:brightdata/brightdata": {
+    "ref": "org:brightdata/brightdata",
+    "slug": "brightdata",
+    "displayName": "Bright Data",
+    "allowed": false,
+    "redistribution": "linkOnly",
+    "license": null,
+    "rightsUrl": "https://brightdata.com/",
+    "origin": "official",
+    "source": "https://brightdata.com/wp-content/themes/brightdata/assets/images/favicon.png"
+  },
   "org:browserbase/browserbase": {
     "ref": "org:browserbase/browserbase",
     "slug": "browserbase",
@@ -19678,6 +19978,17 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://composio.dev/favicon.ico"
   },
+  "org:confident-ai/confident-ai": {
+    "ref": "org:confident-ai/confident-ai",
+    "slug": "confident-ai",
+    "displayName": "Confident AI",
+    "allowed": false,
+    "redistribution": "linkOnly",
+    "license": null,
+    "rightsUrl": "https://www.confident-ai.com/",
+    "origin": "official",
+    "source": "https://www.confident-ai.com/favicon.ico"
+  },
   "org:conservationxlabs/conservationxlabs": {
     "ref": "org:conservationxlabs/conservationxlabs",
     "slug": "conservationxlabs",
@@ -19754,6 +20065,17 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://www.cyberagent.co.jp/en/",
     "origin": "official",
     "source": "https://www.cyberagent.co.jp/en/"
+  },
+  "org:daily/daily": {
+    "ref": "org:daily/daily",
+    "slug": "daily",
+    "displayName": "Daily",
+    "allowed": false,
+    "redistribution": "linkOnly",
+    "license": null,
+    "rightsUrl": "https://www.daily.co/",
+    "origin": "official",
+    "source": "https://www.daily.co/icon.png?icon.3apzgf19zqf4s.png"
   },
   "org:darktrace/darktrace": {
     "ref": "org:darktrace/darktrace",
@@ -20942,6 +21264,17 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://inference.sh/",
     "origin": "official",
     "source": "https://inference.sh/favicon.ico"
+  },
+  "org:inngest/inngest": {
+    "ref": "org:inngest/inngest",
+    "slug": "inngest",
+    "displayName": "Inngest",
+    "allowed": false,
+    "redistribution": "linkOnly",
+    "license": null,
+    "rightsUrl": "https://www.inngest.com/",
+    "origin": "official",
+    "source": "https://www.inngest.com/favicon.ico"
   },
   "org:inola/inola": {
     "ref": "org:inola/inola",
@@ -22538,6 +22871,17 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://www.ornl.gov/"
   },
+  "org:orq-ai/orq-ai": {
+    "ref": "org:orq-ai/orq-ai",
+    "slug": "orq-ai",
+    "displayName": "Orq.ai",
+    "allowed": false,
+    "redistribution": "linkOnly",
+    "license": null,
+    "rightsUrl": "https://orq.ai/",
+    "origin": "official",
+    "source": "https://framerusercontent.com/images/LNgdjkOKmJbEFGij0EjEPHDLI.svg"
+  },
   "org:oumi/oumi": {
     "ref": "org:oumi/oumi",
     "slug": "oumi",
@@ -22592,6 +22936,17 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://www.owkin.com",
     "origin": "official",
     "source": "https://avatars.githubusercontent.com/u/28560459?v=4"
+  },
+  "org:oxylabs/oxylabs": {
+    "ref": "org:oxylabs/oxylabs",
+    "slug": "oxylabs",
+    "displayName": "Oxylabs",
+    "allowed": false,
+    "redistribution": "linkOnly",
+    "license": null,
+    "rightsUrl": "https://oxylabs.io/",
+    "origin": "official",
+    "source": "https://oxylabs.io/favicon.svg"
   },
   "org:paige-ai/paige-ai": {
     "ref": "org:paige-ai/paige-ai",
@@ -23308,6 +23663,17 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://sahabat-ai.com/favicon.ico"
   },
+  "org:salad/salad": {
+    "ref": "org:salad/salad",
+    "slug": "salad",
+    "displayName": "Salad Technologies",
+    "allowed": false,
+    "redistribution": "linkOnly",
+    "license": null,
+    "rightsUrl": "https://salad.com/",
+    "origin": "official",
+    "source": "https://salad.com/img/favicon.svg"
+  },
   "org:salk-institute/salk-institute": {
     "ref": "org:salk-institute/salk-institute",
     "slug": "salk-institute",
@@ -23406,6 +23772,17 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://opentyphoon.ai/",
     "origin": "official",
     "source": "https://opentyphoon.ai/images/logo.svg"
+  },
+  "org:scrapegraphai/scrapegraphai": {
+    "ref": "org:scrapegraphai/scrapegraphai",
+    "slug": "scrapegraphai",
+    "displayName": "ScrapeGraphAI",
+    "allowed": false,
+    "redistribution": "linkOnly",
+    "license": null,
+    "rightsUrl": "https://scrapegraphai.com/",
+    "origin": "official",
+    "source": "https://scrapegraphai.com/favicon.ico"
   },
   "org:scrapingbee/scrapingbee": {
     "ref": "org:scrapingbee/scrapingbee",
@@ -24353,6 +24730,17 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://trelis.com/favicon.svg"
   },
+  "org:trigger-dev/trigger-dev": {
+    "ref": "org:trigger-dev/trigger-dev",
+    "slug": "trigger-dev",
+    "displayName": "Trigger.dev",
+    "allowed": false,
+    "redistribution": "linkOnly",
+    "license": null,
+    "rightsUrl": "https://trigger.dev/",
+    "origin": "official",
+    "source": "https://trigger.dev/favicon.ico"
+  },
   "org:trillion-labs/trillion-labs": {
     "ref": "org:trillion-labs/trillion-labs",
     "slug": "trillion-labs",
@@ -24594,6 +24982,17 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://www.vectra.ai/",
     "origin": "official",
     "source": "https://www.vectra.ai/"
+  },
+  "org:vellum/vellum": {
+    "ref": "org:vellum/vellum",
+    "slug": "vellum",
+    "displayName": "Vellum",
+    "allowed": false,
+    "redistribution": "linkOnly",
+    "license": null,
+    "rightsUrl": "https://www.vellum.ai/",
+    "origin": "official",
+    "source": "https://www.vellum.ai/favicon.svg"
   },
   "org:veritone-ai/veritone-ai": {
     "ref": "org:veritone-ai/veritone-ai",
@@ -24925,6 +25324,17 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://zeemo.ai/"
   },
+  "org:zenrows/zenrows": {
+    "ref": "org:zenrows/zenrows",
+    "slug": "zenrows",
+    "displayName": "ZenRows",
+    "allowed": false,
+    "redistribution": "linkOnly",
+    "license": null,
+    "rightsUrl": "https://www.zenrows.com/",
+    "origin": "official",
+    "source": "https://www.zenrows.com/_assets/favicon.svg?v=5"
+  },
   "org:zep/zep": {
     "ref": "org:zep/zep",
     "slug": "zep",
@@ -25248,6 +25658,8 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "fraunhofer iais": "fraunhofer",
   "friendli/friendli": "friendli",
   "friendliai": "friendli",
+  "gcore cloud": "gcore-cloud",
+  "gcore/gcore-cloud": "gcore-cloud",
   "gemini cli": "geminicli",
   "gemini-api": "gemini",
   "gemini-cli": "geminicli",
@@ -25370,6 +25782,8 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "luma/luma-api": "luma-api",
   "max planck institute for intelligent systems": "max-planck",
   "mediatek research": "mediatek-research",
+  "meilisearch cloud": "meilisearch-cloud",
+  "meilisearch/meilisearch-cloud": "meilisearch-cloud",
   "meituan longcat": "meituan",
   "meituan-longcat": "meituan",
   "meituan/longcat-api": "longcat-api",
@@ -25521,6 +25935,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:fishaudio/fishaudio": "fishaudio",
   "org:fraunhofer/fraunhofer": "fraunhofer",
   "org:friendli/friendli": "friendli",
+  "org:gcore/gcore": "gcore",
   "org:google/deepmind": "deepmind",
   "org:google/google": "google",
   "org:groq/groq": "groq",
@@ -25561,6 +25976,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:matternet/matternet": "matternet",
   "org:max-planck/max-planck": "max-planck",
   "org:mediatek-research/mediatek-research": "mediatek-research",
+  "org:meilisearch/meilisearch": "meilisearch",
   "org:meituan/meituan": "meituan",
   "org:meshy/meshy": "meshy",
   "org:meta/meta": "meta",
@@ -25635,6 +26051,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:sync/sync": "sync",
   "org:tavily/tavily": "tavily",
   "org:telegram/telegram": "telegram",
+  "org:temporal/temporal": "temporal",
   "org:tencent/hunyuan": "hunyuan",
   "org:tencent/tencent": "tencent",
   "org:tii/tii": "tii",
@@ -25667,6 +26084,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:zilliz/zilliz": "zilliz",
   "org:zoho/zoho": "zoho",
   "org:zoom/zoom": "zoom",
+  "org:zyte/zyte": "zyte",
   "ovh": "ovhcloud",
   "ovhcloud ai endpoints": "ai-endpoints",
   "ovhcloud/ai-endpoints": "ai-endpoints",
@@ -25733,6 +26151,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "provider:fireworks/fireworks-api": "fireworks-api",
   "provider:fishaudio/fishaudio-api": "fishaudio-api",
   "provider:friendli/friendli": "friendli",
+  "provider:gcore/gcore-cloud": "gcore-cloud",
   "provider:github/models": "github",
   "provider:google/gemini-api": "gemini",
   "provider:google/vertex-ai": "vertexai",
@@ -25758,6 +26177,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "provider:livekit/inference": "inference",
   "provider:llamaindex/llamacloud-api": "llamacloud-api",
   "provider:luma/luma-api": "luma-api",
+  "provider:meilisearch/meilisearch-cloud": "meilisearch-cloud",
   "provider:meituan/longcat-api": "longcat-api",
   "provider:meshy/meshy-api": "meshy-api",
   "provider:microsoft/azure": "azure",
@@ -25812,6 +26232,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "provider:stepfun/platform": "platform",
   "provider:sync/sync-api": "sync-api",
   "provider:tavily/tavily-api": "tavily-api",
+  "provider:temporal/temporal-cloud": "temporal-cloud",
   "provider:tencent/tencent-cloud": "tencentcloud",
   "provider:together/together-api": "together-api",
   "provider:topaz/topaz-api": "topaz-api",
@@ -25832,6 +26253,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "provider:zhipu/bigmodel": "zai",
   "provider:zilliz/zilliz-cloud": "zilliz-cloud",
   "provider:zoom/ai-services": "ai-services",
+  "provider:zyte/zyte-api": "zyte-api",
   "pruna": "prunaai",
   "pruna ai": "pruna-ai",
   "pruna endpoints": "pruna-api",
@@ -25902,6 +26324,9 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "tavily api": "tavily-api",
   "tavily/tavily-api": "tavily-api",
   "technology innovation institute (tii)": "tii",
+  "temporal cloud": "temporal-cloud",
+  "temporal technologies": "temporal",
+  "temporal/temporal-cloud": "temporal-cloud",
   "tencent cloud": "tencentcloud",
   "tencent hunyuan": "hunyuan",
   "tencent yuanbao": "yuanbao",
@@ -26016,7 +26441,9 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "zoho corporation": "zoho",
   "zoom ai services": "ai-services",
   "zoom communications": "zoom",
-  "zoom/ai-services": "ai-services"
+  "zoom/ai-services": "ai-services",
+  "zyte api": "zyte-api",
+  "zyte/zyte-api": "zyte-api"
 };
 
 export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
@@ -26581,6 +27008,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:bria/bria": "bria",
   "org:bright/bright": "bright",
   "org:brightband/brightband": "brightband",
+  "org:brightdata/brightdata": "brightdata",
   "org:browsecomp-zh/browsecomp-zh": "browsecomp-zh",
   "org:browserbase/browserbase": "browserbase",
   "org:browserless/browserless": "browserless",
@@ -26647,6 +27075,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:complexfuncbench/complexfuncbench": "complexfuncbench",
   "org:composio/composio": "composio",
   "org:conceptualreasoning/conceptualreasoning": "conceptualreasoning",
+  "org:confident-ai/confident-ai": "confident-ai",
   "org:conll/conll": "conll",
   "org:conll04/conll04": "conll04",
   "org:conservationxlabs/conservationxlabs": "conservationxlabs",
@@ -26665,6 +27094,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:cursor/cursor": "cursor",
   "org:cybench/cybench": "cybench",
   "org:cyberagent/cyberagent": "cyberagent",
+  "org:daily/daily": "daily",
   "org:dailyomni/dailyomni": "dailyomni",
   "org:darktrace/darktrace": "darktrace",
   "org:databricks/databricks": "databricks",
@@ -26773,6 +27203,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:gaia-benchmark/gaia-benchmark": "gaia-benchmark",
   "org:galaxea/galaxea": "galaxea",
   "org:gaokao-bench/gaokao-bench": "gaokao-bench",
+  "org:gcore/gcore": "gcore",
   "org:gedit-bench/gedit-bench": "gedit-bench",
   "org:genbio/genbio": "genbio",
   "org:generalist-ai/generalist-ai": "generalist-ai",
@@ -26864,6 +27295,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:inference-net/inference-net": "inference-net",
   "org:inference-sh/inference-sh": "inference-sh",
   "org:infovqa/infovqa": "infovqa",
+  "org:inngest/inngest": "inngest",
   "org:inola/inola": "inola",
   "org:insait/insait": "insait",
   "org:inspatio/inspatio": "inspatio",
@@ -26994,6 +27426,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:medxpertqa/medxpertqa": "medxpertqa",
   "org:mega-bench/mega-bench": "mega-bench",
   "org:megadepth/megadepth": "megadepth",
+  "org:meilisearch/meilisearch": "meilisearch",
   "org:meituan/meituan": "meituan",
   "org:mem0/mem0": "mem0",
   "org:memories-ai/memories-ai": "memories-ai",
@@ -27146,6 +27579,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:ordalietech/ordalietech": "ordalietech",
   "org:originality/originality": "originality",
   "org:ornl/ornl": "ornl",
+  "org:orq-ai/orq-ai": "orq-ai",
   "org:os-atlas/os-atlas": "os-atlas",
   "org:osu-nlp-group/osu-nlp-group": "osu-nlp-group",
   "org:osworld/xlang-ai": "xlang-ai",
@@ -27155,6 +27589,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:overworld/overworld": "overworld",
   "org:ovhcloud/ovhcloud": "ovhcloud",
   "org:owkin/owkin": "owkin",
+  "org:oxylabs/oxylabs": "oxylabs",
   "org:paige-ai/paige-ai": "paige-ai",
   "org:palabra/palabra": "palabra",
   "org:palantir/palantir": "palantir",
@@ -27278,6 +27713,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:sada/sada": "sada",
   "org:sahabat-ai/sahabat-ai": "sahabat-ai",
   "org:sakana/sakana": "sakana",
+  "org:salad/salad": "salad",
   "org:salesforce/salesforce": "salesforce",
   "org:salk-institute/salk-institute": "salk-institute",
   "org:sambanova/sambanova": "sambanova",
@@ -27294,6 +27730,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:scb10x-typhoon/scb10x-typhoon": "scb10x-typhoon",
   "org:scicode/scicode": "scicode",
   "org:scienceqa/scienceqa": "scienceqa",
+  "org:scrapegraphai/scrapegraphai": "scrapegraphai",
   "org:scrapingbee/scrapingbee": "scrapingbee",
   "org:screenspot-pro/screenspot-pro": "screenspot-pro",
   "org:sea-ai-lab/sea-ai-lab": "sea-ai-lab",
@@ -27411,6 +27848,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:telegram/telegram": "telegram",
   "org:telnyx/telnyx": "telnyx",
   "org:tempcompass/tempcompass": "tempcompass",
+  "org:temporal/temporal": "temporal",
   "org:ten-framework/ten-framework": "ten-framework",
   "org:tencent/hunyuan": "tencent",
   "org:tensorlake/tensorlake": "tensorlake",
@@ -27434,6 +27872,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:translated/translated": "translated",
   "org:trec-covid/trec-covid": "trec-covid",
   "org:trelis/trelis": "trelis",
+  "org:trigger-dev/trigger-dev": "trigger-dev",
   "org:trillion-labs/trillion-labs": "trillion-labs",
   "org:trint/trint": "trint",
   "org:tripo3d/tripo3d": "tripo3d",
@@ -27471,6 +27910,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:vectara/vectara": "vectara",
   "org:vectra-ai/vectra-ai": "vectra-ai",
   "org:veed/veed": "veed",
+  "org:vellum/vellum": "vellum",
   "org:venice/venice": "venice",
   "org:vercel/vercel": "vercel",
   "org:veritone-ai/veritone-ai": "veritone-ai",
@@ -27537,6 +27977,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:zeemo/zeemo": "zeemo",
   "org:zendesk/zendesk": "zendesk",
   "org:zenmux/zenmux": "zenmux",
+  "org:zenrows/zenrows": "zenrows",
   "org:zep/zep": "zep",
   "org:zerobench/zerobench": "zerobench",
   "org:zesty-ai/zesty-ai": "zesty-ai",
@@ -27547,6 +27988,7 @@ export const VENDOR_ALIASES: Readonly<Record<string, string>> = {
   "org:zoo-cad/zoo-cad": "zoo-cad",
   "org:zoom/zoom": "zoom",
   "org:zyphra/zyphra": "zyphra",
+  "org:zyte/zyte": "zyte",
   "originality ai": "originality",
   "ośrodek przetwarzania informacji": "opi-pib",
   "osworld": "xlang-ai",
