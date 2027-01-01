@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.34",
+  "packageVersion": "0.1.35",
   "iconCount": 763,
   "variantCount": 3052,
   "variants": [
@@ -17,14 +17,14 @@
     "client": 35
   },
   "contrastStats": {
-    "usesCurrentColor": 135,
+    "usesCurrentColor": 137,
     "lowContrastLight": 47,
     "lowContrastDark": 138
   },
   "registryStats": {
-    "modelsIndexed": 4927,
-    "bindingsIndexed": 4635,
-    "exactLookupEntries": 6631,
+    "modelsIndexed": 4934,
+    "bindingsIndexed": 4639,
+    "exactLookupEntries": 6640,
     "vendorsIndexed": 1167
   },
   "icons": [
@@ -3646,11 +3646,11 @@
       "license": "MIT",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/chatglm-color.svg",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/zai.svg",
       "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
-      "lightContrast": 5.79,
-      "darkContrast": 5.63,
-      "usesCurrentColor": false,
+      "lightContrast": null,
+      "darkContrast": null,
+      "usesCurrentColor": true,
       "lowContrastLight": false,
       "lowContrastDark": false,
       "tileBackground": "#FFFFFF",
@@ -3662,10 +3662,10 @@
         "circle-bg": "circle-bg/chatglm.svg"
       },
       "digests": {
-        "color": "sha256:f196d3867cdf7467ae15a5507ae62864839907f2ca84047f9d094c74ba7f99b0",
-        "mono": "sha256:183bc46f35b41972c36f4921e7c9aec87b1873ea8be57b707c6e75a10e58ffe0",
-        "square-bg": "sha256:ef02f4b2e5942506186e1d2a976c764aec184305ac0b444a0d4745fd2624dbda",
-        "circle-bg": "sha256:0fcdda3167aa08dd251c05579b19c9119f7bfa6bddcdaf39c705ca4dcd125f2d"
+        "color": "sha256:3b69b3bbb55a9a1a42dfc16d344576351990cadc2b3718e0b5513a61036af062",
+        "mono": "sha256:d0b0147e78b99c4b2dc9b56888c107a69b91002dc4327c916e8d686ddb8c917c",
+        "square-bg": "sha256:7c6e51f9cadc7052abfbd0936cd2e254868f38986495eea2a636c11aa06c232e",
+        "circle-bg": "sha256:83ab7e1f66ba54f15da334b011e8e3812e9d7ac724b8875a20069ce13a5bfb27"
       }
     },
     {
@@ -26333,11 +26333,11 @@
       "license": "MIT",
       "redistribution": "allowed",
       "origin": "authorized_redrawn",
-      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/zhipu-color.svg",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/zai.svg",
       "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
-      "lightContrast": 5.2,
-      "darkContrast": 3.83,
-      "usesCurrentColor": false,
+      "lightContrast": null,
+      "darkContrast": null,
+      "usesCurrentColor": true,
       "lowContrastLight": false,
       "lowContrastDark": false,
       "tileBackground": "#FFFFFF",
@@ -26349,10 +26349,10 @@
         "circle-bg": "circle-bg/zhipu.svg"
       },
       "digests": {
-        "color": "sha256:e2c36b2d703ea395e8adf274c704365737d7e3a5895a870c201b8cddf5c01443",
-        "mono": "sha256:fb2a0170ce6c8dc9ee4d638969a752d01feb84ef340e4e412cd0c352b0402955",
-        "square-bg": "sha256:2331cc8e256ef7f02974ed944a6a6084c16ecfc802ea280cc08f103174240f4a",
-        "circle-bg": "sha256:97888742ce1d090fa115f474f76b39544741a3fa7ca793eb5655297d6fb6a0ab"
+        "color": "sha256:3b69b3bbb55a9a1a42dfc16d344576351990cadc2b3718e0b5513a61036af062",
+        "mono": "sha256:d0b0147e78b99c4b2dc9b56888c107a69b91002dc4327c916e8d686ddb8c917c",
+        "square-bg": "sha256:7c6e51f9cadc7052abfbd0936cd2e254868f38986495eea2a636c11aa06c232e",
+        "circle-bg": "sha256:83ab7e1f66ba54f15da334b011e8e3812e9d7ac724b8875a20069ce13a5bfb27"
       }
     },
     {
