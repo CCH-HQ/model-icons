@@ -13,7 +13,7 @@ export interface NonAllowedComplianceEntry {
   source: string | null;
 }
 
-export const ICON_SLUGS: readonly string[] = ["01-ai","42dot","7silikon","abbyy","acapela","adobe","adobefirefly","agnes-ai","agnes-api","agora","agora-convo-ai","ai-endpoints","ai-gateway","ai-services","ai21","ai21-studio","ai302","ai360","aignostics","aihubmix","aimass","aimlapi","aion-labs","aion-labs-api","aleph-alpha","algolia","alibaba","alibabacloud","allegro","allen-institute-cell","allenai","amd","amp","ampixa-labs","anam-ai","anchor-browser","antgroup","anthropic","antigravity","anyscale","api","api-platform","apify","apple","aqemia","arcee","arcee-api","argil","argmax","arize","arthur-ai","assemblyai","assemblyai-api","async","atlassian","audimee","audo-ai","automation-anywhere","aws","aya","azure","azureai","baai","backflip-ai","bagel","baichuan","baidu","baiducloud","bailian","bandlab","base64-ai","baseten","bedrock","bfl","bfl-api","bharatgen","bielik","bioptimus","blaxel","boltz","brain-fm","braintrust","brave","brave-search-api","bria","brightband","browserbase","browserless","burncloud","bytedance","cambridge-ml","canopylabs","canva","cartesia","cartesia-api","carto","cerebras","cerebras-inference","cerence","cern","character-ai","chariot-ai","chatglm","cherrystudio","chutes","civitai","civo","clarity-ai","claude","claudecode","clay-foundation","cline","cloudflare","cloudinary","cloudinary-api","cloudrift","clova-studio","cnrs","codeforces","codegeex","codex","cognition","cogvideo","cogview","cohere","cohere-api","cometapi","comfy-org","comfyui","comma-ai","commanda","commandcode","composio","connect","contextual","coqui","coreweave","cortex","coze","crawlbase","creatify","crowdin","crusoe","cursor","cyberagent","daily","dalle","databricks","datadog","datalab","daytona","decart","deepbrain-ai","deepcogito","deepgram","deepgram-api","deepinfra","deepl","deepl-api","deepmind","deepread","deepseek","deno-deploy","descript","deutsche-telekom","devin","dialpad","did","diffbot","dify","digital-umuganda","digitalocean","docsumo","domyn","dothoosh","dotsstudio","doubao","ecmwf","edge-impulse","egnyte","elbic","eleven-api","elevenlabs","elorian","embl-ebi","emmi-ai","empiriolabs","endel","enkrypt-ai","esa-philab","esri","essential","everlaw","exa","exa-api","exoscale","extend","fal","fal-ai","fashn","fastgpt","featherless","featurespace","fiddler-ai","figure-ai","firecrawl","firecrawl-api","fireflies-ai","fireworks","fireworks-api","fishaudio","fishaudio-api","fliki","flux","fly-cloud","fly-io","fraunhofer","friendli","futureverse-jen","gcore","gcore-cloud","gemini","geminicli","gemma","generalist-ai","generate-biomedicines","genesis-ai","genesis-therapeutics","ggml-org","ghgsat","giskard","github","githubcopilot","gladia","glmv","gmi-cloud","gmicloud","gnani-ai","goodfire","google","goose","gpt-nl","gradient-ai","gradio","gradium","greenpt","grok","groq","groqcloud","h2o-ai","hailuo","haiper","haiper-api","halo-research","hanno-labs","hcompany","heartflow","hedra","hedra-api","hermesagent","hetzner","hetzner-cloud","heygen","higgsfield","higress","hitem3d","huawei","hubspot","huggingface","huggingfacetb","humansand","hume","hume-api","hunyuan","hypatos","hyperbolic","hyperstack","ibm","ideogram","ideogram-api","idiap","iflytek","iflytekcloud","illumina","inception","inception-api","inceptron","inclusionai","indexteam","inference","inference-api","inference-net","inference-sh","infermatic","infinigence","inflection","inngest","inola","instadeep","intapp","intercom","internlm","inworld","ionet","isaacus","issai","ivrit-ai","jigsawstack","jimeng","jina","jina-api","json2video","jua","kagi","kaist-ai","kakao","karakuri","kaust-ai","kbtg","kilocode","kimi","kiro","kits-ai","kling","kling-api","kluster","knowledgator","kobold-metals","kolors","koyeb","krea","krea-api","krisp","krotos","kwaipilot","kyutai","la-plateforme","laion","lakera","lalal-ai","lambda","landingai","langchain","langfuse","langsmith","lg-ai","light-origins","lightonai","lightricks","liminal-planes","ling","linkup","liquid","liquid-api","livekit","llama","llamacloud-api","llamaindex","llava","llm-jp","llmgateway","lmms-lab","lmstudio","lobebase","lobehub","longcat-api","lovable","ltx","ludo-ai","luma","luma-api","m-a-p","m42-health","machinefi","maestra","magic","magic-hour","manus","mapbox","maritaca-ai","marqo","matlantis","matternet","max-planck","maya-research","mcp","mediatek-research","meilisearch","meilisearch-cloud","meituan","memories-ai","meragpt","meshy","meshy-api","meta","metaai","metoffice","metric-ai","microsoft","midjourney","mimo-api","mind-lab","mindee","minimax","mirelo","mistral","mobileye","modelscope","moises","mojeek","moondream","moonshot","morph","mosaic-ai","motif-technologies","murf","muse","musixmatch","myshell","n8n","nace-ai","nano-gpt","nanobanana","nanonets","narakeet","navana-ai","naver","nbailab","ncsoft","nebius","netlify","neuphonic","newapi","nextbit","nixtla","noetik","noiz","nokia-bell-labs","northflank","notdiamond","notebooklm","notion","nousresearch","nova","novelai","novita","novita-ai","ntt","nubank","nus-ai","nvidia","nvidia-nim","nx-ai","nyralabs","ocrolus","octen-team","ollama","onyx-ai","open-climate-fix","openai","openai-api","openbmb","openchat","openclaw","opencode","openhands","openrouter","opensearch-project","openwebui","opi-pib","oppo","oracle","oracle-cloud","orange","orbital-materials","ordalietech","originality","oumi","overworld","ovhcloud","owkin","oxylabs","palabra","palantir","pangram","parallel-web-systems","parasail","particle","patronus-ai","paxmod","peptone","perceptron","perplexity","perplexity-api","pfn","phala","phonic","pi","pika","pindrop","pinecone","pipecat-ai","pixai","pixverse","pixverse-api","planet-labs","platform","playground","plotweaver","pnnbao-ump","poe","poe-api","pollen-robotics","polyai","polycam","poolside","poolside-api","postera","ppio","pramallc","prismml","profluent","proofpoint","prs-eth","pruna-ai","pruna-api","prunaai","pulse-doc","qcri","qdrant","qiniu","qoder","qodo","quiver-ai","qwen","radformation","ragflow","ragie","railway","recraft","recraft-api","recursion","recursive","redhatai","redis","reducto","reflection","reflection-api","reka","reka-api","relace","render","replicate","replit","resemble","retell","revai","reve","reverie","rhoda-ai","ricoh","rlwrld","roblox","roboflow","roocode","rostlab","rumik","runway","runway-api","rwkv","sahabat-ai","sakana","salad","salesforce","sambacloud","sambanova","sand-ai","sandboxaq","sarvam","sber","scb10x-typhoon","scrapegraphai","scrapingbee","searchapi","semantic-router-labs","semgrep","sensenova","sensetime","sensible","sentry","serpapi","servicenow","sesame","sference","shield-ai","siba","siemens","sift","sightengine","siliconflow","sillytavern","silurian","simli","simscale","sinica-ckip","skt","skywork","sloyd","smallest","smartling","snowflake","snyk","soceton","soket-ai-labs","sonarworks","sonauto","sonible","soniox","sonix-ai","sony-ai","sophnet","sora","spark","speechbrain","speechify","speechmatics","speechmatics-api","sperid-labs","spero","spider-cloud","spotify-research","squirrel-ai","stability","stepfun","streamlake","submodel","subquadratic","sunbird-ai","sunday-robotics","suno","supabase","supermemory","supertone","swiss-ai","sync","sync-api","synthefy","synthesia","systran","tahoe-therapeutics","tartunlp","tavily","tavily-api","tavus","telegram","temporal","temporal-cloud","tencent","tencentcloud","tensorlake","the-forecasting-company","thinkingmachines","thunder-compute","tii","tinyfish","together","together-api","token-factory","topaz","topaz-api","toshiba","tractable","trae","translated","trelis","trillion-labs","trint","tripo-api","tripo3d","turbopuffer","turso","turso-cloud","twelvelabs","typecast","typesafe","typesafe-api","ubtech","udio","uipath","ultralytics","ultravox","unionalpha","uniphore","unitree","unsloth","unstructured","upstage","upstage-api","upstash","v0","valyu","vapi","vectra-ai","veed","vellum","venice","vercel","veritone-ai","vertexai","video-rebirth","videosdk","vidu","vidu-api","viggle","vistec-depa","vivix","vivo","vllm","voicemaker","volcengine","voxel51","voyageai","voyageai-api","vuno","waabi","wafer","wandb","watsonx-ai","waves-audio","wavespeed-ai","wenxin","windborne","windsurf","workersai","world-labs","writer","x-humanoid","x2robot","xai","xaira-therapeutics","xiaomi","xinference","xuanyuan","yandex","yi","yuanbao","zai","zalando","zed-industries","zeemo","zendesk","zenmux","zenrows","zep","zesty-ai","zhipu","zilliz","zilliz-cloud","zoho","zoom","zyphra","zyte","zyte-api"];
+export const ICON_SLUGS: readonly string[] = ["01-ai","42dot","7silikon","abbyy","acapela","accio","adobe","adobefirefly","affinda","agnes-ai","agnes-api","agora","agora-convo-ai","ai-endpoints","ai-gateway","ai-services","ai21","ai21-studio","ai302","ai360","ai71","aidealab","aignostics","aihubmix","aimass","aimlapi","aion-labs","aion-labs-api","akool","aleph-alpha","algolia","alibaba","alibabacloud","allegro","allen-institute-cell","allenai","altos-labs","ambient-ai","amd","amp","ampixa-labs","anam-ai","anchor-browser","antgroup","anthropic","antigravity","anyscale","api","api-platform","apify","apodex","apple","aqemia","aqua-voice","arc-institute","arcee","arcee-api","argil","argmax","arize","arthur-ai","assemblyai","assemblyai-api","async","atlassian","audimee","audioshake","audo-ai","auphonic","automation-anywhere","aws","aya","azure","azureai","baai","backflip-ai","bagel","baichuan","baidu","baiducloud","bailian","bandlab","base64-ai","baseten","beam-cloud","bedrock","bespoke-labs","beyondmath","bfl","bfl-api","bharatgen","bielik","biohub","bioptimus","bland","blaxel","boltz","bosonai","brain-fm","braintrust","brave","brave-search-api","bria","brightband","brightdata","browser-use","browserbase","browserless","burncloud","bytedance","camb","cambridge-ml","canopylabs","canva","caris","cartesia","cartesia-api","carto","cerebras","cerebras-inference","cerebrium","cerence","cern","chaidiscovery","character-ai","chariot-ai","chatglm","cherryservers","cherrystudio","chutes","cis-lmu","civitai","civo","clarity-ai","claude","claudecode","clay-foundation","cline","cloudflare","cloudinary","cloudinary-api","cloudrift","clova-studio","cnrs","codeforces","codegeex","codex","cognition","cogvideo","cogview","cohere","cohere-api","comet-ml","cometapi","comfy-org","comfyui","comma-ai","commanda","commandcode","composio","confident-ai","connect","conservationxlabs","contextual","convex","coqui","coreweave","cortex","coze","crawlbase","creatify","creatomate","crowdin","crowdstrike","crusoe","cursor","cyberagent","daily","dalle","darktrace","databricks","datadog","datalab","daytona","decart","deepbrain-ai","deepcogito","deepgram","deepgram-api","deepinfra","deepl","deepl-api","deepmind","deepread","deepseek","deno-deploy","descript","deutsche-telekom","devin","dialpad","did","diffbot","dify","digital-umuganda","digitalocean","docling-project","docsumo","docupipe","dolphin","domyn","dothoosh","dotsstudio","doubao","dust","e2b","ecmwf","edge-impulse","egnyte","eko-health","elbic","electronhub","eleven-api","elevenlabs","elorian","embl-ebi","emmi-ai","empiriolabs","endel","enkrypt-ai","esa-philab","esri","essential","eth-zurich","etri","evenup","everlaw","exa","exa-api","exoscale","extend","fal","fal-ai","fashn","fastgpt","fastino","featherless","featurespace","feedzai","fiddler-ai","figure-ai","firecrawl","firecrawl-api","fireflies-ai","fireworks","fireworks-api","fishaudio","fishaudio-api","flashlabs","fliki","flux","fly-cloud","fly-io","fraunhofer","friendli","futurehouse","futureverse-jen","galaxea","gcore","gcore-cloud","gemini","geminicli","gemma","generalist-ai","generate-biomedicines","genesis-ai","genesis-therapeutics","ggml-org","ghgsat","giskard","github","githubcopilot","gladia","gleamer","glmv","gmi-cloud","gmicloud","gnani-ai","goodfire","google","goose","gpt-nl","gptzero","gradient-ai","gradio","gradium","greenpt","grok","groq","groqcloud","guardrailsai","h2o-ai","hailuo","haiper","haiper-api","halo-research","hanno-labs","hcompany","heartflow","hedra","hedra-api","helical-ai","helicone","helmholtz-munich","hermesagent","heroku","heron-data","hetzner","hetzner-cloud","heygen","higgsfield","higress","hindsight-ai","hitem3d","hive","hon9kon9ize","huawei","hubspot","huggingface","huggingfacetb","humansand","hume","hume-api","hunyuan","hypatos","hyperbolic","hyperbrowser","hyperstack","ibm","iceye","ideogram","ideogram-api","idiap","iflytek","iflytekcloud","illumina","imgix","inception","inception-api","inceptron","inclusionai","indexteam","indico-data","indigenius","inference","inference-api","inference-net","inference-sh","infermatic","infinigence","inflection","inngest","inola","insait","inspatio","instadeep","intapp","intercom","internlm","inworld","ionet","isaacus","issai","ivrit-ai","jigsawstack","jimeng","jina","jina-api","json2video","jua","kagi","kaist-ai","kakao","karakuri","kaust-ai","kbtg","kilocode","kimi","kinit","kiro","kits-ai","kittenml","kling","kling-api","kluster","knowledgator","kobold-metals","kolors","kotoba-technologies","koyeb","krafton","krea","krea-api","krisp","krotos","krutrim","kt","kwaipilot","kyutai","la-plateforme","laion","lakera","lalal-ai","lambda","landingai","langchain","langfuse","langsmith","latent-labs","leonardo","lets-enhance","lg-ai","light-origins","lightonai","lightricks","lightwheel","liminal-planes","limx-dynamics","ling","linkup","liquid","liquid-api","livekit","llama","llamacloud-api","llamaindex","llava","llm-jp","llmgateway","lmms-lab","lmstudio","lobebase","lobehub","longcat-api","lovable","ltx","ludo-ai","luma","luma-api","luminance","ly-corp","m-a-p","m42-health","machinefi","maestra","magic","magic-hour","magicpath","manus","mapbox","maritaca-ai","marqo","matlantis","matternet","max-planck","maya-research","mcp","mediatek-research","meilisearch","meilisearch-cloud","meituan","mem0","memories-ai","meragpt","meshy","meshy-api","meta","metaai","metoffice","metric-ai","microsoft","midjourney","mimo-api","mind-lab","mindee","minimax","mirelo","mistral","mixedbread","mobileye","modelscope","modulate","moises","mojeek","moondream","moonshot","morph","mosaic-ai","motif-technologies","msingiai","murf","muse","musixmatch","mux","myshell","n8n","nace-ai","nano-gpt","nanobanana","nanonets","narakeet","navana-ai","naver","nbailab","ncsoft","nebius","neon","netlify","neuphonic","neuralk-ai","newapi","nextbit","niantic-spatial","nixtla","noaa","noetik","noiz","nokia-bell-labs","northflank","notdiamond","notebooklm","notion","nousresearch","nova","novelai","novita","novita-ai","ntt","nubank","numind","nums-ai","nus-ai","nvidia","nvidia-nim","nx-ai","nyralabs","ocrolus","octen-team","odyssey","ollama","onyx-ai","open-climate-fix","openai","openai-api","openbmb","openchat","openclaw","opencode","opendatalab","openevidence","openhands","openmed","openmoss","openrouter","opensearch-project","openwebui","opi-pib","oppo","opus-clip","oracle","oracle-cloud","orange","orbital-materials","ordalietech","originality","ornl","orq-ai","oumi","overjet","overworld","ovhcloud","owkin","oxylabs","palabra","palantir","pangram","parallel-web-systems","parasail","parascript","particle","patronus-ai","paxmod","peptone","perceptron","periodic","perplexity","perplexity-api","pfn","phala","phonic","pi","picovoice","pika","pindrop","pinecone","pipecat-ai","pixai","pixverse","pixverse-api","planet-labs","platform","playground","plivo","plotweaver","pnnbao-ump","poe","poe-api","pollen-robotics","polyai","polycam","poolside","poolside-api","postera","ppio","pramallc","primeintellect","prior-labs","prismml","profluent","proofpoint","prosusai","protectai","prs-eth","pruna-ai","pruna-api","prunaai","publicai","pulse-doc","pyannote","qcri","qdrant","qiniu","qoder","qodo","quantexa","quiver-ai","qwen","radformation","ragflow","ragie","railway","recraft","recraft-api","recursion","recursive","redhatai","redis","reducto","reflection","reflection-api","reka","reka-api","relace","remotion","render","replicate","replit","resemble","retell","revai","reve","reverie","rhoda-ai","ricoh","ricursive-intelligence","riken","rime","river-ai","rlwrld","robbyant","roblox","roboflow","roocode","rostlab","rumik","runway","runway-api","rwkv","sahabat-ai","sakana","salad","salesforce","sambacloud","sambanova","sanas","sand-ai","sandboxaq","sarvam","sber","scaledown","scb10x-typhoon","scrapegraphai","scraperapi","scrapingbee","searchapi","semantic-router-labs","semgrep","sensenova","sensetime","sensible","sentry","serpapi","servicenow","sesame","sference","shield-ai","shotstack","siba","siemens","sift","sightengine","siliconflow","sillytavern","silurian","simli","simscale","sinica-ckip","skt","skywork","sloyd","smallest","smartling","snowflake","snyk","soceton","socure","soket-ai-labs","sonarworks","sonauto","sonible","soniox","sonix-ai","sony-ai","sophnet","sora","soundhound","spark","speechbrain","speechify","speechmatics","speechmatics-api","sperid-labs","spero","spider-cloud","spotify-research","squirrel-ai","stability","stack-ai","steel-dev","stepfun","streamlake","studio-ousia","submodel","subquadratic","sumsub","sunbird-ai","sunday-robotics","suno","supabase","supermemory","supertone","swiss-ai","sync","sync-api","synopsys-ai","synthefy","synthesia","systran","t-tech","tahoe-therapeutics","tartunlp","tavily","tavily-api","tavus","telegram","telnyx","temporal","temporal-cloud","tencent","tencentcloud","tensorlake","the-forecasting-company","thinkingmachines","thomson-reuters","thunder-compute","tii","tilde","tinyfish","tng-tech","together","together-api","token-factory","topaz","topaz-api","toshiba","tractable","trae","translated","trelis","trigger-dev","trillion-labs","trint","tripo-api","tripo3d","turbopuffer","turkcell","turso","turso-cloud","twelvelabs","typecast","typesafe","typesafe-api","ubtech","udio","uipath","ultralytics","ultravox","unbabel","unionalpha","uniphore","unitree","unsloth","unstructured","upstage","upstage-api","upstash","utopai-studios","v0","valyu","vapi","varjo-teleport","vectra-ai","veed","vellum","venice","vercel","veritone-ai","vertexai","veryfi","video-rebirth","videosdk","vidu","vidu-api","viggle","vistec-depa","vivix","vivo","vllm","voice-ai","voicemaker","volcengine","voltage-park","voxel51","voyageai","voyageai-api","vuno","waabi","wafer","wandb","watsonx-ai","waves-audio","wavespeed-ai","waymo","weaviate","wellsaid","wenxin","white-circle","windborne","windsurf","workersai","world-labs","writer","x-humanoid","x2robot","xai","xaira-therapeutics","xiaomi","xinference","xuanyuan","yandex","yi","yuanbao","zai","zalando","zed-industries","zeemo","zendesk","zenmux","zenrows","zep","zesty-ai","zhipu","zilliz","zilliz-cloud","zoho","zoo-cad","zoom","zyphra","zyte","zyte-api"];
 
 export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
   "01-ai": {
@@ -130,6 +130,30 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "accio": {
+    "slug": "accio",
+    "componentName": "Accio",
+    "displayName": "Alibaba Accio",
+    "category": "org",
+    "entityRefs": [
+      "org:alibaba/accio"
+    ],
+    "aliases": [
+      "alibaba/accio"
+    ],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://s.alicdn.com/@img/imgextra/i4/O1CN01L3EOoU1IfPQXGpYhJ_!!6000000000920-55-tps-24-24.svg",
+    "rightsUrl": "https://www.accio.com/terms",
+    "lightContrast": 21,
+    "darkContrast": 16.84,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "adobe": {
     "slug": "adobe",
     "componentName": "Adobe",
@@ -174,6 +198,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "lightContrast": 4.56,
     "darkContrast": 4.36,
     "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "affinda": {
+    "slug": "affinda",
+    "componentName": "Affinda",
+    "displayName": "Affinda",
+    "category": "org",
+    "entityRefs": [
+      "org:affinda/affinda"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.affinda.com/",
+    "rightsUrl": "https://www.affinda.com/",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
     "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
@@ -441,6 +487,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "ai71": {
+    "slug": "ai71",
+    "componentName": "Ai71",
+    "displayName": "AI71",
+    "category": "org",
+    "entityRefs": [
+      "org:ai71/ai71"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://ai71.ai/brand/ai71-logo.svg",
+    "rightsUrl": "https://ai71.ai/terms/",
+    "lightContrast": 11.9,
+    "darkContrast": 12.88,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "aidealab": {
+    "slug": "aidealab",
+    "componentName": "Aidealab",
+    "displayName": "AIdeaLab",
+    "category": "org",
+    "entityRefs": [
+      "org:aidealab/aidealab"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://assets.studio-site.com/studio-design-asset-files/projects/wQOVM29RWD/s-153x40_088d5b91-8be8-43dc-85af-48f683b31168.svg",
+    "rightsUrl": "https://aidealab.com/",
+    "lightContrast": 5.63,
+    "darkContrast": 3.54,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "aignostics": {
     "slug": "aignostics",
     "componentName": "Aignostics",
@@ -579,6 +669,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "akool": {
+    "slug": "akool",
+    "componentName": "Akool",
+    "displayName": "Akool",
+    "category": "org",
+    "entityRefs": [
+      "org:akool/akool"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://akool.com/",
+    "rightsUrl": "https://www.akool.com/terms-of-service",
+    "lightContrast": 21,
+    "darkContrast": 1.06,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -748,6 +860,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "altos-labs": {
+    "slug": "altos-labs",
+    "componentName": "AltosLabs",
+    "displayName": "Altos Labs",
+    "category": "org",
+    "entityRefs": [
+      "org:altos-labs/altos-labs"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Altos_Labs_logo.svg",
+    "rightsUrl": "https://www.altoslabs.com/",
+    "lightContrast": 15.53,
+    "darkContrast": 15.57,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "ambient-ai": {
+    "slug": "ambient-ai",
+    "componentName": "AmbientAi",
+    "displayName": "Ambient.ai",
+    "category": "org",
+    "entityRefs": [
+      "org:ambient-ai/ambient-ai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://cdn.prod.website-files.com/6852ba3430e04be4b82e1274/6852ba3430e04be4b82e12cc_logo-icon.svg",
+    "rightsUrl": "https://www.ambient.ai/",
+    "lightContrast": 19.44,
+    "darkContrast": 1.02,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -1036,6 +1192,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "apodex": {
+    "slug": "apodex",
+    "componentName": "Apodex",
+    "displayName": "Apodex",
+    "category": "org",
+    "entityRefs": [
+      "org:apodex/apodex"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://platform.apodex.ai/logo.svg",
+    "rightsUrl": "https://www.apodex.com/policies/commercial-terms-of-service",
+    "lightContrast": 20.27,
+    "darkContrast": 4.71,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "apple": {
     "slug": "apple",
     "componentName": "Apple",
@@ -1076,6 +1254,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "darkContrast": 19.9,
     "usesCurrentColor": false,
     "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "aqua-voice": {
+    "slug": "aqua-voice",
+    "componentName": "AquaVoice",
+    "displayName": "Aqua Voice",
+    "category": "org",
+    "entityRefs": [
+      "org:aqua-voice/aqua-voice"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://aquavoice.com/icons/orb-liquid-glass-light.svg",
+    "rightsUrl": "https://aquavoice.com/",
+    "lightContrast": 6.36,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "arc-institute": {
+    "slug": "arc-institute",
+    "componentName": "ArcInstitute",
+    "displayName": "Arc Institute",
+    "category": "org",
+    "entityRefs": [
+      "org:arc-institute/arc-institute"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://arcinstitute.org/",
+    "rightsUrl": "https://arcinstitute.org/",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
@@ -1328,6 +1550,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "audioshake": {
+    "slug": "audioshake",
+    "componentName": "Audioshake",
+    "displayName": "AudioShake",
+    "category": "org",
+    "entityRefs": [
+      "org:audioshake/audioshake"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://cdn.prod.website-files.com/6aa065b5856fc67131a3026d/6aa3249bdac3b66db9066e9f_Black%20Logo.svg",
+    "rightsUrl": "https://www.audioshake.ai/terms",
+    "lightContrast": 15.91,
+    "darkContrast": 1.25,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "audo-ai": {
     "slug": "audo-ai",
     "componentName": "AudoAi",
@@ -1346,6 +1590,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "darkContrast": 8.03,
     "usesCurrentColor": false,
     "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "auphonic": {
+    "slug": "auphonic",
+    "componentName": "Auphonic",
+    "displayName": "Auphonic",
+    "category": "org",
+    "entityRefs": [
+      "org:auphonic/auphonic"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://auphonic.com/",
+    "rightsUrl": "https://auphonic.com/",
+    "lightContrast": 1,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
@@ -1704,6 +1970,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "beam-cloud": {
+    "slug": "beam-cloud",
+    "componentName": "BeamCloud",
+    "displayName": "Beam Cloud",
+    "category": "org",
+    "entityRefs": [
+      "org:beam-cloud/beam-cloud"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.beam.cloud/favicon.svg",
+    "rightsUrl": "https://www.beam.cloud/",
+    "lightContrast": 17.56,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "bedrock": {
     "slug": "bedrock",
     "componentName": "Bedrock",
@@ -1728,6 +2016,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "bespoke-labs": {
+    "slug": "bespoke-labs",
+    "componentName": "BespokeLabs",
+    "displayName": "Bespoke Labs",
+    "category": "org",
+    "entityRefs": [
+      "org:bespoke-labs/bespoke-labs"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://bespokelabs.ai/",
+    "rightsUrl": "https://bespokelabs.ai/legal/terms-of-use",
+    "lightContrast": 3.74,
+    "darkContrast": 5.32,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "beyondmath": {
+    "slug": "beyondmath",
+    "componentName": "Beyondmath",
+    "displayName": "BeyondMath",
+    "category": "org",
+    "entityRefs": [
+      "org:beyondmath/beyondmath"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://beyondmath.com/",
+    "rightsUrl": "https://beyondmath.com/",
+    "lightContrast": 21,
+    "darkContrast": 1.06,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -1824,6 +2156,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "biohub": {
+    "slug": "biohub",
+    "componentName": "Biohub",
+    "displayName": "Chan Zuckerberg Biohub (Biohub / ESM)",
+    "category": "org",
+    "entityRefs": [
+      "org:biohub/biohub"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/79/CZ_Biohub_logo_2022.svg",
+    "rightsUrl": "https://biohub.org/",
+    "lightContrast": 9.39,
+    "darkContrast": 6.7,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "bioptimus": {
     "slug": "bioptimus",
     "componentName": "Bioptimus",
@@ -1843,6 +2197,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "bland": {
+    "slug": "bland",
+    "componentName": "Bland",
+    "displayName": "Bland AI",
+    "category": "org",
+    "entityRefs": [
+      "org:bland/bland"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.bland.ai/",
+    "rightsUrl": "https://www.bland.ai/legal/terms",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -1887,6 +2263,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://boltz.com/terms",
     "lightContrast": 21,
     "darkContrast": 14.61,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "bosonai": {
+    "slug": "bosonai",
+    "componentName": "Bosonai",
+    "displayName": "Boson AI",
+    "category": "org",
+    "entityRefs": [
+      "org:bosonai/bosonai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.boson.ai/logo.svg",
+    "rightsUrl": "https://www.boson.ai/terms",
+    "lightContrast": 14.93,
+    "darkContrast": 14.55,
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
@@ -2035,6 +2433,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "brightdata": {
+    "slug": "brightdata",
+    "componentName": "Brightdata",
+    "displayName": "Bright Data",
+    "category": "org",
+    "entityRefs": [
+      "org:brightdata/brightdata"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://mintcdn.com/brightdata/FreEYbEGZchU-2Iw/logo/light.svg?fit=max&auto=format&n=FreEYbEGZchU-2Iw&q=85&s=fa5461a75d0b4cf2e744c89d4b67afac",
+    "rightsUrl": "https://brightdata.com/",
+    "lightContrast": 3.72,
+    "darkContrast": 10.86,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "browser-use": {
+    "slug": "browser-use",
+    "componentName": "BrowserUse",
+    "displayName": "Browser Use",
+    "category": "org",
+    "entityRefs": [
+      "org:browser-use/browser-use"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://browser-use.com/",
+    "rightsUrl": "https://browser-use.com/",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "browserbase": {
     "slug": "browserbase",
     "componentName": "Browserbase",
@@ -2127,6 +2569,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "camb": {
+    "slug": "camb",
+    "componentName": "Camb",
+    "displayName": "CAMB.AI",
+    "category": "org",
+    "entityRefs": [
+      "org:camb/camb"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.camb.ai/brand/logo-white.svg",
+    "rightsUrl": "https://www.camb.ai/",
+    "lightContrast": 1,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "cambridge-ml": {
     "slug": "cambridge-ml",
     "componentName": "CambridgeMl",
@@ -2187,6 +2651,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://github.com/glincker/thesvg/blob/main/LICENSE",
     "lightContrast": 6.58,
     "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "caris": {
+    "slug": "caris",
+    "componentName": "Caris",
+    "displayName": "Caris Life Sciences",
+    "category": "org",
+    "entityRefs": [
+      "org:caris/caris"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.carislifesciences.com/wp-content/uploads/2024/06/CarisLS_Color_Primary_Logo.svg",
+    "rightsUrl": "https://www.carislifesciences.com/",
+    "lightContrast": 21,
+    "darkContrast": 3.36,
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
@@ -2307,6 +2793,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "cerebrium": {
+    "slug": "cerebrium",
+    "componentName": "Cerebrium",
+    "displayName": "Cerebrium",
+    "category": "org",
+    "entityRefs": [
+      "org:cerebrium/cerebrium"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://mintcdn.com/cerebrium/NdVkuYyL2KATsjiJ/logo/light.svg?fit=max&auto=format&n=NdVkuYyL2KATsjiJ&q=85&s=8e3656818ad3a5c3d278341b737e4df5",
+    "rightsUrl": "https://cerebrium.ai/",
+    "lightContrast": 13.97,
+    "darkContrast": 5.08,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "cerence": {
     "slug": "cerence",
     "componentName": "Cerence",
@@ -2347,6 +2855,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "darkContrast": 19.9,
     "usesCurrentColor": false,
     "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "chaidiscovery": {
+    "slug": "chaidiscovery",
+    "componentName": "Chaidiscovery",
+    "displayName": "Chai Discovery, Inc.",
+    "category": "org",
+    "entityRefs": [
+      "org:chaidiscovery/chaidiscovery"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://lab.chaidiscovery.com/logo_text.svg",
+    "rightsUrl": "https://www.chaidiscovery.com/",
+    "lightContrast": 21,
+    "darkContrast": 4.92,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
@@ -2420,6 +2950,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "cherryservers": {
+    "slug": "cherryservers",
+    "componentName": "Cherryservers",
+    "displayName": "Cherry Servers",
+    "category": "org",
+    "entityRefs": [
+      "org:cherryservers/cherryservers"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.cherryservers.com/v3/assets/documentation/brand-assets/cherry-servers-logo-2026.zip",
+    "rightsUrl": "https://www.cherryservers.com/",
+    "lightContrast": 4,
+    "darkContrast": 4.98,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "cherrystudio": {
     "slug": "cherrystudio",
     "componentName": "CherryStudio",
@@ -2461,6 +3013,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
     "lightContrast": 5.17,
     "darkContrast": 3.85,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "cis-lmu": {
+    "slug": "cis-lmu",
+    "componentName": "CisLmu",
+    "displayName": "CIS, LMU Munich",
+    "category": "org",
+    "entityRefs": [
+      "org:cis-lmu/cis-lmu"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://cms-cdn.lmu.de/assets/img/Logo_LMU.svg",
+    "rightsUrl": "https://www.cis.uni-muenchen.de/",
+    "lightContrast": 4.58,
+    "darkContrast": 19.9,
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
@@ -2949,6 +3523,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "comet-ml": {
+    "slug": "comet-ml",
+    "componentName": "CometMl",
+    "displayName": "Comet Opik Cloud",
+    "category": "provider",
+    "entityRefs": [
+      "provider:comet-ml/comet-ml"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://github.com/comet-ml/opik/blob/main/apps/opik-documentation/documentation/fern/img/logo.svg",
+    "rightsUrl": "https://www.comet.com/site/",
+    "lightContrast": 3,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "cometapi": {
     "slug": "cometapi",
     "componentName": "CometAPI",
@@ -3106,6 +3702,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "confident-ai": {
+    "slug": "confident-ai",
+    "componentName": "ConfidentAi",
+    "displayName": "Confident AI",
+    "category": "org",
+    "entityRefs": [
+      "org:confident-ai/confident-ai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.confident-ai.com/",
+    "rightsUrl": "https://www.confident-ai.com/",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "connect": {
     "slug": "connect",
     "componentName": "Connect",
@@ -3130,6 +3748,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "conservationxlabs": {
+    "slug": "conservationxlabs",
+    "componentName": "Conservationxlabs",
+    "displayName": "Conservation X Labs",
+    "category": "org",
+    "entityRefs": [
+      "org:conservationxlabs/conservationxlabs"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://cdn.prod.website-files.com/67bcb7025f213824dad68b8a/67bcb7025f213824dad68bea_CL%20logo.svg",
+    "rightsUrl": "https://www.conservationxlabs.com/",
+    "lightContrast": 1.01,
+    "darkContrast": 19.69,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "contextual": {
     "slug": "contextual",
     "componentName": "Contextual",
@@ -3147,6 +3787,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "lightContrast": null,
     "darkContrast": null,
     "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "convex": {
+    "slug": "convex",
+    "componentName": "Convex",
+    "displayName": "Convex",
+    "category": "org",
+    "entityRefs": [
+      "org:convex/convex"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.convex.dev/resources/logos.zip",
+    "rightsUrl": "https://www.convex.dev/",
+    "lightContrast": 7.86,
+    "darkContrast": 10.46,
+    "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
@@ -3287,6 +3949,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "creatomate": {
+    "slug": "creatomate",
+    "componentName": "Creatomate",
+    "displayName": "Creatomate",
+    "category": "org",
+    "entityRefs": [
+      "org:creatomate/creatomate"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://creatomate.com/",
+    "rightsUrl": "https://creatomate.com/",
+    "lightContrast": 3.72,
+    "darkContrast": 11.98,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "crowdin": {
     "slug": "crowdin",
     "componentName": "Crowdin",
@@ -3306,6 +3990,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
     "lightContrast": 12.62,
     "darkContrast": 1.58,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "crowdstrike": {
+    "slug": "crowdstrike",
+    "componentName": "Crowdstrike",
+    "displayName": "CrowdStrike",
+    "category": "org",
+    "entityRefs": [
+      "org:crowdstrike/crowdstrike"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/images/graphics-and-illustrations/marketplace/CS_Logo_Falcon.svg",
+    "rightsUrl": "https://www.crowdstrike.com/en-us/",
+    "lightContrast": 21,
+    "darkContrast": 1.06,
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": true,
@@ -3419,6 +4125,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
     "lightContrast": 5.98,
     "darkContrast": 18.71,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "darktrace": {
+    "slug": "darktrace",
+    "componentName": "Darktrace",
+    "displayName": "Darktrace",
+    "category": "org",
+    "entityRefs": [
+      "org:darktrace/darktrace"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://cdn.prod.website-files.com/626ff19cdd07d1258d49238d/62c4e22e866dec1fe2712cb3_Darktrace%20Logo%20B%3AO%20-%20Vector.svg",
+    "rightsUrl": "https://www.darktrace.com/",
+    "lightContrast": 21,
+    "darkContrast": 8.19,
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
@@ -3998,6 +4726,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "docling-project": {
+    "slug": "docling-project",
+    "componentName": "DoclingProject",
+    "displayName": "Docling Project",
+    "category": "org",
+    "entityRefs": [
+      "org:docling-project/docling-project"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://raw.githubusercontent.com/docling-project/community/main/docs/artwork/logo/docling_bw_logo.svg",
+    "rightsUrl": "https://github.com/docling-project/docling/blob/main/LICENSE",
+    "lightContrast": 21,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "docsumo": {
     "slug": "docsumo",
     "componentName": "Docsumo",
@@ -4015,6 +4765,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "lightContrast": 4.74,
     "darkContrast": 4.2,
     "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "docupipe": {
+    "slug": "docupipe",
+    "componentName": "Docupipe",
+    "displayName": "DocuPipe",
+    "category": "org",
+    "entityRefs": [
+      "org:docupipe/docupipe"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.docupipe.ai/logo/SVG/Logo%20plain.svg",
+    "rightsUrl": "https://www.docupipe.ai/legal/terms-of-service",
+    "lightContrast": 4.31,
+    "darkContrast": 4.62,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "dolphin": {
+    "slug": "dolphin",
+    "componentName": "Dolphin",
+    "displayName": "Dolphin (Cognitive Computations)",
+    "category": "org",
+    "entityRefs": [
+      "org:dolphin/dolphin"
+    ],
+    "aliases": [],
+    "license": "MIT",
+    "redistribution": "allowed",
+    "origin": "authorized_redrawn",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/dolphin.svg",
+    "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
     "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
@@ -4110,6 +4904,53 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "dust": {
+    "slug": "dust",
+    "componentName": "Dust",
+    "displayName": "Dust",
+    "category": "org",
+    "entityRefs": [
+      "org:dust/dust",
+      "provider:dust/dust"
+    ],
+    "aliases": [
+      "dust/dust"
+    ],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://docs.dust.tt/branding/dust-logo-color.svg",
+    "rightsUrl": "https://dust.tt/",
+    "lightContrast": 4.18,
+    "darkContrast": 16.97,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "e2b": {
+    "slug": "e2b",
+    "componentName": "E2b",
+    "displayName": "E2B",
+    "category": "org",
+    "entityRefs": [
+      "org:e2b/e2b"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://e2b.dev/",
+    "rightsUrl": "https://e2b.dev/",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "ecmwf": {
     "slug": "ecmwf",
     "componentName": "Ecmwf",
@@ -4176,6 +5017,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "eko-health": {
+    "slug": "eko-health",
+    "componentName": "EkoHealth",
+    "displayName": "Eko Health",
+    "category": "org",
+    "entityRefs": [
+      "org:eko-health/eko-health"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.ekohealth.com/cdn/shop/files/eko-logo_1.svg?v=1743130101",
+    "rightsUrl": "https://www.ekohealth.com/",
+    "lightContrast": 21,
+    "darkContrast": 1.06,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "elbic": {
     "slug": "elbic",
     "componentName": "Elbic",
@@ -4193,6 +5056,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "lightContrast": 19.68,
     "darkContrast": 19.9,
     "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "electronhub": {
+    "slug": "electronhub",
+    "componentName": "Electronhub",
+    "displayName": "Electron Hub",
+    "category": "org",
+    "entityRefs": [
+      "org:electronhub/electronhub"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.electronhub.ai/",
+    "rightsUrl": "https://www.electronhub.ai/",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
     "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
@@ -4445,6 +5330,72 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "eth-zurich": {
+    "slug": "eth-zurich",
+    "componentName": "EthZurich",
+    "displayName": "ETH Zurich",
+    "category": "org",
+    "entityRefs": [
+      "org:eth-zurich/eth-zurich"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://ethz.ch/en.html",
+    "rightsUrl": "https://ethz.ch/en.html",
+    "lightContrast": 21,
+    "darkContrast": 1.06,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "etri": {
+    "slug": "etri",
+    "componentName": "Etri",
+    "displayName": "ETRI",
+    "category": "org",
+    "entityRefs": [
+      "org:etri/etri"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.etri.re.kr/images/kor/layout_2019/logo.svg",
+    "rightsUrl": "https://www.etri.re.kr/eng/main/main.etri",
+    "lightContrast": 6.1,
+    "darkContrast": 5.86,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "evenup": {
+    "slug": "evenup",
+    "componentName": "Evenup",
+    "displayName": "EvenUp",
+    "category": "org",
+    "entityRefs": [
+      "org:evenup/evenup"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.evenuplaw.com/wp-content/uploads/evenup_logo_white.svg",
+    "rightsUrl": "https://www.evenuplaw.com/terms-and-conditions/",
+    "lightContrast": 1,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "everlaw": {
     "slug": "everlaw",
     "componentName": "Everlaw",
@@ -4650,6 +5601,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "fastino": {
+    "slug": "fastino",
+    "componentName": "Fastino",
+    "displayName": "Fastino",
+    "category": "org",
+    "entityRefs": [
+      "org:fastino/fastino"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://fastino.ai/",
+    "rightsUrl": "https://fastino.ai/",
+    "lightContrast": 1,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "featherless": {
     "slug": "featherless",
     "componentName": "Featherless",
@@ -4695,6 +5668,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "feedzai": {
+    "slug": "feedzai",
+    "componentName": "Feedzai",
+    "displayName": "Feedzai",
+    "category": "org",
+    "entityRefs": [
+      "org:feedzai/feedzai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.feedzai.com/",
+    "rightsUrl": "https://www.feedzai.com/",
+    "lightContrast": 14.14,
+    "darkContrast": 1.41,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -4907,6 +5902,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "flashlabs": {
+    "slug": "flashlabs",
+    "componentName": "Flashlabs",
+    "displayName": "FlashLabs",
+    "category": "org",
+    "entityRefs": [
+      "org:flashlabs/flashlabs"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.flashlabs.ai/",
+    "rightsUrl": "https://www.flashlabs.ai/",
+    "lightContrast": 4.7,
+    "darkContrast": 4.24,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "fliki": {
     "slug": "fliki",
     "componentName": "Fliki",
@@ -5055,6 +6072,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "futurehouse": {
+    "slug": "futurehouse",
+    "componentName": "Futurehouse",
+    "displayName": "FutureHouse",
+    "category": "org",
+    "entityRefs": [
+      "org:futurehouse/futurehouse"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://cdn.prod.website-files.com/669f0d63ca36f46df2e0682f/66a0346885d0e329f9e79446_FutureHouse-Logo-White.svg",
+    "rightsUrl": "https://www.futurehouse.org/terms-of-service",
+    "lightContrast": 1,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "futureverse-jen": {
     "slug": "futureverse-jen",
     "componentName": "FutureverseJen",
@@ -5073,6 +6112,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "darkContrast": 6.42,
     "usesCurrentColor": false,
     "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "galaxea": {
+    "slug": "galaxea",
+    "componentName": "Galaxea",
+    "displayName": "Galaxea AI",
+    "category": "org",
+    "entityRefs": [
+      "org:galaxea/galaxea"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.galaxea-ai.com/en/index.html",
+    "rightsUrl": "https://galaxea-ai.com/",
+    "lightContrast": 1,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
@@ -5417,6 +6478,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "gleamer": {
+    "slug": "gleamer",
+    "componentName": "Gleamer",
+    "displayName": "Gleamer",
+    "category": "org",
+    "entityRefs": [
+      "org:gleamer/gleamer"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.gleamer.ai/",
+    "rightsUrl": "https://www.gleamer.ai/",
+    "lightContrast": 1,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "glmv": {
     "slug": "glmv",
     "componentName": "GLMV",
@@ -5596,6 +6679,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "gptzero": {
+    "slug": "gptzero",
+    "componentName": "Gptzero",
+    "displayName": "GPTZero",
+    "category": "org",
+    "entityRefs": [
+      "org:gptzero/gptzero"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://gptzero.me/press",
+    "rightsUrl": "https://gptzero.me/",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "gradient-ai": {
     "slug": "gradient-ai",
     "componentName": "GradientAi",
@@ -5754,6 +6859,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "lightContrast": null,
     "darkContrast": null,
     "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "guardrailsai": {
+    "slug": "guardrailsai",
+    "componentName": "Guardrailsai",
+    "displayName": "Guardrails AI",
+    "category": "org",
+    "entityRefs": [
+      "org:guardrailsai/guardrailsai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://raw.githubusercontent.com/guardrails-ai/guardrails/main/docs/assets/logo.svg",
+    "rightsUrl": "https://huggingface.co/GuardrailsAI",
+    "lightContrast": 1.79,
+    "darkContrast": 11.1,
+    "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
@@ -5985,6 +7112,75 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "helical-ai": {
+    "slug": "helical-ai",
+    "componentName": "HelicalAi",
+    "displayName": "Helical",
+    "category": "org",
+    "entityRefs": [
+      "org:helical-ai/helical-ai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.helical.bio/",
+    "rightsUrl": "https://www.helical.bio/",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "helicone": {
+    "slug": "helicone",
+    "componentName": "Helicone",
+    "displayName": "Helicone",
+    "category": "org",
+    "entityRefs": [
+      "org:helicone/helicone",
+      "provider:helicone/helicone"
+    ],
+    "aliases": [
+      "helicone/helicone"
+    ],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://docs.helicone.ai/favicon.svg",
+    "rightsUrl": "https://www.helicone.ai/",
+    "lightContrast": 16.67,
+    "darkContrast": 19.53,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "helmholtz-munich": {
+    "slug": "helmholtz-munich",
+    "componentName": "HelmholtzMunich",
+    "displayName": "Helmholtz Munich",
+    "category": "org",
+    "entityRefs": [
+      "org:helmholtz-munich/helmholtz-munich"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.helmholtz-munich.de/fileadmin-hh/user_upload/Logos/Helmholtz-Munich-Logo-Arrow-Symbol-Red-RGB.svg",
+    "rightsUrl": "https://www.helmholtz-munich.de/en/legal-notice",
+    "lightContrast": 3.17,
+    "darkContrast": 6.28,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "hermesagent": {
     "slug": "hermesagent",
     "componentName": "HermesAgent",
@@ -6000,6 +7196,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "origin": "authorized_redrawn",
     "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/hermesagent.svg",
     "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "heroku": {
+    "slug": "heroku",
+    "componentName": "Heroku",
+    "displayName": "Heroku",
+    "category": "org",
+    "entityRefs": [
+      "org:heroku/heroku"
+    ],
+    "aliases": [],
+    "license": "CC0-1.0",
+    "redistribution": "allowed",
+    "origin": "official",
+    "source": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/heroku-icon.svg",
+    "rightsUrl": "https://www.heroku.com/",
+    "lightContrast": 12.41,
+    "darkContrast": 1.6,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "heron-data": {
+    "slug": "heron-data",
+    "componentName": "HeronData",
+    "displayName": "Heron Data",
+    "category": "org",
+    "entityRefs": [
+      "org:heron-data/heron-data"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.herondata.io/",
+    "rightsUrl": "https://www.herondata.io/privacy-policy",
     "lightContrast": null,
     "darkContrast": null,
     "usesCurrentColor": true,
@@ -6118,6 +7358,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "hindsight-ai": {
+    "slug": "hindsight-ai",
+    "componentName": "HindsightAi",
+    "displayName": "Hindsight AI",
+    "category": "org",
+    "entityRefs": [
+      "org:hindsight-ai/hindsight-ai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://hindsight.ai/hindsight-logo-horizontal.svg",
+    "rightsUrl": "https://hindsight.ai/",
+    "lightContrast": 21,
+    "darkContrast": 5.26,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "hitem3d": {
     "slug": "hitem3d",
     "componentName": "Hitem3d",
@@ -6137,6 +7399,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "hive": {
+    "slug": "hive",
+    "componentName": "Hive",
+    "displayName": "Hive",
+    "category": "org",
+    "entityRefs": [
+      "org:hive/hive"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://thehive.ai/",
+    "rightsUrl": "https://thehive.ai/",
+    "lightContrast": 13.01,
+    "darkContrast": 6.35,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "hon9kon9ize": {
+    "slug": "hon9kon9ize",
+    "componentName": "Hon9kon9ize",
+    "displayName": "Hon9kon9ize",
+    "category": "org",
+    "entityRefs": [
+      "org:hon9kon9ize/hon9kon9ize"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://hon9kon9ize.com/logo.svg",
+    "rightsUrl": "https://hon9kon9ize.com/",
+    "lightContrast": 21,
+    "darkContrast": 1.06,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -6367,6 +7673,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "hyperbrowser": {
+    "slug": "hyperbrowser",
+    "componentName": "Hyperbrowser",
+    "displayName": "Hyperbrowser",
+    "category": "org",
+    "entityRefs": [
+      "org:hyperbrowser/hyperbrowser"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.hyperbrowser.ai/hyperbrowser%20(black).svg",
+    "rightsUrl": "https://www.hyperbrowser.ai/",
+    "lightContrast": 16.86,
+    "darkContrast": 1.18,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "hyperstack": {
     "slug": "hyperstack",
     "componentName": "Hyperstack",
@@ -6407,6 +7735,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "origin": "authorized_redrawn",
     "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/ibm.svg",
     "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "iceye": {
+    "slug": "iceye",
+    "componentName": "Iceye",
+    "displayName": "ICEYE",
+    "category": "org",
+    "entityRefs": [
+      "org:iceye/iceye"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.iceye.com/",
+    "rightsUrl": "https://www.iceye.com/website-privacy-notice",
     "lightContrast": null,
     "darkContrast": null,
     "usesCurrentColor": true,
@@ -6553,6 +7903,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "imgix": {
+    "slug": "imgix",
+    "componentName": "Imgix",
+    "displayName": "imgix",
+    "category": "org",
+    "entityRefs": [
+      "org:imgix/imgix"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.imgix.com/",
+    "rightsUrl": "https://www.imgix.com/",
+    "lightContrast": 1,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "inception": {
     "slug": "inception",
     "componentName": "Inception",
@@ -6661,6 +8033,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "lightContrast": null,
     "darkContrast": null,
     "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "indico-data": {
+    "slug": "indico-data",
+    "componentName": "IndicoData",
+    "displayName": "Indico Data",
+    "category": "org",
+    "entityRefs": [
+      "org:indico-data/indico-data"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://indicodata.ai/",
+    "rightsUrl": "https://indicodata.ai/",
+    "lightContrast": 4.13,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "indigenius": {
+    "slug": "indigenius",
+    "componentName": "Indigenius",
+    "displayName": "Indigenius AI",
+    "category": "org",
+    "entityRefs": [
+      "org:indigenius/indigenius"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://raw.githubusercontent.com/indigenius-ai/docs/main/logo/logo-primary.svg",
+    "rightsUrl": "https://indigenius.ai/",
+    "lightContrast": 16.3,
+    "darkContrast": 8.67,
+    "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
@@ -6871,6 +8287,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "insait": {
+    "slug": "insait",
+    "componentName": "Insait",
+    "displayName": "INSAIT",
+    "category": "org",
+    "entityRefs": [
+      "org:insait/insait"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://insait.ai/",
+    "rightsUrl": "https://insait.ai/",
+    "lightContrast": 21,
+    "darkContrast": 6.2,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "inspatio": {
+    "slug": "inspatio",
+    "componentName": "Inspatio",
+    "displayName": "InSpatio",
+    "category": "org",
+    "entityRefs": [
+      "org:inspatio/inspatio"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.inspatio.com/assets/brand/InSpatio_Logo_Wordmark_Compact_Black.svg",
+    "rightsUrl": "https://www.inspatio.com/",
+    "lightContrast": 21,
+    "darkContrast": 1.06,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -7408,6 +8868,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "kinit": {
+    "slug": "kinit",
+    "componentName": "Kinit",
+    "displayName": "Kempelen Institute of Intelligent Technologies",
+    "category": "org",
+    "entityRefs": [
+      "org:kinit/kinit"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://kinit.sk/",
+    "rightsUrl": "https://kinit.sk/",
+    "lightContrast": 1.81,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "kiro": {
     "slug": "kiro",
     "componentName": "Kiro",
@@ -7444,6 +8926,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://www.kits.ai/terms-of-service",
     "lightContrast": 21,
     "darkContrast": 15.94,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "kittenml": {
+    "slug": "kittenml",
+    "componentName": "Kittenml",
+    "displayName": "KittenML",
+    "category": "org",
+    "entityRefs": [
+      "org:kittenml/kittenml"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://kittenml.com/assets/images/kittenml-mark.svg",
+    "rightsUrl": "https://kittenml.com/",
+    "lightContrast": 20.9,
+    "darkContrast": 19.73,
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
@@ -7591,6 +9095,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "kotoba-technologies": {
+    "slug": "kotoba-technologies",
+    "componentName": "KotobaTechnologies",
+    "displayName": "Kotoba Technologies",
+    "category": "org",
+    "entityRefs": [
+      "org:kotoba-technologies/kotoba-technologies"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://framerusercontent.com/images/og0A0qKms0HklsdT1qCvHGbZMjE.svg",
+    "rightsUrl": "https://dashboard.kotobatech.ai/terms_en.html",
+    "lightContrast": 1.09,
+    "darkContrast": 18.25,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "koyeb": {
     "slug": "koyeb",
     "componentName": "Koyeb",
@@ -7613,6 +9139,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "krafton": {
+    "slug": "krafton",
+    "componentName": "Krafton",
+    "displayName": "KRAFTON AI",
+    "category": "org",
+    "entityRefs": [
+      "org:krafton/krafton"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.krafton.com/en/about/brandcenter/",
+    "rightsUrl": "https://github.com/krafton-ai",
+    "lightContrast": 3.58,
+    "darkContrast": 5.56,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -7700,6 +9248,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://krotos.studio/terms",
     "lightContrast": 17.58,
     "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "krutrim": {
+    "slug": "krutrim",
+    "componentName": "Krutrim",
+    "displayName": "Ola Krutrim",
+    "category": "org",
+    "entityRefs": [
+      "org:krutrim/krutrim"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://ai-labs.olakrutrim.com/krutrim_header.svg",
+    "rightsUrl": "https://huggingface.co/krutrim-ai-labs",
+    "lightContrast": 20.61,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "kt": {
+    "slug": "kt",
+    "componentName": "Kt",
+    "displayName": "KT (K-intelligence)",
+    "category": "org",
+    "entityRefs": [
+      "org:kt/kt"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/KT_Corp_2D_logo.svg",
+    "rightsUrl": "https://corp.kt.com/eng/",
+    "lightContrast": 16.3,
+    "darkContrast": 4.54,
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
@@ -7959,6 +9551,72 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "latent-labs": {
+    "slug": "latent-labs",
+    "componentName": "LatentLabs",
+    "displayName": "Latent Labs",
+    "category": "org",
+    "entityRefs": [
+      "org:latent-labs/latent-labs"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.latentlabs.com/wp-content/uploads/2024/05/logo.svg",
+    "rightsUrl": "https://www.latentlabs.com/terms-and-conditions/",
+    "lightContrast": 5.67,
+    "darkContrast": 3.51,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "leonardo": {
+    "slug": "leonardo",
+    "componentName": "Leonardo",
+    "displayName": "Leonardo.Ai",
+    "category": "org",
+    "entityRefs": [
+      "org:leonardo/leonardo"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://app.leonardo.ai/",
+    "rightsUrl": "https://docs.leonardo.ai/docs/pricing-and-plans-faq.md",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "lets-enhance": {
+    "slug": "lets-enhance",
+    "componentName": "LetsEnhance",
+    "displayName": "Let's Enhance",
+    "category": "org",
+    "entityRefs": [
+      "org:lets-enhance/lets-enhance"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://letsenhance.io/",
+    "rightsUrl": "https://letsenhance.io/",
+    "lightContrast": 21,
+    "darkContrast": 7.49,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "lg-ai": {
     "slug": "lg-ai",
     "componentName": "LgAI",
@@ -8050,6 +9708,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "lightwheel": {
+    "slug": "lightwheel",
+    "componentName": "Lightwheel",
+    "displayName": "Lightwheel AI",
+    "category": "org",
+    "entityRefs": [
+      "org:lightwheel/lightwheel"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://github.com/LightwheelAI/street-gaussians-ns/blob/main/assets/imgs/logo/logo-light-en-transparent.svg",
+    "rightsUrl": "https://lightwheel.ai/",
+    "lightContrast": 21,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "liminal-planes": {
     "slug": "liminal-planes",
     "componentName": "LiminalPlanes",
@@ -8069,6 +9749,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "limx-dynamics": {
+    "slug": "limx-dynamics",
+    "componentName": "LimxDynamics",
+    "displayName": "LimX Dynamics",
+    "category": "org",
+    "entityRefs": [
+      "org:limx-dynamics/limx-dynamics"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.limxdynamics.com/en",
+    "rightsUrl": "https://www.limxdynamics.com/en",
+    "lightContrast": 21,
+    "darkContrast": 1.06,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -8552,6 +10254,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "luminance": {
+    "slug": "luminance",
+    "componentName": "Luminance",
+    "displayName": "Luminance",
+    "category": "org",
+    "entityRefs": [
+      "org:luminance/luminance"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.luminance.com/",
+    "rightsUrl": "https://www.luminance.com/legal",
+    "lightContrast": 19.79,
+    "darkContrast": 1.01,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "ly-corp": {
+    "slug": "ly-corp",
+    "componentName": "LyCorp",
+    "displayName": "LY Corporation",
+    "category": "org",
+    "entityRefs": [
+      "org:ly-corp/ly-corp"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://commons.wikimedia.org/wiki/File:LY_Corp_logo_en.svg",
+    "rightsUrl": "https://www.lycorp.co.jp/en/",
+    "lightContrast": 21,
+    "darkContrast": 1.06,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "m-a-p": {
     "slug": "m-a-p",
     "componentName": "MAP",
@@ -8681,6 +10427,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "magicpath": {
+    "slug": "magicpath",
+    "componentName": "Magicpath",
+    "displayName": "MagicPath",
+    "category": "org",
+    "entityRefs": [
+      "org:magicpath/magicpath"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.magicpath.ai/_next/static/media/magicpath-logo.9677cf25.svg",
+    "rightsUrl": "https://www.magicpath.ai/",
+    "lightContrast": 8.11,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -8968,6 +10736,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "lightContrast": 1.75,
     "darkContrast": 11.36,
     "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "mem0": {
+    "slug": "mem0",
+    "componentName": "Mem0",
+    "displayName": "Mem0",
+    "category": "org",
+    "entityRefs": [
+      "org:mem0/mem0"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://framerusercontent.com/images/2ys67ADJdvcyGmQnhp8vKWSq8.svg",
+    "rightsUrl": "https://mem0.ai/",
+    "lightContrast": 19.9,
+    "darkContrast": 10.75,
+    "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
@@ -9338,6 +11128,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "mixedbread": {
+    "slug": "mixedbread",
+    "componentName": "Mixedbread",
+    "displayName": "Mixedbread",
+    "category": "org",
+    "entityRefs": [
+      "org:mixedbread/mixedbread"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.mixedbread.com/images/brand/logos/logo.svg",
+    "rightsUrl": "https://www.mixedbread.com/pages/terms",
+    "lightContrast": 3.8,
+    "darkContrast": 10.25,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "mobileye": {
     "slug": "mobileye",
     "componentName": "Mobileye",
@@ -9377,6 +11189,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "modulate": {
+    "slug": "modulate",
+    "componentName": "Modulate",
+    "displayName": "Modulate",
+    "category": "org",
+    "entityRefs": [
+      "org:modulate/modulate"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://mintcdn.com/modulateai/0NHKM9zXEnghoEfZ/images/wordmark-navy.svg?fit=max&auto=format&n=0NHKM9zXEnghoEfZ&q=85&s=7ee7a19111bb0154aa2e6934ebd29607",
+    "rightsUrl": "https://www.modulate.ai/",
+    "lightContrast": 17.86,
+    "darkContrast": 1.11,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -9543,6 +11377,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "msingiai": {
+    "slug": "msingiai",
+    "componentName": "Msingiai",
+    "displayName": "MsingiAI",
+    "category": "org",
+    "entityRefs": [
+      "org:msingiai/msingiai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.msingiai.com/",
+    "rightsUrl": "https://www.msingiai.com/",
+    "lightContrast": 1,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "murf": {
     "slug": "murf",
     "componentName": "Murf",
@@ -9608,6 +11464,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "mux": {
+    "slug": "mux",
+    "componentName": "Mux",
+    "displayName": "Mux",
+    "category": "org",
+    "entityRefs": [
+      "org:mux/mux"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.mux.com/icon-pwu6ef.svg?icon.302p-5ql3kvw_.svg",
+    "rightsUrl": "https://www.mux.com/",
+    "lightContrast": 3.05,
+    "darkContrast": 6.52,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -9880,6 +11758,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "neon": {
+    "slug": "neon",
+    "componentName": "Neon",
+    "displayName": "Neon",
+    "category": "org",
+    "entityRefs": [
+      "org:neon/neon"
+    ],
+    "aliases": [],
+    "license": "CC0-1.0",
+    "redistribution": "allowed",
+    "origin": "authorized_redrawn",
+    "source": "https://github.com/simple-icons/simple-icons/blob/16.42.0/icons/neon.svg",
+    "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
+    "lightContrast": 1.89,
+    "darkContrast": 10.54,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "netlify": {
     "slug": "netlify",
     "componentName": "Netlify",
@@ -9927,6 +11827,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "neuralk-ai": {
+    "slug": "neuralk-ai",
+    "componentName": "NeuralkAi",
+    "displayName": "Neuralk-AI",
+    "category": "org",
+    "entityRefs": [
+      "org:neuralk-ai/neuralk-ai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://docs.neuralk.ai/_static/logo_light.svg",
+    "rightsUrl": "https://www.neuralk.ai/terms-conditions",
+    "lightContrast": 6.81,
+    "darkContrast": 2.92,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "newapi": {
     "slug": "newapi",
     "componentName": "NewAPI",
@@ -9969,6 +11891,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "niantic-spatial": {
+    "slug": "niantic-spatial",
+    "componentName": "NianticSpatial",
+    "displayName": "Niantic Spatial",
+    "category": "org",
+    "entityRefs": [
+      "org:niantic-spatial/niantic-spatial"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.nianticspatial.com/images/ns/logo-navy.svg",
+    "rightsUrl": "https://www.nianticspatial.com/",
+    "lightContrast": 16.08,
+    "darkContrast": 1.24,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "nixtla": {
     "slug": "nixtla",
     "componentName": "Nixtla",
@@ -9984,6 +11928,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "source": "https://www.nixtla.io/favicon.svg",
     "rightsUrl": "https://www.nixtla.io/",
     "lightContrast": 19.56,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "noaa": {
+    "slug": "noaa",
+    "componentName": "Noaa",
+    "displayName": "NOAA",
+    "category": "org",
+    "entityRefs": [
+      "org:noaa/noaa"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.noaa.gov/themes/custom/noaa_guswds/images/noaa_digital_logo.svg",
+    "rightsUrl": "https://www.noaa.gov/",
+    "lightContrast": 21,
     "darkContrast": 19.9,
     "usesCurrentColor": false,
     "lowContrastLight": false,
@@ -10300,6 +12266,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "numind": {
+    "slug": "numind",
+    "componentName": "Numind",
+    "displayName": "NuMind",
+    "category": "org",
+    "entityRefs": [
+      "org:numind/numind"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://numind.ai/",
+    "rightsUrl": "https://numind.ai/",
+    "lightContrast": 7.69,
+    "darkContrast": 12.96,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "nums-ai": {
+    "slug": "nums-ai",
+    "componentName": "NumsAi",
+    "displayName": "Nums AI",
+    "category": "org",
+    "entityRefs": [
+      "org:nums-ai/nums-ai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://causilo.com/assets/wordmark.svg",
+    "rightsUrl": "https://nums.world/",
+    "lightContrast": 18.26,
+    "darkContrast": 1.09,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "nus-ai": {
     "slug": "nus-ai",
     "componentName": "NusAi",
@@ -10450,6 +12460,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://octen.ai/",
     "lightContrast": 1.3,
     "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "odyssey": {
+    "slug": "odyssey",
+    "componentName": "Odyssey",
+    "displayName": "Odyssey",
+    "category": "org",
+    "entityRefs": [
+      "org:odyssey/odyssey"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://odyssey.systems/",
+    "rightsUrl": "https://odyssey.systems/legal",
+    "lightContrast": 1.17,
+    "darkContrast": 17.02,
     "usesCurrentColor": false,
     "lowContrastLight": true,
     "lowContrastDark": false,
@@ -10652,6 +12684,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "opendatalab": {
+    "slug": "opendatalab",
+    "componentName": "Opendatalab",
+    "displayName": "OpenDataLab",
+    "category": "org",
+    "entityRefs": [
+      "org:opendatalab/opendatalab"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://webpub.shlab.tech/dps/opendatalab-web/xlab_v5.2103/assets/icon-odl-01aaf5f4.svg",
+    "rightsUrl": "https://opendatalab.com/",
+    "lightContrast": 6.58,
+    "darkContrast": 9.28,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "openevidence": {
+    "slug": "openevidence",
+    "componentName": "Openevidence",
+    "displayName": "OpenEvidence",
+    "category": "org",
+    "entityRefs": [
+      "org:openevidence/openevidence"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://commons.wikimedia.org/wiki/File:OpenEvidence_logo.svg",
+    "rightsUrl": "https://www.openevidence.com/policies/terms",
+    "lightContrast": 3.03,
+    "darkContrast": 6.57,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "openhands": {
     "slug": "openhands",
     "componentName": "OpenHands",
@@ -10670,6 +12746,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
     "lightContrast": 21,
     "darkContrast": 18.88,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "openmed": {
+    "slug": "openmed",
+    "componentName": "Openmed",
+    "displayName": "OpenMed",
+    "category": "org",
+    "entityRefs": [
+      "org:openmed/openmed"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://openmed.life/logo.svg",
+    "rightsUrl": "https://huggingface.co/OpenMed",
+    "lightContrast": 18.91,
+    "darkContrast": 18.48,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "openmoss": {
+    "slug": "openmoss",
+    "componentName": "Openmoss",
+    "displayName": "OpenMOSS",
+    "category": "org",
+    "entityRefs": [
+      "org:openmoss/openmoss"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://openmoss.ai/assets/img/openmoss-logo.svg",
+    "rightsUrl": "https://github.com/OpenMOSS",
+    "lightContrast": 21,
+    "darkContrast": 15.79,
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
@@ -10787,6 +12907,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "opus-clip": {
+    "slug": "opus-clip",
+    "componentName": "OpusClip",
+    "displayName": "OpusClip",
+    "category": "org",
+    "entityRefs": [
+      "org:opus-clip/opus-clip"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://mintcdn.com/opusclip-c3e48c12/H3hvh_QZTOfvCejz/logo/opus_logo.svg?fit=max&auto=format&n=H3hvh_QZTOfvCejz&q=85&s=d92c6d9e8913d19810d8cc3432d7f373",
+    "rightsUrl": "https://www.opus.pro/",
+    "lightContrast": 21,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -10926,6 +13068,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "ornl": {
+    "slug": "ornl",
+    "componentName": "Ornl",
+    "displayName": "Oak Ridge National Laboratory",
+    "category": "org",
+    "entityRefs": [
+      "org:ornl/ornl"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://upload.wikimedia.org/wikipedia/en/d/d2/ORNLTNlogo.svg",
+    "rightsUrl": "https://www.ornl.gov/notice-nondiscrimination-and-accessibility-requirements/",
+    "lightContrast": 7.15,
+    "darkContrast": 2.78,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "orq-ai": {
+    "slug": "orq-ai",
+    "componentName": "OrqAi",
+    "displayName": "Orq.ai",
+    "category": "org",
+    "entityRefs": [
+      "org:orq-ai/orq-ai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://framerusercontent.com/images/LNgdjkOKmJbEFGij0EjEPHDLI.svg",
+    "rightsUrl": "https://orq.ai/",
+    "lightContrast": 18.47,
+    "darkContrast": 1.08,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "oumi": {
     "slug": "oumi",
     "componentName": "Oumi",
@@ -10945,6 +13131,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "overjet": {
+    "slug": "overjet",
+    "componentName": "Overjet",
+    "displayName": "Overjet",
+    "category": "org",
+    "entityRefs": [
+      "org:overjet/overjet"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.overjet.com/",
+    "rightsUrl": "https://www.overjet.com/",
+    "lightContrast": 18.73,
+    "darkContrast": 1.06,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -11151,6 +13359,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "parascript": {
+    "slug": "parascript",
+    "componentName": "Parascript",
+    "displayName": "Parascript",
+    "category": "org",
+    "entityRefs": [
+      "org:parascript/parascript"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.parascript.com/wp-content/uploads/2026/08/logo_parascript_white_turquoise_v2.svg",
+    "rightsUrl": "https://www.parascript.com/",
+    "lightContrast": 2.06,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "particle": {
     "slug": "particle",
     "componentName": "Particle",
@@ -11258,6 +13488,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": true,
     "lowContrastLight": false,
     "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "periodic": {
+    "slug": "periodic",
+    "componentName": "Periodic",
+    "displayName": "Periodic Labs",
+    "category": "org",
+    "entityRefs": [
+      "org:periodic/periodic"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://framerusercontent.com/images/QGUbwjv4ucPzN9Ug5qIsD2La2dg.svg",
+    "rightsUrl": "https://periodic.com/",
+    "lightContrast": 16.29,
+    "darkContrast": 1.22,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -11388,6 +13640,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "lightContrast": null,
     "darkContrast": null,
     "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "picovoice": {
+    "slug": "picovoice",
+    "componentName": "Picovoice",
+    "displayName": "Picovoice",
+    "category": "org",
+    "entityRefs": [
+      "org:picovoice/picovoice"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://picovoice.ai/pv_wordmark.svg",
+    "rightsUrl": "https://picovoice.ai/docs/terms-of-use/",
+    "lightContrast": 3.79,
+    "darkContrast": 5.25,
+    "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
@@ -11617,6 +13891,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "darkContrast": 19.9,
     "usesCurrentColor": false,
     "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "plivo": {
+    "slug": "plivo",
+    "componentName": "Plivo",
+    "displayName": "Plivo",
+    "category": "org",
+    "entityRefs": [
+      "org:plivo/plivo"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.plivo.com/favicon/favicon.svg",
+    "rightsUrl": "https://www.plivo.com/",
+    "lightContrast": 21,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
@@ -11892,6 +14188,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "primeintellect": {
+    "slug": "primeintellect",
+    "componentName": "Primeintellect",
+    "displayName": "Prime Intellect",
+    "category": "org",
+    "entityRefs": [
+      "org:primeintellect/primeintellect"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.primeintellect.ai/backgrounds/refactor/logo.svg",
+    "rightsUrl": "https://www.primeintellect.ai/",
+    "lightContrast": 1,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "prior-labs": {
+    "slug": "prior-labs",
+    "componentName": "PriorLabs",
+    "displayName": "Prior Labs",
+    "category": "org",
+    "entityRefs": [
+      "org:prior-labs/prior-labs"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://priorlabs.ai/brand/downloads/prior-labs-logo-blue.svg",
+    "rightsUrl": "https://priorlabs.ai/general-terms-and-conditions",
+    "lightContrast": 15.52,
+    "darkContrast": 1.28,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "prismml": {
     "slug": "prismml",
     "componentName": "Prismml",
@@ -11953,6 +14293,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "lightContrast": 21,
     "darkContrast": 19.23,
     "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "prosusai": {
+    "slug": "prosusai",
+    "componentName": "Prosusai",
+    "displayName": "Prosus AI",
+    "category": "org",
+    "entityRefs": [
+      "org:prosusai/prosusai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Prosus_logo.svg",
+    "rightsUrl": "https://github.com/ProsusAI/finBERT",
+    "lightContrast": 10.1,
+    "darkContrast": 1.97,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "protectai": {
+    "slug": "protectai",
+    "componentName": "Protectai",
+    "displayName": "Protect AI",
+    "category": "org",
+    "entityRefs": [
+      "org:protectai/protectai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://raw.githubusercontent.com/protectai/nbdefense/main/docs/overrides/assets/imgs/footer-logo.svg",
+    "rightsUrl": "https://www.paloaltonetworks.com/legal-notices/terms-of-use",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
     "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
@@ -12049,6 +14433,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "publicai": {
+    "slug": "publicai",
+    "componentName": "Publicai",
+    "displayName": "Public AI",
+    "category": "org",
+    "entityRefs": [
+      "org:publicai/publicai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://platform.publicai.co/public-ai-inference-utility-logo.svg",
+    "rightsUrl": "https://publicai.co/",
+    "lightContrast": 3.93,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "pulse-doc": {
     "slug": "pulse-doc",
     "componentName": "PulseDoc",
@@ -12067,6 +14473,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "darkContrast": 4.45,
     "usesCurrentColor": false,
     "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "pyannote": {
+    "slug": "pyannote",
+    "componentName": "Pyannote",
+    "displayName": "pyannoteAI",
+    "category": "org",
+    "entityRefs": [
+      "org:pyannote/pyannote"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.pyannote.ai/",
+    "rightsUrl": "https://www.pyannote.ai/privacy-policy",
+    "lightContrast": 1.26,
+    "darkContrast": 15.79,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
@@ -12176,6 +14604,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md",
     "lightContrast": 4.06,
     "darkContrast": 4.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "quantexa": {
+    "slug": "quantexa",
+    "componentName": "Quantexa",
+    "displayName": "Quantexa",
+    "category": "org",
+    "entityRefs": [
+      "org:quantexa/quantexa"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.quantexa.com/images/favicon.svg",
+    "rightsUrl": "https://www.quantexa.com/",
+    "lightContrast": 18.12,
+    "darkContrast": 19.9,
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
@@ -12603,6 +15053,31 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "remotion": {
+    "slug": "remotion",
+    "componentName": "Remotion",
+    "displayName": "Remotion",
+    "category": "org",
+    "entityRefs": [
+      "org:remotion/remotion",
+      "provider:remotion/remotion"
+    ],
+    "aliases": [
+      "remotion/remotion"
+    ],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://raw.githubusercontent.com/remotion-dev/brand/main/logo.svg",
+    "rightsUrl": "https://www.remotion.dev/",
+    "lightContrast": 3.74,
+    "darkContrast": 5.31,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "render": {
     "slug": "render",
     "componentName": "Render",
@@ -12829,6 +15304,94 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "ricursive-intelligence": {
+    "slug": "ricursive-intelligence",
+    "componentName": "RicursiveIntelligence",
+    "displayName": "Ricursive Intelligence",
+    "category": "org",
+    "entityRefs": [
+      "org:ricursive-intelligence/ricursive-intelligence"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.ricursive.com/",
+    "rightsUrl": "https://www.ricursive.com/ripple",
+    "lightContrast": 21,
+    "darkContrast": 1.06,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "riken": {
+    "slug": "riken",
+    "componentName": "Riken",
+    "displayName": "RIKEN R-CCS",
+    "category": "org",
+    "entityRefs": [
+      "org:riken/riken"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/73/%E7%90%86%E5%8C%96%E5%AD%A6%E7%A0%94%E7%A9%B6%E6%89%80.svg",
+    "rightsUrl": "https://www.riken.jp/en/privacy/",
+    "lightContrast": 14.26,
+    "darkContrast": 3.63,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "rime": {
+    "slug": "rime",
+    "componentName": "Rime",
+    "displayName": "Rime",
+    "category": "org",
+    "entityRefs": [
+      "org:rime/rime"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://rime.ai/",
+    "rightsUrl": "https://www.rime.ai/terms",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "river-ai": {
+    "slug": "river-ai",
+    "componentName": "RiverAi",
+    "displayName": "River AI",
+    "category": "org",
+    "entityRefs": [
+      "org:river-ai/river-ai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://river.ai/",
+    "rightsUrl": "https://river.ai/terms-of-service",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "rlwrld": {
     "slug": "rlwrld",
     "componentName": "Rlwrld",
@@ -12847,6 +15410,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "darkContrast": 19.9,
     "usesCurrentColor": false,
     "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "robbyant": {
+    "slug": "robbyant",
+    "componentName": "Robbyant",
+    "displayName": "Robbyant",
+    "category": "org",
+    "entityRefs": [
+      "org:robbyant/robbyant"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.robbyant.com/",
+    "rightsUrl": "https://technology.robbyant.com/",
+    "lightContrast": 21,
+    "darkContrast": 11.72,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
@@ -13164,6 +15749,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "sanas": {
+    "slug": "sanas",
+    "componentName": "Sanas",
+    "displayName": "Sanas",
+    "category": "org",
+    "entityRefs": [
+      "org:sanas/sanas"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.sanas.ai/favicon.svg",
+    "rightsUrl": "https://www.sanas.ai/",
+    "lightContrast": 21,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "sand-ai": {
     "slug": "sand-ai",
     "componentName": "SandAi",
@@ -13252,6 +15859,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "scaledown": {
+    "slug": "scaledown",
+    "componentName": "Scaledown",
+    "displayName": "ScaleDown",
+    "category": "org",
+    "entityRefs": [
+      "org:scaledown/scaledown"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://scaledown.ai/brand/scaledown_lockup_blue.svg",
+    "rightsUrl": "https://scaledown.ai/",
+    "lightContrast": 4.17,
+    "darkContrast": 4.77,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "scb10x-typhoon": {
     "slug": "scb10x-typhoon",
     "componentName": "Scb10xTyphoon",
@@ -13293,6 +15922,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "scraperapi": {
+    "slug": "scraperapi",
+    "componentName": "Scraperapi",
+    "displayName": "ScraperAPI",
+    "category": "org",
+    "entityRefs": [
+      "org:scraperapi/scraperapi"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.scraperapi.com/wp-content/uploads/scraperapi-logo.svg",
+    "rightsUrl": "https://www.scraperapi.com/",
+    "lightContrast": 18.82,
+    "darkContrast": 2.27,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
@@ -13587,6 +16238,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "darkContrast": 19.9,
     "usesCurrentColor": false,
     "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "shotstack": {
+    "slug": "shotstack",
+    "componentName": "Shotstack",
+    "displayName": "Shotstack",
+    "category": "org",
+    "entityRefs": [
+      "org:shotstack/shotstack"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://shotstack.io/assets/img/logo.svg",
+    "rightsUrl": "https://shotstack.io/",
+    "lightContrast": 13.77,
+    "darkContrast": 10.71,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
@@ -13999,6 +16672,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "socure": {
+    "slug": "socure",
+    "componentName": "Socure",
+    "displayName": "Socure",
+    "category": "org",
+    "entityRefs": [
+      "org:socure/socure"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.socure.com/",
+    "rightsUrl": "https://www.socure.com/terms-of-service",
+    "lightContrast": 20.38,
+    "darkContrast": 8.88,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "soket-ai-labs": {
     "slug": "soket-ai-labs",
     "componentName": "SoketAiLabs",
@@ -14190,6 +16885,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "source": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/sora-color.svg",
     "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
     "lightContrast": 14.76,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "soundhound": {
+    "slug": "soundhound",
+    "componentName": "Soundhound",
+    "displayName": "SoundHound AI",
+    "category": "org",
+    "entityRefs": [
+      "org:soundhound/soundhound"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.soundhound.com/",
+    "rightsUrl": "https://www.soundhound.com/terms-of-service",
+    "lightContrast": 2.51,
     "darkContrast": 19.9,
     "usesCurrentColor": false,
     "lowContrastLight": false,
@@ -14447,6 +17164,50 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "stack-ai": {
+    "slug": "stack-ai",
+    "componentName": "StackAi",
+    "displayName": "StackAI",
+    "category": "org",
+    "entityRefs": [
+      "org:stack-ai/stack-ai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://framerusercontent.com/images/XwHcJvQCNmB9hL5b69PRk0gqSXY.svg",
+    "rightsUrl": "https://www.stackai.com/",
+    "lightContrast": 16.86,
+    "darkContrast": 1.18,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "steel-dev": {
+    "slug": "steel-dev",
+    "componentName": "SteelDev",
+    "displayName": "Steel",
+    "category": "org",
+    "entityRefs": [
+      "org:steel-dev/steel-dev"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://steel.dev/",
+    "rightsUrl": "https://steel.dev/",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "stepfun": {
     "slug": "stepfun",
     "componentName": "StepFun",
@@ -14493,6 +17254,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "studio-ousia": {
+    "slug": "studio-ousia",
+    "componentName": "StudioOusia",
+    "displayName": "Studio Ousia",
+    "category": "org",
+    "entityRefs": [
+      "org:studio-ousia/studio-ousia"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://assets.studio-site.com/studio-design-asset-files/projects/NxqgMMxmW1/s-177x32_6564e97b-a219-4abc-a89b-89b4ceeb4784.svg",
+    "rightsUrl": "https://www.ousia.jp/en/",
+    "lightContrast": 1,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "submodel": {
     "slug": "submodel",
     "componentName": "Submodel",
@@ -14529,6 +17312,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://subq.ai/",
     "lightContrast": 9.43,
     "darkContrast": 15.33,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "sumsub": {
+    "slug": "sumsub",
+    "componentName": "Sumsub",
+    "displayName": "Sumsub",
+    "category": "org",
+    "entityRefs": [
+      "org:sumsub/sumsub"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://files.readme.io/e64bd612340254d34cf061f69862e4902519a58c414b296056df3a10cbd1c477-sumsub-docs-fav.svg",
+    "rightsUrl": "https://sumsub.com/terms-and-conditions/",
+    "lightContrast": 15.41,
+    "darkContrast": 19.9,
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
@@ -14738,6 +17543,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "synopsys-ai": {
+    "slug": "synopsys-ai",
+    "componentName": "SynopsysAi",
+    "displayName": "Synopsys AI",
+    "category": "org",
+    "entityRefs": [
+      "org:synopsys-ai/synopsys-ai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://commons.wikimedia.org/wiki/File:Synopsys_Logo.svg",
+    "rightsUrl": "https://www.synopsys.com/ai.html",
+    "lightContrast": 9.09,
+    "darkContrast": 2.19,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "synthefy": {
     "slug": "synthefy",
     "componentName": "Synthefy",
@@ -14798,6 +17625,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://www.systransoft.com/",
     "lightContrast": 21,
     "darkContrast": 3.95,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "t-tech": {
+    "slug": "t-tech",
+    "componentName": "TTech",
+    "displayName": "T-Tech (T-Bank AI)",
+    "category": "org",
+    "entityRefs": [
+      "org:t-tech/t-tech"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://commons.wikimedia.org/wiki/File:T-Bank_group_logo.svg",
+    "rightsUrl": "https://huggingface.co/t-tech",
+    "lightContrast": 12.63,
+    "darkContrast": 14.81,
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
@@ -14933,6 +17782,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "lightContrast": 2.77,
     "darkContrast": 7.19,
     "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "telnyx": {
+    "slug": "telnyx",
+    "componentName": "Telnyx",
+    "displayName": "Telnyx",
+    "category": "org",
+    "entityRefs": [
+      "org:telnyx/telnyx"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://telnyx.com/",
+    "rightsUrl": "https://telnyx.com/",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
     "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
@@ -15100,6 +17971,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "thomson-reuters": {
+    "slug": "thomson-reuters",
+    "componentName": "ThomsonReuters",
+    "displayName": "Thomson Reuters",
+    "category": "org",
+    "entityRefs": [
+      "org:thomson-reuters/thomson-reuters"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.thomsonreuters.com/en",
+    "rightsUrl": "https://www.thomsonreuters.com/en/terms-of-use",
+    "lightContrast": 15.94,
+    "darkContrast": 4.35,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "thunder-compute": {
     "slug": "thunder-compute",
     "componentName": "ThunderCompute",
@@ -15144,6 +18037,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "tilde": {
+    "slug": "tilde",
+    "componentName": "Tilde",
+    "displayName": "Tilde",
+    "category": "org",
+    "entityRefs": [
+      "org:tilde/tilde"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://github.com/tilde-nlp/website-translator/blob/main/src/assets/logo.svg",
+    "rightsUrl": "https://tilde.ai/",
+    "lightContrast": 14.76,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "tinyfish": {
     "slug": "tinyfish",
     "componentName": "Tinyfish",
@@ -15160,6 +18075,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://www.tinyfish.ai/",
     "lightContrast": 21,
     "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "tng-tech": {
+    "slug": "tng-tech",
+    "componentName": "TngTech",
+    "displayName": "TNG Technology Consulting",
+    "category": "org",
+    "entityRefs": [
+      "org:tng-tech/tng-tech"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.tngtech.com/_astro/TNG_Logo.URm66zYr_2cdO3R.svg",
+    "rightsUrl": "https://www.tngtech.com/en/imprint/",
+    "lightContrast": 6.3,
+    "darkContrast": 8.13,
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
@@ -15396,6 +18333,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "trigger-dev": {
+    "slug": "trigger-dev",
+    "componentName": "TriggerDev",
+    "displayName": "Trigger.dev",
+    "category": "org",
+    "entityRefs": [
+      "org:trigger-dev/trigger-dev"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://github.com/triggerdotdev/trigger.dev/blob/main/apps/docs/brand/triggerdev-lockup--light.svg",
+    "rightsUrl": "https://trigger.dev/",
+    "lightContrast": 5.17,
+    "darkContrast": 17.83,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "trillion-labs": {
     "slug": "trillion-labs",
     "componentName": "TrillionLabs",
@@ -15507,6 +18466,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://turbopuffer.com/",
     "lightContrast": 19.9,
     "darkContrast": 19.75,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "turkcell": {
+    "slug": "turkcell",
+    "componentName": "Turkcell",
+    "displayName": "Turkcell",
+    "category": "org",
+    "entityRefs": [
+      "org:turkcell/turkcell"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://en.wikipedia.org/wiki/File:Turkcell_logo.svg",
+    "rightsUrl": "https://www.turkcell.com.tr/hakkimizda/gizlilik-ve-guvenlik",
+    "lightContrast": 21,
+    "darkContrast": 12.46,
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
@@ -15763,6 +18744,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "unbabel": {
+    "slug": "unbabel",
+    "componentName": "Unbabel",
+    "displayName": "Unbabel",
+    "category": "org",
+    "entityRefs": [
+      "org:unbabel/unbabel"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://unbabel.com/",
+    "rightsUrl": "https://unbabel.com/",
+    "lightContrast": 21,
+    "darkContrast": 2.73,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "unionalpha": {
     "slug": "unionalpha",
     "componentName": "UnionAlpha",
@@ -15948,6 +18951,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "utopai-studios": {
+    "slug": "utopai-studios",
+    "componentName": "UtopaiStudios",
+    "displayName": "Utopai Studios",
+    "category": "org",
+    "entityRefs": [
+      "org:utopai-studios/utopai-studios"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://utopaix.video/model-brands/utopai.svg",
+    "rightsUrl": "https://utopaix.video/terms",
+    "lightContrast": 17.68,
+    "darkContrast": 11.92,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "v0": {
     "slug": "v0",
     "componentName": "V0",
@@ -16011,6 +19036,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "darkContrast": 19.73,
     "usesCurrentColor": false,
     "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "varjo-teleport": {
+    "slug": "varjo-teleport",
+    "componentName": "VarjoTeleport",
+    "displayName": "Varjo Teleport",
+    "category": "org",
+    "entityRefs": [
+      "org:varjo-teleport/varjo-teleport"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://teleport.varjo.com/docs/assets/teleport_logo_t_white.svg",
+    "rightsUrl": "https://get.teleport.varjo.com/",
+    "lightContrast": 1,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
@@ -16177,6 +19224,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "lightContrast": 3.56,
     "darkContrast": 12.05,
     "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "veryfi": {
+    "slug": "veryfi",
+    "componentName": "Veryfi",
+    "displayName": "Veryfi",
+    "category": "org",
+    "entityRefs": [
+      "org:veryfi/veryfi"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.veryfi.com/",
+    "rightsUrl": "https://www.veryfi.com/",
+    "lightContrast": null,
+    "darkContrast": null,
+    "usesCurrentColor": true,
     "lowContrastLight": false,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
@@ -16386,6 +19455,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "voice-ai": {
+    "slug": "voice-ai",
+    "componentName": "VoiceAi",
+    "displayName": "Voice.ai",
+    "category": "org",
+    "entityRefs": [
+      "org:voice-ai/voice-ai"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://voice.ai/",
+    "rightsUrl": "https://voice.ai/",
+    "lightContrast": 6.64,
+    "darkContrast": 2.99,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "voicemaker": {
     "slug": "voicemaker",
     "componentName": "Voicemaker",
@@ -16429,6 +19520,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "rightsUrl": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
     "lightContrast": 4.49,
     "darkContrast": 12.64,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "voltage-park": {
+    "slug": "voltage-park",
+    "componentName": "VoltagePark",
+    "displayName": "Voltage Park",
+    "category": "org",
+    "entityRefs": [
+      "org:voltage-park/voltage-park"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://cdn.prod.website-files.com/66bf3d007a95625ff7d81868/66e437d647fd35b59c41c221_voltage-park_white-logo.svg",
+    "rightsUrl": "https://voltagepark.com/",
+    "lightContrast": 21,
+    "darkContrast": 19.9,
     "usesCurrentColor": false,
     "lowContrastLight": false,
     "lowContrastDark": false,
@@ -16664,6 +19777,72 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "waymo": {
+    "slug": "waymo",
+    "componentName": "Waymo",
+    "displayName": "Waymo",
+    "category": "org",
+    "entityRefs": [
+      "org:waymo/waymo"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://waymo.com/",
+    "rightsUrl": "https://waymo.com/terms/",
+    "lightContrast": 3.69,
+    "darkContrast": 12.73,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "weaviate": {
+    "slug": "weaviate",
+    "componentName": "Weaviate",
+    "displayName": "Weaviate",
+    "category": "org",
+    "entityRefs": [
+      "org:weaviate/weaviate"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://docs.weaviate.io/img/site/hex-weaviate-light.svg",
+    "rightsUrl": "https://weaviate.io",
+    "lightContrast": 18.32,
+    "darkContrast": 8.56,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "wellsaid": {
+    "slug": "wellsaid",
+    "componentName": "Wellsaid",
+    "displayName": "WellSaid",
+    "category": "org",
+    "entityRefs": [
+      "org:wellsaid/wellsaid"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://www.wellsaid.io/",
+    "rightsUrl": "https://www.wellsaid.io/terms-of-use",
+    "lightContrast": 17.39,
+    "darkContrast": 1.14,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": true,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "wenxin": {
     "slug": "wenxin",
     "componentName": "Wenxin",
@@ -16687,6 +19866,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "darkContrast": 7.37,
     "usesCurrentColor": false,
     "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
+  "white-circle": {
+    "slug": "white-circle",
+    "componentName": "WhiteCircle",
+    "displayName": "White Circle",
+    "category": "org",
+    "entityRefs": [
+      "org:white-circle/white-circle"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://whitecircle.com/",
+    "rightsUrl": "https://whitecircle.com/",
+    "lightContrast": 1,
+    "darkContrast": 19.9,
+    "usesCurrentColor": false,
+    "lowContrastLight": true,
     "lowContrastDark": false,
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
@@ -17339,6 +20540,28 @@ export const ICONS_BY_SLUG: Readonly<Record<string, IconMeta>> = {
     "tileBackground": "#FFFFFF",
     "tileForegroundHint": "dark"
   },
+  "zoo-cad": {
+    "slug": "zoo-cad",
+    "componentName": "ZooCad",
+    "displayName": "Zoo",
+    "category": "org",
+    "entityRefs": [
+      "org:zoo-cad/zoo-cad"
+    ],
+    "aliases": [],
+    "license": "Trademark-Attribution",
+    "redistribution": "attributed",
+    "origin": "official",
+    "source": "https://github.com/KittyCAD/modeling-app/blob/main/public/logo-blue.svg",
+    "rightsUrl": "https://zoo.dev/terms-and-conditions",
+    "lightContrast": 4.13,
+    "darkContrast": 4.82,
+    "usesCurrentColor": false,
+    "lowContrastLight": false,
+    "lowContrastDark": false,
+    "tileBackground": "#FFFFFF",
+    "tileForegroundHint": "dark"
+  },
   "zoom": {
     "slug": "zoom",
     "componentName": "Zoom",
@@ -17498,7 +20721,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "accio",
     "displayName": "Alibaba Accio",
     "orgRef": "org:alibaba/accio",
-    "iconSlug": null,
+    "iconSlug": "accio",
     "aliases": [
       "alibaba",
       "Accio",
@@ -17551,7 +20774,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "affinda",
     "displayName": "Affinda",
     "orgRef": "org:affinda/affinda",
-    "iconSlug": null,
+    "iconSlug": "affinda",
     "aliases": []
   },
   "agentclinic": {
@@ -17648,14 +20871,14 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "ai71",
     "displayName": "AI71",
     "orgRef": "org:ai71/ai71",
-    "iconSlug": null,
+    "iconSlug": "ai71",
     "aliases": []
   },
   "aidealab": {
     "slug": "aidealab",
     "displayName": "AIdeaLab",
     "orgRef": "org:aidealab/aidealab",
-    "iconSlug": null,
+    "iconSlug": "aidealab",
     "aliases": []
   },
   "aider": {
@@ -17736,7 +20959,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "akool",
     "displayName": "Akool",
     "orgRef": "org:akool/akool",
-    "iconSlug": null,
+    "iconSlug": "akool",
     "aliases": []
   },
   "ale-bench": {
@@ -17834,7 +21057,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "altos-labs",
     "displayName": "Altos Labs",
     "orgRef": "org:altos-labs/altos-labs",
-    "iconSlug": null,
+    "iconSlug": "altos-labs",
     "aliases": [
       "Altos Labs Institute of Computation"
     ]
@@ -17856,7 +21079,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "ambient-ai",
     "displayName": "Ambient.ai",
     "orgRef": "org:ambient-ai/ambient-ai",
-    "iconSlug": null,
+    "iconSlug": "ambient-ai",
     "aliases": [
       "Ambient AI"
     ]
@@ -17940,7 +21163,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "apodex",
     "displayName": "Apodex",
     "orgRef": "org:apodex/apodex",
-    "iconSlug": null,
+    "iconSlug": "apodex",
     "aliases": [
       "Apodex",
       "Apodex US, Inc.",
@@ -17973,7 +21196,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "aqua-voice",
     "displayName": "Aqua Voice",
     "orgRef": "org:aqua-voice/aqua-voice",
-    "iconSlug": null,
+    "iconSlug": "aqua-voice",
     "aliases": [
       "Aqua",
       "Avalon"
@@ -17983,7 +21206,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "arc-institute",
     "displayName": "Arc Institute",
     "orgRef": "org:arc-institute/arc-institute",
-    "iconSlug": null,
+    "iconSlug": "arc-institute",
     "aliases": []
   },
   "arcee": {
@@ -18101,7 +21324,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "audioshake",
     "displayName": "AudioShake",
     "orgRef": "org:audioshake/audioshake",
-    "iconSlug": null,
+    "iconSlug": "audioshake",
     "aliases": []
   },
   "audo-ai": {
@@ -18117,7 +21340,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "auphonic",
     "displayName": "Auphonic",
     "orgRef": "org:auphonic/auphonic",
-    "iconSlug": null,
+    "iconSlug": "auphonic",
     "aliases": [
       "Auphonic GmbH"
     ]
@@ -18255,7 +21478,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "beam-cloud",
     "displayName": "Beam Cloud",
     "orgRef": "org:beam-cloud/beam-cloud",
-    "iconSlug": null,
+    "iconSlug": "beam-cloud",
     "aliases": []
   },
   "beir": {
@@ -18269,14 +21492,14 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "bespoke-labs",
     "displayName": "Bespoke Labs",
     "orgRef": "org:bespoke-labs/bespoke-labs",
-    "iconSlug": null,
+    "iconSlug": "bespoke-labs",
     "aliases": []
   },
   "beyondmath": {
     "slug": "beyondmath",
     "displayName": "BeyondMath",
     "orgRef": "org:beyondmath/beyondmath",
-    "iconSlug": null,
+    "iconSlug": "beyondmath",
     "aliases": []
   },
   "bfl": {
@@ -18324,7 +21547,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "biohub",
     "displayName": "Chan Zuckerberg Biohub (Biohub / ESM)",
     "orgRef": "org:biohub/biohub",
-    "iconSlug": null,
+    "iconSlug": "biohub",
     "aliases": []
   },
   "biomap": {
@@ -18389,7 +21612,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "bland",
     "displayName": "Bland AI",
     "orgRef": "org:bland/bland",
-    "iconSlug": null,
+    "iconSlug": "bland",
     "aliases": [
       "Bland",
       "BlandAI"
@@ -18422,7 +21645,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "bosonai",
     "displayName": "Boson AI",
     "orgRef": "org:bosonai/bosonai",
-    "iconSlug": null,
+    "iconSlug": "bosonai",
     "aliases": [
       "Boson AI, Inc."
     ]
@@ -18488,7 +21711,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "brightdata",
     "displayName": "Bright Data",
     "orgRef": "org:brightdata/brightdata",
-    "iconSlug": null,
+    "iconSlug": "brightdata",
     "aliases": []
   },
   "browsecomp-zh": {
@@ -18502,7 +21725,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "browser-use",
     "displayName": "Browser Use",
     "orgRef": "org:browser-use/browser-use",
-    "iconSlug": null,
+    "iconSlug": "browser-use",
     "aliases": []
   },
   "browserbase": {
@@ -18575,7 +21798,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "camb",
     "displayName": "CAMB.AI",
     "orgRef": "org:camb/camb",
-    "iconSlug": null,
+    "iconSlug": "camb",
     "aliases": []
   },
   "cambridge-ml": {
@@ -18619,7 +21842,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "caris",
     "displayName": "Caris Life Sciences",
     "orgRef": "org:caris/caris",
-    "iconSlug": null,
+    "iconSlug": "caris",
     "aliases": []
   },
   "cartesia": {
@@ -18700,7 +21923,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "cerebrium",
     "displayName": "Cerebrium",
     "orgRef": "org:cerebrium/cerebrium",
-    "iconSlug": null,
+    "iconSlug": "cerebrium",
     "aliases": []
   },
   "cerence": {
@@ -18734,7 +21957,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "chaidiscovery",
     "displayName": "Chai Discovery, Inc.",
     "orgRef": "org:chaidiscovery/chaidiscovery",
-    "iconSlug": null,
+    "iconSlug": "chaidiscovery",
     "aliases": []
   },
   "character-ai": {
@@ -18793,7 +22016,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "cherryservers",
     "displayName": "Cherry Servers",
     "orgRef": "org:cherryservers/cherryservers",
-    "iconSlug": null,
+    "iconSlug": "cherryservers",
     "aliases": []
   },
   "chipagents": {
@@ -18828,7 +22051,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "cis-lmu",
     "displayName": "CIS, LMU Munich",
     "orgRef": "org:cis-lmu/cis-lmu",
-    "iconSlug": null,
+    "iconSlug": "cis-lmu",
     "aliases": [
       "Centrum für Informations- und Sprachverarbeitung",
       "cisnlp"
@@ -19004,7 +22227,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "comet-ml",
     "displayName": "Comet",
     "orgRef": "org:comet-ml/comet-ml",
-    "iconSlug": null,
+    "iconSlug": "comet-ml",
     "aliases": []
   },
   "comfy-org": {
@@ -19063,7 +22286,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "confident-ai",
     "displayName": "Confident AI",
     "orgRef": "org:confident-ai/confident-ai",
-    "iconSlug": null,
+    "iconSlug": "confident-ai",
     "aliases": []
   },
   "conll": {
@@ -19084,7 +22307,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "conservationxlabs",
     "displayName": "Conservation X Labs",
     "orgRef": "org:conservationxlabs/conservationxlabs",
-    "iconSlug": null,
+    "iconSlug": "conservationxlabs",
     "aliases": []
   },
   "contextual": {
@@ -19101,7 +22324,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "convex",
     "displayName": "Convex",
     "orgRef": "org:convex/convex",
-    "iconSlug": null,
+    "iconSlug": "convex",
     "aliases": []
   },
   "coqui": {
@@ -19148,7 +22371,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "creatomate",
     "displayName": "Creatomate",
     "orgRef": "org:creatomate/creatomate",
-    "iconSlug": null,
+    "iconSlug": "creatomate",
     "aliases": []
   },
   "critpt": {
@@ -19176,7 +22399,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "crowdstrike",
     "displayName": "CrowdStrike",
     "orgRef": "org:crowdstrike/crowdstrike",
-    "iconSlug": null,
+    "iconSlug": "crowdstrike",
     "aliases": [
       "CrowdStrike Holdings"
     ]
@@ -19250,7 +22473,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "darktrace",
     "displayName": "Darktrace",
     "orgRef": "org:darktrace/darktrace",
-    "iconSlug": null,
+    "iconSlug": "darktrace",
     "aliases": []
   },
   "databricks": {
@@ -19516,7 +22739,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "docling-project",
     "displayName": "Docling Project",
     "orgRef": "org:docling-project/docling-project",
-    "iconSlug": null,
+    "iconSlug": "docling-project",
     "aliases": [
       "LF AI & Data Docling"
     ]
@@ -19539,7 +22762,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "docupipe",
     "displayName": "DocuPipe",
     "orgRef": "org:docupipe/docupipe",
-    "iconSlug": null,
+    "iconSlug": "docupipe",
     "aliases": []
   },
   "docvqa": {
@@ -19553,7 +22776,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "dolphin",
     "displayName": "Dolphin (Cognitive Computations)",
     "orgRef": "org:dolphin/dolphin",
-    "iconSlug": null,
+    "iconSlug": "dolphin",
     "aliases": [
       "dphn",
       "Cognitive Computations",
@@ -19597,7 +22820,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "dust",
     "displayName": "Dust",
     "orgRef": "org:dust/dust",
-    "iconSlug": null,
+    "iconSlug": "dust",
     "aliases": []
   },
   "dynamath": {
@@ -19611,7 +22834,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "e2b",
     "displayName": "E2B",
     "orgRef": "org:e2b/e2b",
-    "iconSlug": null,
+    "iconSlug": "e2b",
     "aliases": []
   },
   "ecmwf": {
@@ -19667,7 +22890,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "eko-health",
     "displayName": "Eko Health",
     "orgRef": "org:eko-health/eko-health",
-    "iconSlug": null,
+    "iconSlug": "eko-health",
     "aliases": []
   },
   "elbic": {
@@ -19683,7 +22906,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "electronhub",
     "displayName": "Electron Hub",
     "orgRef": "org:electronhub/electronhub",
-    "iconSlug": null,
+    "iconSlug": "electronhub",
     "aliases": []
   },
   "elevenlabs": {
@@ -19805,7 +23028,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "eth-zurich",
     "displayName": "ETH Zurich",
     "orgRef": "org:eth-zurich/eth-zurich",
-    "iconSlug": null,
+    "iconSlug": "eth-zurich",
     "aliases": [
       "ETH Zürich",
       "ETH-CVG",
@@ -19823,7 +23046,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "etri",
     "displayName": "ETRI",
     "orgRef": "org:etri/etri",
-    "iconSlug": null,
+    "iconSlug": "etri",
     "aliases": [
       "Electronics and Telecommunications Research Institute",
       "韩国电子通信研究院",
@@ -19847,7 +23070,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "evenup",
     "displayName": "EvenUp",
     "orgRef": "org:evenup/evenup",
-    "iconSlug": null,
+    "iconSlug": "evenup",
     "aliases": [
       "EvenUp Inc.",
       "EvenUp Law"
@@ -19930,7 +23153,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "fastino",
     "displayName": "Fastino",
     "orgRef": "org:fastino/fastino",
-    "iconSlug": null,
+    "iconSlug": "fastino",
     "aliases": [
       "Fastino AI",
       "Fastino Pioneer"
@@ -19968,7 +23191,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "feedzai",
     "displayName": "Feedzai",
     "orgRef": "org:feedzai/feedzai",
-    "iconSlug": null,
+    "iconSlug": "feedzai",
     "aliases": [
       "Feedzai RiskOps"
     ]
@@ -20079,7 +23302,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "flashlabs",
     "displayName": "FlashLabs",
     "orgRef": "org:flashlabs/flashlabs",
-    "iconSlug": null,
+    "iconSlug": "flashlabs",
     "aliases": [
       "FlashLabs AI",
       "FlashLabs-AI-Corp"
@@ -20142,7 +23365,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "futurehouse",
     "displayName": "FutureHouse",
     "orgRef": "org:futurehouse/futurehouse",
-    "iconSlug": null,
+    "iconSlug": "futurehouse",
     "aliases": []
   },
   "futureverse-jen": {
@@ -20169,7 +23392,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "galaxea",
     "displayName": "Galaxea AI",
     "orgRef": "org:galaxea/galaxea",
-    "iconSlug": null,
+    "iconSlug": "galaxea",
     "aliases": [
       "OpenGalaxea",
       "星海图"
@@ -20278,7 +23501,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "gleamer",
     "displayName": "Gleamer",
     "orgRef": "org:gleamer/gleamer",
-    "iconSlug": null,
+    "iconSlug": "gleamer",
     "aliases": [
       "Gleamer AI"
     ]
@@ -20367,7 +23590,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "gptzero",
     "displayName": "GPTZero",
     "orgRef": "org:gptzero/gptzero",
-    "iconSlug": null,
+    "iconSlug": "gptzero",
     "aliases": [
       "GPTZero Inc."
     ]
@@ -20423,7 +23646,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "guardrailsai",
     "displayName": "Guardrails AI",
     "orgRef": "org:guardrailsai/guardrailsai",
-    "iconSlug": null,
+    "iconSlug": "guardrailsai",
     "aliases": [
       "GuardrailsAI"
     ]
@@ -20511,7 +23734,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "helical-ai",
     "displayName": "Helical",
     "orgRef": "org:helical-ai/helical-ai",
-    "iconSlug": null,
+    "iconSlug": "helical-ai",
     "aliases": [
       "Helical AI"
     ]
@@ -20520,7 +23743,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "helicone",
     "displayName": "Helicone",
     "orgRef": "org:helicone/helicone",
-    "iconSlug": null,
+    "iconSlug": "helicone",
     "aliases": []
   },
   "helmet": {
@@ -20534,7 +23757,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "helmholtz-munich",
     "displayName": "Helmholtz Munich",
     "orgRef": "org:helmholtz-munich/helmholtz-munich",
-    "iconSlug": null,
+    "iconSlug": "helmholtz-munich",
     "aliases": [
       "Helmholtz Zentrum München",
       "Institute for Human-Centered AI"
@@ -20544,14 +23767,14 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "heroku",
     "displayName": "Heroku",
     "orgRef": "org:heroku/heroku",
-    "iconSlug": null,
+    "iconSlug": "heroku",
     "aliases": []
   },
   "heron-data": {
     "slug": "heron-data",
     "displayName": "Heron Data",
     "orgRef": "org:heron-data/heron-data",
-    "iconSlug": null,
+    "iconSlug": "heron-data",
     "aliases": [
       "Heron"
     ]
@@ -20604,7 +23827,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "hindsight-ai",
     "displayName": "Hindsight AI",
     "orgRef": "org:hindsight-ai/hindsight-ai",
-    "iconSlug": null,
+    "iconSlug": "hindsight-ai",
     "aliases": []
   },
   "hippocraticai": {
@@ -20625,7 +23848,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "hive",
     "displayName": "Hive",
     "orgRef": "org:hive/hive",
-    "iconSlug": null,
+    "iconSlug": "hive",
     "aliases": [
       "Hive AI",
       "The Hive",
@@ -20660,7 +23883,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "hon9kon9ize",
     "displayName": "Hon9kon9ize",
     "orgRef": "org:hon9kon9ize/hon9kon9ize",
-    "iconSlug": null,
+    "iconSlug": "hon9kon9ize",
     "aliases": [
       "Hon9kon9ize AI",
       "CantoneseLLM"
@@ -20747,7 +23970,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "hyperbrowser",
     "displayName": "Hyperbrowser",
     "orgRef": "org:hyperbrowser/hyperbrowser",
-    "iconSlug": null,
+    "iconSlug": "hyperbrowser",
     "aliases": []
   },
   "hyperstack": {
@@ -20775,7 +23998,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "iceye",
     "displayName": "ICEYE",
     "orgRef": "org:iceye/iceye",
-    "iconSlug": null,
+    "iconSlug": "iceye",
     "aliases": [
       "ICEYE Oy"
     ]
@@ -20871,7 +24094,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "imgix",
     "displayName": "imgix",
     "orgRef": "org:imgix/imgix",
-    "iconSlug": null,
+    "iconSlug": "imgix",
     "aliases": []
   },
   "inception": {
@@ -20903,14 +24126,14 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "indico-data",
     "displayName": "Indico Data",
     "orgRef": "org:indico-data/indico-data",
-    "iconSlug": null,
+    "iconSlug": "indico-data",
     "aliases": []
   },
   "indigenius": {
     "slug": "indigenius",
     "displayName": "Indigenius AI",
     "orgRef": "org:indigenius/indigenius",
-    "iconSlug": null,
+    "iconSlug": "indigenius",
     "aliases": []
   },
   "indobenchmark": {
@@ -20986,7 +24209,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "insait",
     "displayName": "INSAIT",
     "orgRef": "org:insait/insait",
-    "iconSlug": null,
+    "iconSlug": "insait",
     "aliases": [
       "Institute for Computer Science, Artificial Intelligence and Technology",
       "BgGPT",
@@ -20997,7 +24220,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "inspatio",
     "displayName": "InSpatio",
     "orgRef": "org:inspatio/inspatio",
-    "iconSlug": null,
+    "iconSlug": "inspatio",
     "aliases": []
   },
   "instadeep": {
@@ -21247,7 +24470,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "kinit",
     "displayName": "Kempelen Institute of Intelligent Technologies",
     "orgRef": "org:kinit/kinit",
-    "iconSlug": null,
+    "iconSlug": "kinit",
     "aliases": [
       "KInIT",
       "Kempelen Institute"
@@ -21266,7 +24489,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "kittenml",
     "displayName": "KittenML",
     "orgRef": "org:kittenml/kittenml",
-    "iconSlug": null,
+    "iconSlug": "kittenml",
     "aliases": []
   },
   "kitti": {
@@ -21333,7 +24556,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "kotoba-technologies",
     "displayName": "Kotoba Technologies",
     "orgRef": "org:kotoba-technologies/kotoba-technologies",
-    "iconSlug": null,
+    "iconSlug": "kotoba-technologies",
     "aliases": []
   },
   "koyeb": {
@@ -21347,7 +24570,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "krafton",
     "displayName": "KRAFTON AI",
     "orgRef": "org:krafton/krafton",
-    "iconSlug": null,
+    "iconSlug": "krafton",
     "aliases": [
       "KRAFTON",
       "KRAFTON Deep Learning"
@@ -21384,14 +24607,14 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "krutrim",
     "displayName": "Ola Krutrim",
     "orgRef": "org:krutrim/krutrim",
-    "iconSlug": null,
+    "iconSlug": "krutrim",
     "aliases": []
   },
   "kt": {
     "slug": "kt",
     "displayName": "KT (K-intelligence)",
     "orgRef": "org:kt/kt",
-    "iconSlug": null,
+    "iconSlug": "kt",
     "aliases": [
       "KT Corporation",
       "K-intelligence",
@@ -21474,7 +24697,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "latent-labs",
     "displayName": "Latent Labs",
     "orgRef": "org:latent-labs/latent-labs",
-    "iconSlug": null,
+    "iconSlug": "latent-labs",
     "aliases": [
       "Latent Labs Ltd"
     ]
@@ -21524,14 +24747,14 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "leonardo",
     "displayName": "Leonardo.Ai",
     "orgRef": "org:leonardo/leonardo",
-    "iconSlug": null,
+    "iconSlug": "leonardo",
     "aliases": []
   },
   "lets-enhance": {
     "slug": "lets-enhance",
     "displayName": "Let's Enhance",
     "orgRef": "org:lets-enhance/lets-enhance",
-    "iconSlug": null,
+    "iconSlug": "lets-enhance",
     "aliases": [
       "Claid.ai",
       "LetsEnhance.io"
@@ -21590,7 +24813,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "lightwheel",
     "displayName": "Lightwheel AI",
     "orgRef": "org:lightwheel/lightwheel",
-    "iconSlug": null,
+    "iconSlug": "lightwheel",
     "aliases": [
       "Lightwheel",
       "光轮智能"
@@ -21609,7 +24832,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "limx-dynamics",
     "displayName": "LimX Dynamics",
     "orgRef": "org:limx-dynamics/limx-dynamics",
-    "iconSlug": null,
+    "iconSlug": "limx-dynamics",
     "aliases": [
       "逐际动力",
       "limxdynamics"
@@ -21782,7 +25005,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "luminance",
     "displayName": "Luminance",
     "orgRef": "org:luminance/luminance",
-    "iconSlug": null,
+    "iconSlug": "luminance",
     "aliases": [
       "Luminance Technologies Ltd"
     ]
@@ -21815,7 +25038,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "ly-corp",
     "displayName": "LY Corporation",
     "orgRef": "org:ly-corp/ly-corp",
-    "iconSlug": null,
+    "iconSlug": "ly-corp",
     "aliases": [
       "LINE Corporation",
       "LINE Yahoo",
@@ -21877,7 +25100,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "magicpath",
     "displayName": "MagicPath",
     "orgRef": "org:magicpath/magicpath",
-    "iconSlug": null,
+    "iconSlug": "magicpath",
     "aliases": []
   },
   "magnatagatune": {
@@ -22096,7 +25319,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "mem0",
     "displayName": "Mem0",
     "orgRef": "org:mem0/mem0",
-    "iconSlug": null,
+    "iconSlug": "mem0",
     "aliases": []
   },
   "memories-ai": {
@@ -22265,7 +25488,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "mixedbread",
     "displayName": "Mixedbread",
     "orgRef": "org:mixedbread/mixedbread",
-    "iconSlug": null,
+    "iconSlug": "mixedbread",
     "aliases": [
       "Mixedbread AI",
       "Mixedbread, Inc."
@@ -22386,7 +25609,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "modulate",
     "displayName": "Modulate",
     "orgRef": "org:modulate/modulate",
-    "iconSlug": null,
+    "iconSlug": "modulate",
     "aliases": []
   },
   "moises": {
@@ -22468,7 +25691,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "msingiai",
     "displayName": "MsingiAI",
     "orgRef": "org:msingiai/msingiai",
-    "iconSlug": null,
+    "iconSlug": "msingiai",
     "aliases": [
       "Msingi AI"
     ]
@@ -22542,7 +25765,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "mux",
     "displayName": "Mux",
     "orgRef": "org:mux/mux",
-    "iconSlug": null,
+    "iconSlug": "mux",
     "aliases": []
   },
   "myshell": {
@@ -22683,7 +25906,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "neon",
     "displayName": "Neon",
     "orgRef": "org:neon/neon",
-    "iconSlug": null,
+    "iconSlug": "neon",
     "aliases": []
   },
   "neoquasar": {
@@ -22741,7 +25964,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "neuralk-ai",
     "displayName": "Neuralk-AI",
     "orgRef": "org:neuralk-ai/neuralk-ai",
-    "iconSlug": null,
+    "iconSlug": "neuralk-ai",
     "aliases": [
       "Neuralk"
     ]
@@ -22764,7 +25987,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "niantic-spatial",
     "displayName": "Niantic Spatial",
     "orgRef": "org:niantic-spatial/niantic-spatial",
-    "iconSlug": null,
+    "iconSlug": "niantic-spatial",
     "aliases": [
       "Niantic Spatial Inc."
     ]
@@ -22801,7 +26024,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "noaa",
     "displayName": "NOAA",
     "orgRef": "org:noaa/noaa",
-    "iconSlug": null,
+    "iconSlug": "noaa",
     "aliases": [
       "National Oceanic and Atmospheric Administration",
       "NOAA NMFS-OSI",
@@ -22924,14 +26147,14 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "numind",
     "displayName": "NuMind",
     "orgRef": "org:numind/numind",
-    "iconSlug": null,
+    "iconSlug": "numind",
     "aliases": []
   },
   "nums-ai": {
     "slug": "nums-ai",
     "displayName": "Nums AI",
     "orgRef": "org:nums-ai/nums-ai",
-    "iconSlug": null,
+    "iconSlug": "nums-ai",
     "aliases": []
   },
   "nus-ai": {
@@ -23049,7 +26272,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "odyssey",
     "displayName": "Odyssey",
     "orgRef": "org:odyssey/odyssey",
-    "iconSlug": null,
+    "iconSlug": "odyssey",
     "aliases": []
   },
   "offsetbias": {
@@ -23165,14 +26388,14 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "opendatalab",
     "displayName": "OpenDataLab",
     "orgRef": "org:opendatalab/opendatalab",
-    "iconSlug": null,
+    "iconSlug": "opendatalab",
     "aliases": []
   },
   "openevidence": {
     "slug": "openevidence",
     "displayName": "OpenEvidence",
     "orgRef": "org:openevidence/openevidence",
-    "iconSlug": null,
+    "iconSlug": "openevidence",
     "aliases": []
   },
   "openformosa": {
@@ -23216,14 +26439,14 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "openmed",
     "displayName": "OpenMed",
     "orgRef": "org:openmed/openmed",
-    "iconSlug": null,
+    "iconSlug": "openmed",
     "aliases": []
   },
   "openmoss": {
     "slug": "openmoss",
     "displayName": "OpenMOSS",
     "orgRef": "org:openmoss/openmoss",
-    "iconSlug": null,
+    "iconSlug": "openmoss",
     "aliases": []
   },
   "openrouter": {
@@ -23286,7 +26509,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "opus-clip",
     "displayName": "OpusClip",
     "orgRef": "org:opus-clip/opus-clip",
-    "iconSlug": null,
+    "iconSlug": "opus-clip",
     "aliases": [
       "Opus Clip",
       "Opus.pro"
@@ -23344,7 +26567,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "ornl",
     "displayName": "Oak Ridge National Laboratory",
     "orgRef": "org:ornl/ornl",
-    "iconSlug": null,
+    "iconSlug": "ornl",
     "aliases": [
       "ORNL",
       "Oak Ridge Leadership Computing Facility"
@@ -23354,7 +26577,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "orq-ai",
     "displayName": "Orq.ai",
     "orgRef": "org:orq-ai/orq-ai",
-    "iconSlug": null,
+    "iconSlug": "orq-ai",
     "aliases": []
   },
   "os-atlas": {
@@ -23392,7 +26615,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "overjet",
     "displayName": "Overjet",
     "orgRef": "org:overjet/overjet",
-    "iconSlug": null,
+    "iconSlug": "overjet",
     "aliases": []
   },
   "overworld": {
@@ -23491,7 +26714,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "parascript",
     "displayName": "Parascript",
     "orgRef": "org:parascript/parascript",
-    "iconSlug": null,
+    "iconSlug": "parascript",
     "aliases": []
   },
   "parashift": {
@@ -23550,7 +26773,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "periodic",
     "displayName": "Periodic Labs",
     "orgRef": "org:periodic/periodic",
-    "iconSlug": null,
+    "iconSlug": "periodic",
     "aliases": []
   },
   "perplexity": {
@@ -23606,7 +26829,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "picovoice",
     "displayName": "Picovoice",
     "orgRef": "org:picovoice/picovoice",
-    "iconSlug": null,
+    "iconSlug": "picovoice",
     "aliases": [
       "Picovoice Inc."
     ]
@@ -23723,7 +26946,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "plivo",
     "displayName": "Plivo",
     "orgRef": "org:plivo/plivo",
-    "iconSlug": null,
+    "iconSlug": "plivo",
     "aliases": []
   },
   "pllum": {
@@ -23836,7 +27059,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "primeintellect",
     "displayName": "Prime Intellect",
     "orgRef": "org:primeintellect/primeintellect",
-    "iconSlug": null,
+    "iconSlug": "primeintellect",
     "aliases": []
   },
   "princeton-nlp": {
@@ -23853,7 +27076,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "prior-labs",
     "displayName": "Prior Labs",
     "orgRef": "org:prior-labs/prior-labs",
-    "iconSlug": null,
+    "iconSlug": "prior-labs",
     "aliases": []
   },
   "prismml": {
@@ -23894,7 +27117,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "prosusai",
     "displayName": "Prosus AI",
     "orgRef": "org:prosusai/prosusai",
-    "iconSlug": null,
+    "iconSlug": "prosusai",
     "aliases": [
       "ProsusAI"
     ]
@@ -23903,7 +27126,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "protectai",
     "displayName": "Protect AI",
     "orgRef": "org:protectai/protectai",
-    "iconSlug": null,
+    "iconSlug": "protectai",
     "aliases": [
       "ProtectAI",
       "LLM Guard"
@@ -23941,7 +27164,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "publicai",
     "displayName": "Public AI",
     "orgRef": "org:publicai/publicai",
-    "iconSlug": null,
+    "iconSlug": "publicai",
     "aliases": [
       "Public AI Inference Utility"
     ]
@@ -23981,7 +27204,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "pyannote",
     "displayName": "pyannoteAI",
     "orgRef": "org:pyannote/pyannote",
-    "iconSlug": null,
+    "iconSlug": "pyannote",
     "aliases": [
       "pyannoteAI SAS"
     ]
@@ -24049,7 +27272,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "quantexa",
     "displayName": "Quantexa",
     "orgRef": "org:quantexa/quantexa",
-    "iconSlug": null,
+    "iconSlug": "quantexa",
     "aliases": [
       "Quantexa Ltd"
     ]
@@ -24227,7 +27450,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "remotion",
     "displayName": "Remotion",
     "orgRef": "org:remotion/remotion",
-    "iconSlug": null,
+    "iconSlug": "remotion",
     "aliases": []
   },
   "render": {
@@ -24338,7 +27561,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "ricursive-intelligence",
     "displayName": "Ricursive Intelligence",
     "orgRef": "org:ricursive-intelligence/ricursive-intelligence",
-    "iconSlug": null,
+    "iconSlug": "ricursive-intelligence",
     "aliases": [
       "ricursiveAI",
       "Ricursive"
@@ -24348,7 +27571,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "riken",
     "displayName": "RIKEN R-CCS",
     "orgRef": "org:riken/riken",
-    "iconSlug": null,
+    "iconSlug": "riken",
     "aliases": [
       "RIKEN",
       "Fugaku-LLM Consortium"
@@ -24358,7 +27581,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "rime",
     "displayName": "Rime",
     "orgRef": "org:rime/rime",
-    "iconSlug": null,
+    "iconSlug": "rime",
     "aliases": [
       "Rime Labs",
       "Rime Labs, Inc."
@@ -24368,7 +27591,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "river-ai",
     "displayName": "River AI",
     "orgRef": "org:river-ai/river-ai",
-    "iconSlug": null,
+    "iconSlug": "river-ai",
     "aliases": [
       "River",
       "River AI Inc.",
@@ -24393,7 +27616,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "robbyant",
     "displayName": "Robbyant",
     "orgRef": "org:robbyant/robbyant",
-    "iconSlug": null,
+    "iconSlug": "robbyant",
     "aliases": []
   },
   "roblox": {
@@ -24532,7 +27755,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "sanas",
     "displayName": "Sanas",
     "orgRef": "org:sanas/sanas",
-    "iconSlug": null,
+    "iconSlug": "sanas",
     "aliases": [
       "Sanas.ai"
     ]
@@ -24596,7 +27819,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "scaledown",
     "displayName": "ScaleDown",
     "orgRef": "org:scaledown/scaledown",
-    "iconSlug": null,
+    "iconSlug": "scaledown",
     "aliases": []
   },
   "scannet": {
@@ -24638,7 +27861,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "scraperapi",
     "displayName": "ScraperAPI",
     "orgRef": "org:scraperapi/scraperapi",
-    "iconSlug": null,
+    "iconSlug": "scraperapi",
     "aliases": []
   },
   "scrapingbee": {
@@ -24812,7 +28035,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "shotstack",
     "displayName": "Shotstack",
     "orgRef": "org:shotstack/shotstack",
-    "iconSlug": null,
+    "iconSlug": "shotstack",
     "aliases": []
   },
   "siba": {
@@ -25032,7 +28255,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "socure",
     "displayName": "Socure",
     "orgRef": "org:socure/socure",
-    "iconSlug": null,
+    "iconSlug": "socure",
     "aliases": [
       "Socure Inc."
     ]
@@ -25117,7 +28340,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "soundhound",
     "displayName": "SoundHound AI",
     "orgRef": "org:soundhound/soundhound",
-    "iconSlug": null,
+    "iconSlug": "soundhound",
     "aliases": [
       "SoundHound",
       "Houndify"
@@ -25246,7 +28469,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "stack-ai",
     "displayName": "StackAI",
     "orgRef": "org:stack-ai/stack-ai",
-    "iconSlug": null,
+    "iconSlug": "stack-ai",
     "aliases": []
   },
   "stanford-crfm": {
@@ -25267,7 +28490,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "steel-dev",
     "displayName": "Steel",
     "orgRef": "org:steel-dev/steel-dev",
-    "iconSlug": null,
+    "iconSlug": "steel-dev",
     "aliases": []
   },
   "stepfun": {
@@ -25295,7 +28518,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "studio-ousia",
     "displayName": "Studio Ousia",
     "orgRef": "org:studio-ousia/studio-ousia",
-    "iconSlug": null,
+    "iconSlug": "studio-ousia",
     "aliases": []
   },
   "styletts": {
@@ -25334,7 +28557,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "sumsub",
     "displayName": "Sumsub",
     "orgRef": "org:sumsub/sumsub",
-    "iconSlug": null,
+    "iconSlug": "sumsub",
     "aliases": [
       "Sum and Substance Ltd"
     ]
@@ -25449,7 +28672,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "synopsys-ai",
     "displayName": "Synopsys AI",
     "orgRef": "org:synopsys-ai/synopsys-ai",
-    "iconSlug": null,
+    "iconSlug": "synopsys-ai",
     "aliases": [
       "Synopsys.ai",
       "Synopsys"
@@ -25482,7 +28705,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "t-tech",
     "displayName": "T-Tech (T-Bank AI)",
     "orgRef": "org:t-tech/t-tech",
-    "iconSlug": null,
+    "iconSlug": "t-tech",
     "aliases": [
       "T-Technologies",
       "T-Bank AI",
@@ -25585,7 +28808,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "telnyx",
     "displayName": "Telnyx",
     "orgRef": "org:telnyx/telnyx",
-    "iconSlug": null,
+    "iconSlug": "telnyx",
     "aliases": [
       "Telnyx LLC",
       "Telnyx AI"
@@ -25666,7 +28889,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "thomson-reuters",
     "displayName": "Thomson Reuters",
     "orgRef": "org:thomson-reuters/thomson-reuters",
-    "iconSlug": null,
+    "iconSlug": "thomson-reuters",
     "aliases": []
   },
   "thuml": {
@@ -25701,7 +28924,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "tilde",
     "displayName": "Tilde",
     "orgRef": "org:tilde/tilde",
-    "iconSlug": null,
+    "iconSlug": "tilde",
     "aliases": [
       "Tilde AI",
       "TildeAI"
@@ -25718,7 +28941,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "tng-tech",
     "displayName": "TNG Technology Consulting",
     "orgRef": "org:tng-tech/tng-tech",
-    "iconSlug": null,
+    "iconSlug": "tng-tech",
     "aliases": [
       "TNG Tech",
       "tngtech"
@@ -25800,7 +29023,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "trigger-dev",
     "displayName": "Trigger.dev",
     "orgRef": "org:trigger-dev/trigger-dev",
-    "iconSlug": null,
+    "iconSlug": "trigger-dev",
     "aliases": []
   },
   "trillion-labs": {
@@ -25878,7 +29101,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "turkcell",
     "displayName": "Turkcell",
     "orgRef": "org:turkcell/turkcell",
-    "iconSlug": null,
+    "iconSlug": "turkcell",
     "aliases": [
       "TURKCELL",
       "Turkcell AI"
@@ -25975,7 +29198,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "unbabel",
     "displayName": "Unbabel",
     "orgRef": "org:unbabel/unbabel",
-    "iconSlug": null,
+    "iconSlug": "unbabel",
     "aliases": []
   },
   "unbiased": {
@@ -26048,7 +29271,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "utopai-studios",
     "displayName": "Utopai Studios",
     "orgRef": "org:utopai-studios/utopai-studios",
-    "iconSlug": null,
+    "iconSlug": "utopai-studios",
     "aliases": [
       "Utopai",
       "Utopai X"
@@ -26095,7 +29318,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "varjo-teleport",
     "displayName": "Varjo Teleport",
     "orgRef": "org:varjo-teleport/varjo-teleport",
-    "iconSlug": null,
+    "iconSlug": "varjo-teleport",
     "aliases": [
       "Varjo",
       "Teleport by Varjo"
@@ -26176,7 +29399,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "veryfi",
     "displayName": "Veryfi",
     "orgRef": "org:veryfi/veryfi",
-    "iconSlug": null,
+    "iconSlug": "veryfi",
     "aliases": []
   },
   "vibe-eval": {
@@ -26305,7 +29528,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "voice-ai",
     "displayName": "Voice.ai",
     "orgRef": "org:voice-ai/voice-ai",
-    "iconSlug": null,
+    "iconSlug": "voice-ai",
     "aliases": [
       "VoiceAI"
     ]
@@ -26330,7 +29553,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "voltage-park",
     "displayName": "Voltage Park",
     "orgRef": "org:voltage-park/voltage-park",
-    "iconSlug": null,
+    "iconSlug": "voltage-park",
     "aliases": []
   },
   "voxel51": {
@@ -26399,7 +29622,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "waymo",
     "displayName": "Waymo",
     "orgRef": "org:waymo/waymo",
-    "iconSlug": null,
+    "iconSlug": "waymo",
     "aliases": [
       "Waymo LLC",
       "Waymo Research"
@@ -26416,7 +29639,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "weaviate",
     "displayName": "Weaviate",
     "orgRef": "org:weaviate/weaviate",
-    "iconSlug": null,
+    "iconSlug": "weaviate",
     "aliases": []
   },
   "webvoyager": {
@@ -26437,7 +29660,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "wellsaid",
     "displayName": "WellSaid",
     "orgRef": "org:wellsaid/wellsaid",
-    "iconSlug": null,
+    "iconSlug": "wellsaid",
     "aliases": [
       "WellSaid Labs"
     ]
@@ -26481,7 +29704,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "white-circle",
     "displayName": "White Circle",
     "orgRef": "org:white-circle/white-circle",
-    "iconSlug": null,
+    "iconSlug": "white-circle",
     "aliases": [
       "White Circle AI"
     ]
@@ -26760,7 +29983,7 @@ export const VENDORS_BY_SLUG: Readonly<Record<string, VendorInfo>> = {
     "slug": "zoo-cad",
     "displayName": "Zoo",
     "orgRef": "org:zoo-cad/zoo-cad",
-    "iconSlug": null,
+    "iconSlug": "zoo-cad",
     "aliases": [
       "Zoo.dev",
       "KittyCAD",
@@ -26839,17 +30062,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://www.acodis.io/"
   },
-  "org:affinda/affinda": {
-    "ref": "org:affinda/affinda",
-    "slug": "affinda",
-    "displayName": "Affinda",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.affinda.com/",
-    "origin": "official",
-    "source": "https://www.affinda.com/"
-  },
   "org:agibot/agibot": {
     "ref": "org:agibot/agibot",
     "slug": "agibot",
@@ -26882,28 +30094,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://www.ai.se/en",
     "origin": "official",
     "source": "https://www.ai.se/en"
-  },
-  "org:ai71/ai71": {
-    "ref": "org:ai71/ai71",
-    "slug": "ai71",
-    "displayName": "AI71",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://ai71.ai/terms/",
-    "origin": "official",
-    "source": "https://ai71.ai/favicon.ico"
-  },
-  "org:aidealab/aidealab": {
-    "ref": "org:aidealab/aidealab",
-    "slug": "aidealab",
-    "displayName": "AIdeaLab",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://aidealab.com/",
-    "origin": "official",
-    "source": "https://aidealab.com/"
   },
   "org:aidoc/aidoc": {
     "ref": "org:aidoc/aidoc",
@@ -26960,28 +30150,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://www.aiva.ai/"
   },
-  "org:akool/akool": {
-    "ref": "org:akool/akool",
-    "slug": "akool",
-    "displayName": "Akool",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.akool.com/terms-of-service",
-    "origin": "official",
-    "source": "https://www.akool.com/"
-  },
-  "org:alibaba/accio": {
-    "ref": "org:alibaba/accio",
-    "slug": "accio",
-    "displayName": "Alibaba Accio",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.accio.com/terms",
-    "origin": "official",
-    "source": "https://s.alicdn.com/@img/imgextra/i4/O1CN01L3EOoU1IfPQXGpYhJ_!!6000000000920-55-tps-24-24.svg"
-  },
   "org:almanach/almanach": {
     "ref": "org:almanach/almanach",
     "slug": "almanach",
@@ -26992,28 +30160,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://almanach.inria.fr/",
     "origin": "official",
     "source": "https://almanach.inria.fr/"
-  },
-  "org:altos-labs/altos-labs": {
-    "ref": "org:altos-labs/altos-labs",
-    "slug": "altos-labs",
-    "displayName": "Altos Labs",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.altoslabs.com/",
-    "origin": "official",
-    "source": "https://www.altoslabs.com/"
-  },
-  "org:ambient-ai/ambient-ai": {
-    "ref": "org:ambient-ai/ambient-ai",
-    "slug": "ambient-ai",
-    "displayName": "Ambient.ai",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.ambient.ai/",
-    "origin": "official",
-    "source": "https://www.ambient.ai/"
   },
   "org:answerdotai/answerdotai": {
     "ref": "org:answerdotai/answerdotai",
@@ -27026,39 +30172,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/623e19ff8972a8c030af5277/KTqmARlLjdqMClfLWA-A1.png"
   },
-  "org:apodex/apodex": {
-    "ref": "org:apodex/apodex",
-    "slug": "apodex",
-    "displayName": "Apodex",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.apodex.com/policies/commercial-terms-of-service",
-    "origin": "official",
-    "source": "https://platform.apodex.ai/logo.svg"
-  },
-  "org:aqua-voice/aqua-voice": {
-    "ref": "org:aqua-voice/aqua-voice",
-    "slug": "aqua-voice",
-    "displayName": "Aqua Voice",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://aquavoice.com/",
-    "origin": "official",
-    "source": "https://aquavoice.com/"
-  },
-  "org:arc-institute/arc-institute": {
-    "ref": "org:arc-institute/arc-institute",
-    "slug": "arc-institute",
-    "displayName": "Arc Institute",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://arcinstitute.org/",
-    "origin": "official",
-    "source": "https://arcinstitute.org/"
-  },
   "org:aslp-lab/aslp-lab": {
     "ref": "org:aslp-lab/aslp-lab",
     "slug": "aslp-lab",
@@ -27069,28 +30182,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://www.npu-aslp.org/",
     "origin": "official",
     "source": "https://www.npu-aslp.org/"
-  },
-  "org:audioshake/audioshake": {
-    "ref": "org:audioshake/audioshake",
-    "slug": "audioshake",
-    "displayName": "AudioShake",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.audioshake.ai/terms",
-    "origin": "official",
-    "source": "https://www.audioshake.ai/"
-  },
-  "org:auphonic/auphonic": {
-    "ref": "org:auphonic/auphonic",
-    "slug": "auphonic",
-    "displayName": "Auphonic",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://auphonic.com/",
-    "origin": "official",
-    "source": "https://auphonic.com/"
   },
   "org:autonlab/autonlab": {
     "ref": "org:autonlab/autonlab",
@@ -27125,39 +30216,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
   },
-  "org:beam-cloud/beam-cloud": {
-    "ref": "org:beam-cloud/beam-cloud",
-    "slug": "beam-cloud",
-    "displayName": "Beam Cloud",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.beam.cloud/",
-    "origin": "official",
-    "source": "https://www.beam.cloud/favicon.svg"
-  },
-  "org:bespoke-labs/bespoke-labs": {
-    "ref": "org:bespoke-labs/bespoke-labs",
-    "slug": "bespoke-labs",
-    "displayName": "Bespoke Labs",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://bespokelabs.ai/legal/terms-of-use",
-    "origin": "official",
-    "source": "https://bespokelabs.ai/favicon.svg"
-  },
-  "org:beyondmath/beyondmath": {
-    "ref": "org:beyondmath/beyondmath",
-    "slug": "beyondmath",
-    "displayName": "BeyondMath",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://beyondmath.com/",
-    "origin": "official",
-    "source": "https://beyondmath.com/"
-  },
   "org:bigcode/bigcode": {
     "ref": "org:bigcode/bigcode",
     "slug": "bigcode",
@@ -27168,17 +30226,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://github.com/bigcode-project",
     "origin": "official",
     "source": "https://www.bigcode-project.org/"
-  },
-  "org:biohub/biohub": {
-    "ref": "org:biohub/biohub",
-    "slug": "biohub",
-    "displayName": "Chan Zuckerberg Biohub (Biohub / ESM)",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://biohub.org/",
-    "origin": "official",
-    "source": "https://avatars.githubusercontent.com/u/262686015?v=4"
   },
   "org:biomap/biomap": {
     "ref": "org:biomap/biomap",
@@ -27213,28 +30260,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://bkai.ai/"
   },
-  "org:bland/bland": {
-    "ref": "org:bland/bland",
-    "slug": "bland",
-    "displayName": "Bland AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.bland.ai/legal/terms",
-    "origin": "official",
-    "source": "https://www.bland.ai/"
-  },
-  "org:bosonai/bosonai": {
-    "ref": "org:bosonai/bosonai",
-    "slug": "bosonai",
-    "displayName": "Boson AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.boson.ai/terms",
-    "origin": "official",
-    "source": "https://docs.boson.ai/favicon.svg"
-  },
   "org:breezeblue/breezeblue": {
     "ref": "org:breezeblue/breezeblue",
     "slug": "breezeblue",
@@ -27245,28 +30270,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://breezeblue.ai/legal/terms",
     "origin": "official",
     "source": "https://breezeblue.ai/"
-  },
-  "org:brightdata/brightdata": {
-    "ref": "org:brightdata/brightdata",
-    "slug": "brightdata",
-    "displayName": "Bright Data",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://brightdata.com/",
-    "origin": "official",
-    "source": "https://brightdata.com/wp-content/themes/brightdata/assets/images/favicon.png"
-  },
-  "org:browser-use/browser-use": {
-    "ref": "org:browser-use/browser-use",
-    "slug": "browser-use",
-    "displayName": "Browser Use",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://browser-use.com/",
-    "origin": "official",
-    "source": "https://browser-use.com/favicon.ico"
   },
   "org:bsc-lt/bsc-lt": {
     "ref": "org:bsc-lt/bsc-lt",
@@ -27290,17 +30293,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://cactuscompute.com/"
   },
-  "org:camb/camb": {
-    "ref": "org:camb/camb",
-    "slug": "camb",
-    "displayName": "CAMB.AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.camb.ai/",
-    "origin": "official",
-    "source": "https://docs.camb.ai/logo/dark.svg"
-  },
   "org:cardiffnlp/cardiffnlp": {
     "ref": "org:cardiffnlp/cardiffnlp",
     "slug": "cardiffnlp",
@@ -27311,17 +30303,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://cardiffnlp.github.io/",
     "origin": "official",
     "source": "https://cardiffnlp.github.io/"
-  },
-  "org:caris/caris": {
-    "ref": "org:caris/caris",
-    "slug": "caris",
-    "displayName": "Caris Life Sciences",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.carislifesciences.com/",
-    "origin": "official",
-    "source": "https://www.carislifesciences.com/"
   },
   "org:celeris/celeris": {
     "ref": "org:celeris/celeris",
@@ -27345,39 +30326,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://cenia.cl/"
   },
-  "org:cerebrium/cerebrium": {
-    "ref": "org:cerebrium/cerebrium",
-    "slug": "cerebrium",
-    "displayName": "Cerebrium",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://cerebrium.ai/",
-    "origin": "official",
-    "source": "https://www.datocms-assets.com/180613/1770487378-iiynr41hlhnjq7vtreipiv8k6eo.png?auto=format&h=192&w=192"
-  },
-  "org:chaidiscovery/chaidiscovery": {
-    "ref": "org:chaidiscovery/chaidiscovery",
-    "slug": "chaidiscovery",
-    "displayName": "Chai Discovery, Inc.",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.chaidiscovery.com/",
-    "origin": "official",
-    "source": "https://avatars.githubusercontent.com/u/155465363?v=4"
-  },
-  "org:cherryservers/cherryservers": {
-    "ref": "org:cherryservers/cherryservers",
-    "slug": "cherryservers",
-    "displayName": "Cherry Servers",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.cherryservers.com/",
-    "origin": "official",
-    "source": "https://www.cherryservers.com/"
-  },
   "org:chipagents/chipagents": {
     "ref": "org:chipagents/chipagents",
     "slug": "chipagents",
@@ -27399,17 +30347,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://www.circul.us/en/terms",
     "origin": "official",
     "source": "https://www.circul.us/assets/favicon/icon-512.png"
-  },
-  "org:cis-lmu/cis-lmu": {
-    "ref": "org:cis-lmu/cis-lmu",
-    "slug": "cis-lmu",
-    "displayName": "CIS, LMU Munich",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.cis.uni-muenchen.de/",
-    "origin": "official",
-    "source": "https://www.cis.uni-muenchen.de/"
   },
   "org:cl-nagoya/cl-nagoya": {
     "ref": "org:cl-nagoya/cl-nagoya",
@@ -27455,61 +30392,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://www.comet.com/site/wp-content/uploads/2025/01/cropped-apple-touch-icon-192x192.png"
   },
-  "org:confident-ai/confident-ai": {
-    "ref": "org:confident-ai/confident-ai",
-    "slug": "confident-ai",
-    "displayName": "Confident AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.confident-ai.com/",
-    "origin": "official",
-    "source": "https://www.confident-ai.com/favicon.ico"
-  },
-  "org:conservationxlabs/conservationxlabs": {
-    "ref": "org:conservationxlabs/conservationxlabs",
-    "slug": "conservationxlabs",
-    "displayName": "Conservation X Labs",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.conservationxlabs.com/",
-    "origin": "official",
-    "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/66632563d86c026caa0156ac/Q6cqHyGqUxeWL9ep54Cjn.jpeg"
-  },
-  "org:convex/convex": {
-    "ref": "org:convex/convex",
-    "slug": "convex",
-    "displayName": "Convex",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.convex.dev/",
-    "origin": "official",
-    "source": "https://www.convex.dev/favicon.ico"
-  },
-  "org:creatomate/creatomate": {
-    "ref": "org:creatomate/creatomate",
-    "slug": "creatomate",
-    "displayName": "Creatomate",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://creatomate.com/",
-    "origin": "official",
-    "source": "https://creatomate.com/favicon.ico"
-  },
-  "org:crowdstrike/crowdstrike": {
-    "ref": "org:crowdstrike/crowdstrike",
-    "slug": "crowdstrike",
-    "displayName": "CrowdStrike",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.crowdstrike.com/en-us/",
-    "origin": "official",
-    "source": "https://www.crowdstrike.com/en-us/"
-  },
   "org:cyanite/cyanite": {
     "ref": "org:cyanite/cyanite",
     "slug": "cyanite",
@@ -27520,17 +30402,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://cyanite.ai/",
     "origin": "official",
     "source": "https://cyanite.ai/"
-  },
-  "org:darktrace/darktrace": {
-    "ref": "org:darktrace/darktrace",
-    "slug": "darktrace",
-    "displayName": "Darktrace",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.darktrace.com/",
-    "origin": "official",
-    "source": "https://www.darktrace.com/"
   },
   "org:deepmotion/deepmotion": {
     "ref": "org:deepmotion/deepmotion",
@@ -27587,39 +30458,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://dicta.org.il/"
   },
-  "org:docling-project/docling-project": {
-    "ref": "org:docling-project/docling-project",
-    "slug": "docling-project",
-    "displayName": "Docling Project",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://github.com/docling-project/docling/blob/main/LICENSE",
-    "origin": "official",
-    "source": "https://docling.ai/"
-  },
-  "org:docupipe/docupipe": {
-    "ref": "org:docupipe/docupipe",
-    "slug": "docupipe",
-    "displayName": "DocuPipe",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.docupipe.ai/legal/terms-of-service",
-    "origin": "official",
-    "source": "https://www.docupipe.ai/"
-  },
-  "org:dolphin/dolphin": {
-    "ref": "org:dolphin/dolphin",
-    "slug": "dolphin",
-    "displayName": "Dolphin (Cognitive Computations)",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://dphn.ai/",
-    "origin": "official",
-    "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/68485b28c949339ca04c370c/U8ZDn5JZDJ0wr2nCCWUKZ.png"
-  },
   "org:domoai/domoai": {
     "ref": "org:domoai/domoai",
     "slug": "domoai",
@@ -27642,28 +30480,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://www.dp.tech/en"
   },
-  "org:dust/dust": {
-    "ref": "org:dust/dust",
-    "slug": "dust",
-    "displayName": "Dust",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://dust.tt/",
-    "origin": "official",
-    "source": "https://dust.tt/static/AppIcon.png"
-  },
-  "org:e2b/e2b": {
-    "ref": "org:e2b/e2b",
-    "slug": "e2b",
-    "displayName": "E2B",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://e2b.dev/",
-    "origin": "official",
-    "source": "https://e2b.dev/favicon.ico"
-  },
   "org:efficient-large-model/efficient-large-model": {
     "ref": "org:efficient-large-model/efficient-large-model",
     "slug": "efficient-large-model",
@@ -27674,28 +30490,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://huggingface.co/Efficient-Large-Model",
     "origin": "official",
     "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/62b4b5beb25cb80fcf278354/SIddx3hYu5rWXA4-O3Oaj.jpeg"
-  },
-  "org:eko-health/eko-health": {
-    "ref": "org:eko-health/eko-health",
-    "slug": "eko-health",
-    "displayName": "Eko Health",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.ekohealth.com/",
-    "origin": "official",
-    "source": "https://www.ekohealth.com/"
-  },
-  "org:electronhub/electronhub": {
-    "ref": "org:electronhub/electronhub",
-    "slug": "electronhub",
-    "displayName": "Electron Hub",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.electronhub.ai/",
-    "origin": "official",
-    "source": "https://www.electronhub.ai/"
   },
   "org:espnet/espnet": {
     "ref": "org:espnet/espnet",
@@ -27708,39 +30502,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://avatars.githubusercontent.com/u/34493687?v=4"
   },
-  "org:eth-zurich/eth-zurich": {
-    "ref": "org:eth-zurich/eth-zurich",
-    "slug": "eth-zurich",
-    "displayName": "ETH Zurich",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://ethz.ch/en.html",
-    "origin": "official",
-    "source": "https://ethz.ch/en.html"
-  },
-  "org:etri/etri": {
-    "ref": "org:etri/etri",
-    "slug": "etri",
-    "displayName": "ETRI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.etri.re.kr/eng/main/main.etri",
-    "origin": "official",
-    "source": "https://www.etri.re.kr/eng/main/main.etri"
-  },
-  "org:evenup/evenup": {
-    "ref": "org:evenup/evenup",
-    "slug": "evenup",
-    "displayName": "EvenUp",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.evenuplaw.com/terms-and-conditions/",
-    "origin": "official",
-    "source": "https://www.evenuplaw.com"
-  },
   "org:eyelevel/eyelevel": {
     "ref": "org:eyelevel/eyelevel",
     "slug": "eyelevel",
@@ -27752,17 +30513,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://www.eyelevel.ai/"
   },
-  "org:fastino/fastino": {
-    "ref": "org:fastino/fastino",
-    "slug": "fastino",
-    "displayName": "Fastino",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://fastino.ai/",
-    "origin": "official",
-    "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/645bc01df6ce7202d776f68f/rVvt1tvnZ9Xg56TbGn1Pq.png"
-  },
   "org:fbk-italy/fbk-italy": {
     "ref": "org:fbk-italy/fbk-italy",
     "slug": "fbk-italy",
@@ -27773,17 +30523,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://www.fbk.eu/en/",
     "origin": "official",
     "source": "https://www.fbk.eu/en/"
-  },
-  "org:feedzai/feedzai": {
-    "ref": "org:feedzai/feedzai",
-    "slug": "feedzai",
-    "displayName": "Feedzai",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.feedzai.com/",
-    "origin": "official",
-    "source": "https://www.feedzai.com/"
   },
   "org:fermion-research/fermion-research": {
     "ref": "org:fermion-research/fermion-research",
@@ -27807,39 +30546,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://huggingface.co/FireRedTeam"
   },
-  "org:flashlabs/flashlabs": {
-    "ref": "org:flashlabs/flashlabs",
-    "slug": "flashlabs",
-    "displayName": "FlashLabs",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.flashlabs.ai/",
-    "origin": "official",
-    "source": "https://www.flashlabs.ai/"
-  },
-  "org:futurehouse/futurehouse": {
-    "ref": "org:futurehouse/futurehouse",
-    "slug": "futurehouse",
-    "displayName": "FutureHouse",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.futurehouse.org/terms-of-service",
-    "origin": "official",
-    "source": "https://cdn.prod.website-files.com/669f0d63ca36f46df2e0682f/66a3bbd06aa62df0d498d4ec_FutureHouse%20Favicon.png"
-  },
-  "org:galaxea/galaxea": {
-    "ref": "org:galaxea/galaxea",
-    "slug": "galaxea",
-    "displayName": "Galaxea AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://galaxea-ai.com/",
-    "origin": "official",
-    "source": "https://galaxea-ai.com/"
-  },
   "org:genbio/genbio": {
     "ref": "org:genbio/genbio",
     "slug": "genbio",
@@ -27851,28 +30557,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://genbio-ai.github.io/genbio-pathfm/"
   },
-  "org:gleamer/gleamer": {
-    "ref": "org:gleamer/gleamer",
-    "slug": "gleamer",
-    "displayName": "Gleamer",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.gleamer.ai/",
-    "origin": "official",
-    "source": "https://www.gleamer.ai/"
-  },
-  "org:gptzero/gptzero": {
-    "ref": "org:gptzero/gptzero",
-    "slug": "gptzero",
-    "displayName": "GPTZero",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://gptzero.me/",
-    "origin": "official",
-    "source": "https://gptzero.me/"
-  },
   "org:grail/grail": {
     "ref": "org:grail/grail",
     "slug": "grail",
@@ -27883,72 +30567,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://grail.com/",
     "origin": "official",
     "source": "https://grail.com/"
-  },
-  "org:guardrailsai/guardrailsai": {
-    "ref": "org:guardrailsai/guardrailsai",
-    "slug": "guardrailsai",
-    "displayName": "Guardrails AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://huggingface.co/GuardrailsAI",
-    "origin": "official",
-    "source": "https://huggingface.co/GuardrailsAI"
-  },
-  "org:helical-ai/helical-ai": {
-    "ref": "org:helical-ai/helical-ai",
-    "slug": "helical-ai",
-    "displayName": "Helical",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://github.com/helicalAI/helical",
-    "origin": "official",
-    "source": "https://github.com/helicalAI/helical"
-  },
-  "org:helicone/helicone": {
-    "ref": "org:helicone/helicone",
-    "slug": "helicone",
-    "displayName": "Helicone",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.helicone.ai/",
-    "origin": "official",
-    "source": "https://www.helicone.ai/favicon.ico"
-  },
-  "org:helmholtz-munich/helmholtz-munich": {
-    "ref": "org:helmholtz-munich/helmholtz-munich",
-    "slug": "helmholtz-munich",
-    "displayName": "Helmholtz Munich",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.helmholtz-munich.de/en/legal-notice",
-    "origin": "official",
-    "source": "https://www.helmholtz-munich.de/en"
-  },
-  "org:heroku/heroku": {
-    "ref": "org:heroku/heroku",
-    "slug": "heroku",
-    "displayName": "Heroku",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.heroku.com/",
-    "origin": "official",
-    "source": "https://www.heroku.com/"
-  },
-  "org:heron-data/heron-data": {
-    "ref": "org:heron-data/heron-data",
-    "slug": "heron-data",
-    "displayName": "Heron Data",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.herondata.io/privacy-policy",
-    "origin": "official",
-    "source": "https://www.herondata.io/"
   },
   "org:hexgrad/hexgrad": {
     "ref": "org:hexgrad/hexgrad",
@@ -27972,17 +30590,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://huggingface.co/HiDream-ai"
   },
-  "org:hindsight-ai/hindsight-ai": {
-    "ref": "org:hindsight-ai/hindsight-ai",
-    "slug": "hindsight-ai",
-    "displayName": "Hindsight AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://huggingface.co/hindsight-ai",
-    "origin": "official",
-    "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/6942824aae61174f6f4e5d05/0qRfDLkeUbXPwQVj_kok6.png"
-  },
   "org:hippocraticai/hippocraticai": {
     "ref": "org:hippocraticai/hippocraticai",
     "slug": "hippocraticai",
@@ -27993,17 +30600,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://hippocraticai.com/privacy-policy/",
     "origin": "official",
     "source": "https://hippocraticai.com/wp-content/uploads/2025/09/hippocratic-favicon.png"
-  },
-  "org:hive/hive": {
-    "ref": "org:hive/hive",
-    "slug": "hive",
-    "displayName": "Hive",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://thehive.ai/",
-    "origin": "official",
-    "source": "https://thehive.ai/"
   },
   "org:hku-nlp/hku-nlp": {
     "ref": "org:hku-nlp/hku-nlp",
@@ -28016,17 +30612,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://nlp.cs.hku.hk/"
   },
-  "org:hon9kon9ize/hon9kon9ize": {
-    "ref": "org:hon9kon9ize/hon9kon9ize",
-    "slug": "hon9kon9ize",
-    "displayName": "Hon9kon9ize",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://hon9kon9ize.com/",
-    "origin": "official",
-    "source": "https://hon9kon9ize.com/logo.svg"
-  },
   "org:hustvl/hustvl": {
     "ref": "org:hustvl/hustvl",
     "slug": "hustvl",
@@ -28038,17 +30623,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://github.com/hustvl"
   },
-  "org:hyperbrowser/hyperbrowser": {
-    "ref": "org:hyperbrowser/hyperbrowser",
-    "slug": "hyperbrowser",
-    "displayName": "Hyperbrowser",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.hyperbrowser.ai/",
-    "origin": "official",
-    "source": "https://www.hyperbrowser.ai/"
-  },
   "org:iapp/iapp": {
     "ref": "org:iapp/iapp",
     "slug": "iapp",
@@ -28059,17 +30633,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://iapp.co.th/",
     "origin": "official",
     "source": "https://iapp.co.th/"
-  },
-  "org:iceye/iceye": {
-    "ref": "org:iceye/iceye",
-    "slug": "iceye",
-    "displayName": "ICEYE",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.iceye.com/website-privacy-notice",
-    "origin": "official",
-    "source": "https://www.iceye.com"
   },
   "org:idea-research/idea-research": {
     "ref": "org:idea-research/idea-research",
@@ -28104,39 +30667,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://imageomics.org/"
   },
-  "org:imgix/imgix": {
-    "ref": "org:imgix/imgix",
-    "slug": "imgix",
-    "displayName": "imgix",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.imgix.com/",
-    "origin": "official",
-    "source": "https://cdn.prod.website-files.com/6705f4b15aee7ca914fff083/6998efdef585d66c9d24553c_favicon-ico.png"
-  },
-  "org:indico-data/indico-data": {
-    "ref": "org:indico-data/indico-data",
-    "slug": "indico-data",
-    "displayName": "Indico Data",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://indicodata.ai/",
-    "origin": "official",
-    "source": "https://indicodata.ai/"
-  },
-  "org:indigenius/indigenius": {
-    "ref": "org:indigenius/indigenius",
-    "slug": "indigenius",
-    "displayName": "Indigenius AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://indigenius.ai/",
-    "origin": "official",
-    "source": "https://indigenius.ai/assets/images/indigenious-favicon.png"
-  },
   "org:indobenchmark/indobenchmark": {
     "ref": "org:indobenchmark/indobenchmark",
     "slug": "indobenchmark",
@@ -28158,28 +30688,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://huggingface.co/indonesian-nlp",
     "origin": "official",
     "source": "https://huggingface.co/indonesian-nlp"
-  },
-  "org:insait/insait": {
-    "ref": "org:insait/insait",
-    "slug": "insait",
-    "displayName": "INSAIT",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://insait.ai/",
-    "origin": "official",
-    "source": "https://insait.ai/"
-  },
-  "org:inspatio/inspatio": {
-    "ref": "org:inspatio/inspatio",
-    "slug": "inspatio",
-    "displayName": "InSpatio",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.inspatio.com/",
-    "origin": "official",
-    "source": "https://www.inspatio.com/"
   },
   "org:intfloat/intfloat": {
     "ref": "org:intfloat/intfloat",
@@ -28269,28 +30777,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://kb-labb.github.io/"
   },
-  "org:kinit/kinit": {
-    "ref": "org:kinit/kinit",
-    "slug": "kinit",
-    "displayName": "Kempelen Institute of Intelligent Technologies",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://kinit.sk/",
-    "origin": "official",
-    "source": "https://kinit.sk/"
-  },
-  "org:kittenml/kittenml": {
-    "ref": "org:kittenml/kittenml",
-    "slug": "kittenml",
-    "displayName": "KittenML",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://kittenml.com/",
-    "origin": "official",
-    "source": "https://kittenml.com/assets/images/kittenml-mark.svg"
-  },
   "org:koboldai/koboldai": {
     "ref": "org:koboldai/koboldai",
     "slug": "koboldai",
@@ -28301,61 +30787,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://koboldai.com/",
     "origin": "official",
     "source": "https://koboldai.com/assets/images/favicon.png"
-  },
-  "org:kotoba-technologies/kotoba-technologies": {
-    "ref": "org:kotoba-technologies/kotoba-technologies",
-    "slug": "kotoba-technologies",
-    "displayName": "Kotoba Technologies",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://dashboard.kotobatech.ai/terms_en.html",
-    "origin": "official",
-    "source": "https://framerusercontent.com/images/jacN9mY5treZVQ5rztj0pqRk04.png"
-  },
-  "org:krafton/krafton": {
-    "ref": "org:krafton/krafton",
-    "slug": "krafton",
-    "displayName": "KRAFTON AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://github.com/krafton-ai",
-    "origin": "official",
-    "source": "https://huggingface.co/KRAFTON"
-  },
-  "org:krutrim/krutrim": {
-    "ref": "org:krutrim/krutrim",
-    "slug": "krutrim",
-    "displayName": "Ola Krutrim",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://huggingface.co/krutrim-ai-labs",
-    "origin": "official",
-    "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/679e056019b9b76439a55a33/xJACZDT7g3veiRGBvfXOK.png"
-  },
-  "org:kt/kt": {
-    "ref": "org:kt/kt",
-    "slug": "kt",
-    "displayName": "KT (K-intelligence)",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://corp.kt.com/eng/",
-    "origin": "official",
-    "source": "https://corp.kt.com/eng/"
-  },
-  "org:latent-labs/latent-labs": {
-    "ref": "org:latent-labs/latent-labs",
-    "slug": "latent-labs",
-    "displayName": "Latent Labs",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.latentlabs.com/terms-and-conditions/",
-    "origin": "official",
-    "source": "https://www.latentlabs.com/"
   },
   "org:lazarusnlp/lazarusnlp": {
     "ref": "org:lazarusnlp/lazarusnlp",
@@ -28401,61 +30832,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://lenguajenatural.ai/"
   },
-  "org:leonardo/leonardo": {
-    "ref": "org:leonardo/leonardo",
-    "slug": "leonardo",
-    "displayName": "Leonardo.Ai",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://docs.leonardo.ai/docs/pricing-and-plans-faq.md",
-    "origin": "official",
-    "source": "https://docs.leonardo.ai/docs/getting-started.md"
-  },
-  "org:lets-enhance/lets-enhance": {
-    "ref": "org:lets-enhance/lets-enhance",
-    "slug": "lets-enhance",
-    "displayName": "Let's Enhance",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://letsenhance.io/",
-    "origin": "official",
-    "source": "https://letsenhance.io/"
-  },
-  "org:lightwheel/lightwheel": {
-    "ref": "org:lightwheel/lightwheel",
-    "slug": "lightwheel",
-    "displayName": "Lightwheel AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://lightwheel.ai/",
-    "origin": "official",
-    "source": "https://lightwheel.ai/"
-  },
-  "org:limx-dynamics/limx-dynamics": {
-    "ref": "org:limx-dynamics/limx-dynamics",
-    "slug": "limx-dynamics",
-    "displayName": "LimX Dynamics",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.limxdynamics.com/en",
-    "origin": "official",
-    "source": "https://www.limxdynamics.com/en"
-  },
-  "org:luminance/luminance": {
-    "ref": "org:luminance/luminance",
-    "slug": "luminance",
-    "displayName": "Luminance",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.luminance.com/legal",
-    "origin": "official",
-    "source": "https://www.luminance.com"
-  },
   "org:lumiopen/lumiopen": {
     "ref": "org:lumiopen/lumiopen",
     "slug": "lumiopen",
@@ -28466,28 +30842,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://lumi-supercomputer.eu/",
     "origin": "official",
     "source": "https://lumi-supercomputer.eu/"
-  },
-  "org:ly-corp/ly-corp": {
-    "ref": "org:ly-corp/ly-corp",
-    "slug": "ly-corp",
-    "displayName": "LY Corporation",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.lycorp.co.jp/en/",
-    "origin": "official",
-    "source": "https://www.lycorp.co.jp/en/"
-  },
-  "org:magicpath/magicpath": {
-    "ref": "org:magicpath/magicpath",
-    "slug": "magicpath",
-    "displayName": "MagicPath",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.magicpath.ai/",
-    "origin": "official",
-    "source": "https://tryjuice.ai/brand/juice-mark.svg"
   },
   "org:malaysia-ai/malaysia-ai": {
     "ref": "org:malaysia-ai/malaysia-ai",
@@ -28533,17 +30887,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://mcgill-nlp.github.io/"
   },
-  "org:mem0/mem0": {
-    "ref": "org:mem0/mem0",
-    "slug": "mem0",
-    "displayName": "Mem0",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://mem0.ai/",
-    "origin": "official",
-    "source": "https://mem0.ai/"
-  },
   "org:meralion/meralion": {
     "ref": "org:meralion/meralion",
     "slug": "meralion",
@@ -28577,17 +30920,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://github.com/MilaNLProc"
   },
-  "org:mixedbread/mixedbread": {
-    "ref": "org:mixedbread/mixedbread",
-    "slug": "mixedbread",
-    "displayName": "Mixedbread",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.mixedbread.com/pages/terms",
-    "origin": "official",
-    "source": "https://www.mixedbread.com/"
-  },
   "org:mlx-community/mlx-community": {
     "ref": "org:mlx-community/mlx-community",
     "slug": "mlx-community",
@@ -28599,17 +30931,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/623c830997ddced06d78699b/3qTjC7d3YFCJTwpxd2noq.png"
   },
-  "org:modulate/modulate": {
-    "ref": "org:modulate/modulate",
-    "slug": "modulate",
-    "displayName": "Modulate",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.modulate.ai/",
-    "origin": "official",
-    "source": "https://cdn.prod.website-files.com/67ed675f8e30d86d14c51adb/6b20066e497e5f86e7e0b11e_Favicon%20-%2032%20%C3%97%2032.png"
-  },
   "org:moonshine-ai/moonshine-ai": {
     "ref": "org:moonshine-ai/moonshine-ai",
     "slug": "moonshine-ai",
@@ -28620,28 +30941,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://github.com/moonshine-ai/moonshine/blob/main/LICENSE",
     "origin": "official",
     "source": "https://moonshine.ai/assets/favicon.png"
-  },
-  "org:msingiai/msingiai": {
-    "ref": "org:msingiai/msingiai",
-    "slug": "msingiai",
-    "displayName": "MsingiAI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.msingiai.com/",
-    "origin": "official",
-    "source": "https://www.msingiai.com/favicon.ico"
-  },
-  "org:mux/mux": {
-    "ref": "org:mux/mux",
-    "slug": "mux",
-    "displayName": "Mux",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.mux.com/",
-    "origin": "official",
-    "source": "https://www.mux.com/icon-pwu6ef.svg?icon.302p-5ql3kvw_.svg"
   },
   "org:namaa-space/namaa-space": {
     "ref": "org:namaa-space/namaa-space",
@@ -28675,17 +30974,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://huggingface.co/NCAIR1",
     "origin": "official",
     "source": "https://huggingface.co/NCAIR1"
-  },
-  "org:neon/neon": {
-    "ref": "org:neon/neon",
-    "slug": "neon",
-    "displayName": "Neon",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://neon.com/",
-    "origin": "official",
-    "source": "https://neon.com/favicon/favicon.svg"
   },
   "org:neoquasar/neoquasar": {
     "ref": "org:neoquasar/neoquasar",
@@ -28731,28 +31019,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://www.neurala.com/"
   },
-  "org:neuralk-ai/neuralk-ai": {
-    "ref": "org:neuralk-ai/neuralk-ai",
-    "slug": "neuralk-ai",
-    "displayName": "Neuralk-AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.neuralk.ai/terms-conditions",
-    "origin": "official",
-    "source": "https://cdn.prod.website-files.com/69ba8904321d710987dcaa88/69ce20e2010c2cab22c0cf86_neuralk-favicon.png"
-  },
-  "org:niantic-spatial/niantic-spatial": {
-    "ref": "org:niantic-spatial/niantic-spatial",
-    "slug": "niantic-spatial",
-    "displayName": "Niantic Spatial",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.nianticspatial.com/",
-    "origin": "official",
-    "source": "https://www.nianticspatial.com/"
-  },
   "org:nlpai-lab/nlpai-lab": {
     "ref": "org:nlpai-lab/nlpai-lab",
     "slug": "nlpai-lab",
@@ -28763,17 +31029,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://nlp.korea.ac.kr/",
     "origin": "official",
     "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/647731f32573014e9544a93c/daQvS1iSNYvaW34B0lp3z.png"
-  },
-  "org:noaa/noaa": {
-    "ref": "org:noaa/noaa",
-    "slug": "noaa",
-    "displayName": "NOAA",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.noaa.gov/",
-    "origin": "official",
-    "source": "https://www.noaa.gov/"
   },
   "org:novasky/novasky": {
     "ref": "org:novasky/novasky",
@@ -28797,28 +31052,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://speech.ee.ntu.edu.tw/"
   },
-  "org:numind/numind": {
-    "ref": "org:numind/numind",
-    "slug": "numind",
-    "displayName": "NuMind",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://numind.ai/",
-    "origin": "official",
-    "source": "https://numind.ai/"
-  },
-  "org:nums-ai/nums-ai": {
-    "ref": "org:nums-ai/nums-ai",
-    "slug": "nums-ai",
-    "displayName": "Nums AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://nums.world/",
-    "origin": "official",
-    "source": "https://nums.world/assets/nums-mark.png"
-  },
   "org:ocr-space/ocr-space": {
     "ref": "org:ocr-space/ocr-space",
     "slug": "ocr-space",
@@ -28830,17 +31063,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://ocr.space/"
   },
-  "org:odyssey/odyssey": {
-    "ref": "org:odyssey/odyssey",
-    "slug": "odyssey",
-    "displayName": "Odyssey",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://odyssey.systems/legal",
-    "origin": "official",
-    "source": "https://odyssey.systems/"
-  },
   "org:oncilla-ai/oncilla-ai": {
     "ref": "org:oncilla-ai/oncilla-ai",
     "slug": "oncilla-ai",
@@ -28851,28 +31073,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://oncillaai.com/",
     "origin": "official",
     "source": "https://oncillaai.com/assets/img/oncilla-mark.png"
-  },
-  "org:opendatalab/opendatalab": {
-    "ref": "org:opendatalab/opendatalab",
-    "slug": "opendatalab",
-    "displayName": "OpenDataLab",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://opendatalab.com/",
-    "origin": "official",
-    "source": "https://webpub.shlab.tech/dps/opendatalab-web/xlab_v5.2103/xlab.svg"
-  },
-  "org:openevidence/openevidence": {
-    "ref": "org:openevidence/openevidence",
-    "slug": "openevidence",
-    "displayName": "OpenEvidence",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.openevidence.com/policies/terms",
-    "origin": "official",
-    "source": "https://www.openevidence.com/favicon.ico"
   },
   "org:openformosa/openformosa": {
     "ref": "org:openformosa/openformosa",
@@ -28907,28 +31107,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/64006c09330a45b03605bba3/FvdxiTkTqH8rKDOzGZGUE.jpeg"
   },
-  "org:openmed/openmed": {
-    "ref": "org:openmed/openmed",
-    "slug": "openmed",
-    "displayName": "OpenMed",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://huggingface.co/OpenMed",
-    "origin": "official",
-    "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/5fd5e18a90b6dc4633f6d292/qWeFUOCMgN4q-ET102lRZ.png"
-  },
-  "org:openmoss/openmoss": {
-    "ref": "org:openmoss/openmoss",
-    "slug": "openmoss",
-    "displayName": "OpenMOSS",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://github.com/OpenMOSS",
-    "origin": "official",
-    "source": "https://github.com/OpenMOSS"
-  },
   "org:openvla/openvla": {
     "ref": "org:openvla/openvla",
     "slug": "openvla",
@@ -28940,39 +31118,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://avatars.githubusercontent.com/u/168038499?v=4"
   },
-  "org:opus-clip/opus-clip": {
-    "ref": "org:opus-clip/opus-clip",
-    "slug": "opus-clip",
-    "displayName": "OpusClip",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.opus.pro/",
-    "origin": "official",
-    "source": "https://www.opus.pro/"
-  },
-  "org:ornl/ornl": {
-    "ref": "org:ornl/ornl",
-    "slug": "ornl",
-    "displayName": "Oak Ridge National Laboratory",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.ornl.gov/notice-nondiscrimination-and-accessibility-requirements/",
-    "origin": "official",
-    "source": "https://www.ornl.gov/"
-  },
-  "org:orq-ai/orq-ai": {
-    "ref": "org:orq-ai/orq-ai",
-    "slug": "orq-ai",
-    "displayName": "Orq.ai",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://orq.ai/",
-    "origin": "official",
-    "source": "https://framerusercontent.com/images/LNgdjkOKmJbEFGij0EjEPHDLI.svg"
-  },
   "org:oute-ai/oute-ai": {
     "ref": "org:oute-ai/oute-ai",
     "slug": "oute-ai",
@@ -28983,17 +31128,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://github.com/edwko/OuteTTS/blob/main/LICENSE",
     "origin": "official",
     "source": "https://huggingface.co/OuteAI"
-  },
-  "org:overjet/overjet": {
-    "ref": "org:overjet/overjet",
-    "slug": "overjet",
-    "displayName": "Overjet",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.overjet.com/",
-    "origin": "official",
-    "source": "https://www.overjet.com/"
   },
   "org:paige-ai/paige-ai": {
     "ref": "org:paige-ai/paige-ai",
@@ -29017,17 +31151,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://www.palladyneai.com/"
   },
-  "org:parascript/parascript": {
-    "ref": "org:parascript/parascript",
-    "slug": "parascript",
-    "displayName": "Parascript",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.parascript.com/",
-    "origin": "official",
-    "source": "https://www.parascript.com/"
-  },
   "org:parashift/parashift": {
     "ref": "org:parashift/parashift",
     "slug": "parashift",
@@ -29038,17 +31161,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://parashift.ai/en/",
     "origin": "official",
     "source": "https://parashift.ai/en/"
-  },
-  "org:periodic/periodic": {
-    "ref": "org:periodic/periodic",
-    "slug": "periodic",
-    "displayName": "Periodic Labs",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://periodic.com/",
-    "origin": "official",
-    "source": "https://framerusercontent.com/images/YQP9pmvqJp9zbLVAiY4KdsHfIs.png"
   },
   "org:pewdiepie/pewdiepie": {
     "ref": "org:pewdiepie/pewdiepie",
@@ -29072,17 +31184,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://github.com/Physical-Intelligence/openpi"
   },
-  "org:picovoice/picovoice": {
-    "ref": "org:picovoice/picovoice",
-    "slug": "picovoice",
-    "displayName": "Picovoice",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://picovoice.ai/docs/terms-of-use/",
-    "origin": "official",
-    "source": "https://picovoice.ai/"
-  },
   "org:pixelcut/pixelcut": {
     "ref": "org:pixelcut/pixelcut",
     "slug": "pixelcut",
@@ -29093,17 +31194,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://www.pixelcut.ai/",
     "origin": "official",
     "source": "https://www.pixelcut.ai/"
-  },
-  "org:plivo/plivo": {
-    "ref": "org:plivo/plivo",
-    "slug": "plivo",
-    "displayName": "Plivo",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.plivo.com/",
-    "origin": "official",
-    "source": "https://www.plivo.com/favicon/favicon.svg"
   },
   "org:pllum/pllum": {
     "ref": "org:pllum/pllum",
@@ -29116,50 +31206,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://www.pllum.org.pl/"
   },
-  "org:primeintellect/primeintellect": {
-    "ref": "org:primeintellect/primeintellect",
-    "slug": "primeintellect",
-    "displayName": "Prime Intellect",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.primeintellect.ai/",
-    "origin": "official",
-    "source": "https://www.primeintellect.ai/backgrounds/refactor/logo.svg"
-  },
-  "org:prior-labs/prior-labs": {
-    "ref": "org:prior-labs/prior-labs",
-    "slug": "prior-labs",
-    "displayName": "Prior Labs",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://priorlabs.ai/general-terms-and-conditions",
-    "origin": "official",
-    "source": "https://priorlabs.ai/cms/media/093a22f9daad9757-68f9e6d90ba1338183db1177_b-1.svg"
-  },
-  "org:prosusai/prosusai": {
-    "ref": "org:prosusai/prosusai",
-    "slug": "prosusai",
-    "displayName": "Prosus AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://github.com/ProsusAI/finBERT",
-    "origin": "official",
-    "source": "https://github.com/ProsusAI/finBERT"
-  },
-  "org:protectai/protectai": {
-    "ref": "org:protectai/protectai",
-    "slug": "protectai",
-    "displayName": "Protect AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.paloaltonetworks.com/legal-notices/terms-of-use",
-    "origin": "official",
-    "source": "https://www.paloaltonetworks.com/ai-security/prisma-airs"
-  },
   "org:protonx/protonx": {
     "ref": "org:protonx/protonx",
     "slug": "protonx",
@@ -29170,28 +31216,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://protonx.co/",
     "origin": "official",
     "source": "https://protonx.co/"
-  },
-  "org:publicai/publicai": {
-    "ref": "org:publicai/publicai",
-    "slug": "publicai",
-    "displayName": "Public AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://publicai.co/",
-    "origin": "official",
-    "source": "https://publicai.co/favicon.ico"
-  },
-  "org:pyannote/pyannote": {
-    "ref": "org:pyannote/pyannote",
-    "slug": "pyannote",
-    "displayName": "pyannoteAI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.pyannote.ai/privacy-policy",
-    "origin": "official",
-    "source": "https://docs.pyannote.ai/favicon.svg"
   },
   "org:pysentimiento/pysentimiento": {
     "ref": "org:pysentimiento/pysentimiento",
@@ -29215,28 +31239,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://avatars.githubusercontent.com/u/4082929?v=4"
   },
-  "org:quantexa/quantexa": {
-    "ref": "org:quantexa/quantexa",
-    "slug": "quantexa",
-    "displayName": "Quantexa",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.quantexa.com/",
-    "origin": "official",
-    "source": "https://www.quantexa.com/"
-  },
-  "org:remotion/remotion": {
-    "ref": "org:remotion/remotion",
-    "slug": "remotion",
-    "displayName": "Remotion",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.remotion.dev/",
-    "origin": "official",
-    "source": "https://www.remotion.dev/img/logo-small.png"
-  },
   "org:requesty/requesty": {
     "ref": "org:requesty/requesty",
     "slug": "requesty",
@@ -29247,61 +31249,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://www.requesty.ai/terms",
     "origin": "official",
     "source": "https://www.requesty.ai/icon.png"
-  },
-  "org:ricursive-intelligence/ricursive-intelligence": {
-    "ref": "org:ricursive-intelligence/ricursive-intelligence",
-    "slug": "ricursive-intelligence",
-    "displayName": "Ricursive Intelligence",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.ricursive.com/ripple",
-    "origin": "official",
-    "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/6a050582fa92afcd53714245/NsbOPEPpqLuSzDIpl5Xm7.png"
-  },
-  "org:riken/riken": {
-    "ref": "org:riken/riken",
-    "slug": "riken",
-    "displayName": "RIKEN R-CCS",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.riken.jp/en/privacy/",
-    "origin": "official",
-    "source": "https://www.riken.jp/en/"
-  },
-  "org:rime/rime": {
-    "ref": "org:rime/rime",
-    "slug": "rime",
-    "displayName": "Rime",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.rime.ai/terms",
-    "origin": "official",
-    "source": "https://docs.rime.ai/favicon.svg"
-  },
-  "org:river-ai/river-ai": {
-    "ref": "org:river-ai/river-ai",
-    "slug": "river-ai",
-    "displayName": "River AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://river.ai/terms-of-service",
-    "origin": "official",
-    "source": "https://river.ai/"
-  },
-  "org:robbyant/robbyant": {
-    "ref": "org:robbyant/robbyant",
-    "slug": "robbyant",
-    "displayName": "Robbyant",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://technology.robbyant.com/",
-    "origin": "official",
-    "source": "https://avatars.githubusercontent.com/u/212647524?v=4"
   },
   "org:salk-institute/salk-institute": {
     "ref": "org:salk-institute/salk-institute",
@@ -29314,17 +31261,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://www.salk.edu/"
   },
-  "org:sanas/sanas": {
-    "ref": "org:sanas/sanas",
-    "slug": "sanas",
-    "displayName": "Sanas",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.sanas.ai/",
-    "origin": "official",
-    "source": "https://www.sanas.ai/"
-  },
   "org:sarahai/sarahai": {
     "ref": "org:sarahai/sarahai",
     "slug": "sarahai",
@@ -29335,28 +31271,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://huggingface.co/sarahai",
     "origin": "official",
     "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/65705c943100d869213eacfc/Gdktg8M5bgOy7V1SPRXun.jpeg"
-  },
-  "org:scaledown/scaledown": {
-    "ref": "org:scaledown/scaledown",
-    "slug": "scaledown",
-    "displayName": "ScaleDown",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://scaledown.ai/",
-    "origin": "official",
-    "source": "https://docs.scaledown.ai/introduction"
-  },
-  "org:scraperapi/scraperapi": {
-    "ref": "org:scraperapi/scraperapi",
-    "slug": "scraperapi",
-    "displayName": "ScraperAPI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.scraperapi.com/",
-    "origin": "official",
-    "source": "https://www.scraperapi.com/wp-content/uploads/scraperapi-logo.svg"
   },
   "org:sea-ai-lab/sea-ai-lab": {
     "ref": "org:sea-ai-lab/sea-ai-lab",
@@ -29402,17 +31316,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://shisa.ai/favicon.png"
   },
-  "org:shotstack/shotstack": {
-    "ref": "org:shotstack/shotstack",
-    "slug": "shotstack",
-    "displayName": "Shotstack",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://shotstack.io/",
-    "origin": "official",
-    "source": "https://shotstack.io/apple-touch-icon.png"
-  },
   "org:silma-ai/silma-ai": {
     "ref": "org:silma-ai/silma-ai",
     "slug": "silma-ai",
@@ -29446,17 +31349,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://www.skyvern.com/favicon-32x32.png"
   },
-  "org:socure/socure": {
-    "ref": "org:socure/socure",
-    "slug": "socure",
-    "displayName": "Socure",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.socure.com/terms-of-service",
-    "origin": "official",
-    "source": "https://www.socure.com"
-  },
   "org:soul-ai-lab/soul-ai-lab": {
     "ref": "org:soul-ai-lab/soul-ai-lab",
     "slug": "soul-ai-lab",
@@ -29467,17 +31359,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://github.com/Soul-AILab/SoulX-Podcast/blob/main/LICENSE",
     "origin": "official",
     "source": "https://huggingface.co/Soul-AILab"
-  },
-  "org:soundhound/soundhound": {
-    "ref": "org:soundhound/soundhound",
-    "slug": "soundhound",
-    "displayName": "SoundHound AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.soundhound.com/terms-of-service",
-    "origin": "official",
-    "source": "https://www.soundhound.com/"
   },
   "org:spaitial/spaitial": {
     "ref": "org:spaitial/spaitial",
@@ -29512,39 +31393,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://sqwish.ai/assets/sqwish-q.png"
   },
-  "org:stack-ai/stack-ai": {
-    "ref": "org:stack-ai/stack-ai",
-    "slug": "stack-ai",
-    "displayName": "StackAI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.stackai.com/",
-    "origin": "official",
-    "source": "https://www.stackai.com/"
-  },
-  "org:steel-dev/steel-dev": {
-    "ref": "org:steel-dev/steel-dev",
-    "slug": "steel-dev",
-    "displayName": "Steel",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://steel.dev/",
-    "origin": "official",
-    "source": "https://steel.dev/"
-  },
-  "org:studio-ousia/studio-ousia": {
-    "ref": "org:studio-ousia/studio-ousia",
-    "slug": "studio-ousia",
-    "displayName": "Studio Ousia",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.ousia.jp/en/",
-    "origin": "official",
-    "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/61ac8f8a00d01045fca0ad2f/nW40zEtsCHv1SPJ5xsyPL.jpeg"
-  },
   "org:styletts/styletts": {
     "ref": "org:styletts/styletts",
     "slug": "styletts",
@@ -29566,17 +31414,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://subtlemedical.com/",
     "origin": "official",
     "source": "https://subtlemedical.com/"
-  },
-  "org:sumsub/sumsub": {
-    "ref": "org:sumsub/sumsub",
-    "slug": "sumsub",
-    "displayName": "Sumsub",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://sumsub.com/terms-and-conditions/",
-    "origin": "official",
-    "source": "https://sumsub.com"
   },
   "org:swivid/swivid": {
     "ref": "org:swivid/swivid",
@@ -29600,28 +31437,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://synexa.ai/favicon.ico"
   },
-  "org:synopsys-ai/synopsys-ai": {
-    "ref": "org:synopsys-ai/synopsys-ai",
-    "slug": "synopsys-ai",
-    "displayName": "Synopsys AI",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.synopsys.com/ai.html",
-    "origin": "official",
-    "source": "https://www.synopsys.com/ai.html"
-  },
-  "org:t-tech/t-tech": {
-    "ref": "org:t-tech/t-tech",
-    "slug": "t-tech",
-    "displayName": "T-Tech (T-Bank AI)",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://huggingface.co/t-tech",
-    "origin": "official",
-    "source": "https://huggingface.co/t-tech"
-  },
   "org:taide/taide": {
     "ref": "org:taide/taide",
     "slug": "taide",
@@ -29644,17 +31459,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://cdn02.teleai.com.cn/ssr_static/img/logo-mark.8dnLBbug.svg"
   },
-  "org:telnyx/telnyx": {
-    "ref": "org:telnyx/telnyx",
-    "slug": "telnyx",
-    "displayName": "Telnyx",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://telnyx.com/",
-    "origin": "official",
-    "source": "https://telnyx.com/favicon.ico"
-  },
   "org:ten-framework/ten-framework": {
     "ref": "org:ten-framework/ten-framework",
     "slug": "ten-framework",
@@ -29665,17 +31469,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://theten.ai",
     "origin": "official",
     "source": "https://avatars.githubusercontent.com/u/113095513?v=4"
-  },
-  "org:thomson-reuters/thomson-reuters": {
-    "ref": "org:thomson-reuters/thomson-reuters",
-    "slug": "thomson-reuters",
-    "displayName": "Thomson Reuters",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.thomsonreuters.com/en/terms-of-use",
-    "origin": "official",
-    "source": "https://www.thomsonreuters.com/en"
   },
   "org:thuml/thuml": {
     "ref": "org:thuml/thuml",
@@ -29688,28 +31481,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://github.com/thuml"
   },
-  "org:tilde/tilde": {
-    "ref": "org:tilde/tilde",
-    "slug": "tilde",
-    "displayName": "Tilde",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://tilde.ai/",
-    "origin": "official",
-    "source": "https://tilde.ai/"
-  },
-  "org:tng-tech/tng-tech": {
-    "ref": "org:tng-tech/tng-tech",
-    "slug": "tng-tech",
-    "displayName": "TNG Technology Consulting",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.tngtech.com/en/imprint/",
-    "origin": "official",
-    "source": "https://www.tngtech.com/en/"
-  },
   "org:tokenaii/tokenaii": {
     "ref": "org:tokenaii/tokenaii",
     "slug": "tokenaii",
@@ -29720,17 +31491,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://tokenai.technology/",
     "origin": "official",
     "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/6724e19d06e35dc6445dbe69/CecDc1P6VhAuSRcFIoyg4.png"
-  },
-  "org:trigger-dev/trigger-dev": {
-    "ref": "org:trigger-dev/trigger-dev",
-    "slug": "trigger-dev",
-    "displayName": "Trigger.dev",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://trigger.dev/",
-    "origin": "official",
-    "source": "https://trigger.dev/favicon.ico"
   },
   "org:tu-munich-ai/tu-munich-ai": {
     "ref": "org:tu-munich-ai/tu-munich-ai",
@@ -29754,17 +31514,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://avatars.githubusercontent.com/u/92631394?v=4"
   },
-  "org:turkcell/turkcell": {
-    "ref": "org:turkcell/turkcell",
-    "slug": "turkcell",
-    "displayName": "Turkcell",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.turkcell.com.tr/hakkimizda/gizlilik-ve-guvenlik",
-    "origin": "official",
-    "source": "https://www.turkcell.com.tr/hakkimizda/genel-bakis"
-  },
   "org:turku-nlp/turku-nlp": {
     "ref": "org:turku-nlp/turku-nlp",
     "slug": "turku-nlp",
@@ -29787,28 +31536,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://www.uberduck.ai/"
   },
-  "org:unbabel/unbabel": {
-    "ref": "org:unbabel/unbabel",
-    "slug": "unbabel",
-    "displayName": "Unbabel",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://unbabel.com/",
-    "origin": "official",
-    "source": "https://unbabel.com/"
-  },
-  "org:utopai-studios/utopai-studios": {
-    "ref": "org:utopai-studios/utopai-studios",
-    "slug": "utopai-studios",
-    "displayName": "Utopai Studios",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://utopaix.video/terms",
-    "origin": "official",
-    "source": "https://utopaix.video/"
-  },
   "org:uzhi-ai/uzhi-ai": {
     "ref": "org:uzhi-ai/uzhi-ai",
     "slug": "uzhi-ai",
@@ -29820,17 +31547,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://github.com/Uzhi-AI"
   },
-  "org:varjo-teleport/varjo-teleport": {
-    "ref": "org:varjo-teleport/varjo-teleport",
-    "slug": "varjo-teleport",
-    "displayName": "Varjo Teleport",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://get.teleport.varjo.com/",
-    "origin": "official",
-    "source": "https://get.teleport.varjo.com/"
-  },
   "org:vectara/vectara": {
     "ref": "org:vectara/vectara",
     "slug": "vectara",
@@ -29841,17 +31557,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://www.vectara.com/legal/terms-of-service",
     "origin": "official",
     "source": "https://www.vectara.com/"
-  },
-  "org:veryfi/veryfi": {
-    "ref": "org:veryfi/veryfi",
-    "slug": "veryfi",
-    "displayName": "Veryfi",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.veryfi.com/",
-    "origin": "official",
-    "source": "https://www.veryfi.com/"
   },
   "org:vidore/vidore": {
     "ref": "org:vidore/vidore",
@@ -29875,39 +31580,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "origin": "official",
     "source": "https://visai.ai/"
   },
-  "org:voice-ai/voice-ai": {
-    "ref": "org:voice-ai/voice-ai",
-    "slug": "voice-ai",
-    "displayName": "Voice.ai",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://voice.ai/",
-    "origin": "official",
-    "source": "https://voice.ai/"
-  },
-  "org:voltage-park/voltage-park": {
-    "ref": "org:voltage-park/voltage-park",
-    "slug": "voltage-park",
-    "displayName": "Voltage Park",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://voltagepark.com/",
-    "origin": "official",
-    "source": "https://voltagepark.com/"
-  },
-  "org:waymo/waymo": {
-    "ref": "org:waymo/waymo",
-    "slug": "waymo",
-    "displayName": "Waymo",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://waymo.com/terms/",
-    "origin": "official",
-    "source": "https://waymo.com/"
-  },
   "org:wayve/wayve": {
     "ref": "org:wayve/wayve",
     "slug": "wayve",
@@ -29918,28 +31590,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://arxiv.org/abs/2503.20523",
     "origin": "official",
     "source": "https://arxiv.org/abs/2503.20523"
-  },
-  "org:weaviate/weaviate": {
-    "ref": "org:weaviate/weaviate",
-    "slug": "weaviate",
-    "displayName": "Weaviate",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://weaviate.io",
-    "origin": "official",
-    "source": "https://avatars.githubusercontent.com/u/37794290?v=4"
-  },
-  "org:wellsaid/wellsaid": {
-    "ref": "org:wellsaid/wellsaid",
-    "slug": "wellsaid",
-    "displayName": "WellSaid",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://www.wellsaid.io/terms-of-use",
-    "origin": "official",
-    "source": "https://www.wellsaid.io/"
   },
   "org:weride/weride": {
     "ref": "org:weride/weride",
@@ -29962,28 +31612,6 @@ export const COMPLIANCE_BY_REF: Readonly<Record<string, NonAllowedComplianceEntr
     "rightsUrl": "https://huggingface.co/WhereIsAI",
     "origin": "official",
     "source": "https://avatars.githubusercontent.com/u/150351618"
-  },
-  "org:white-circle/white-circle": {
-    "ref": "org:white-circle/white-circle",
-    "slug": "white-circle",
-    "displayName": "White Circle",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://whitecircle.com/",
-    "origin": "official",
-    "source": "https://whitecircle.com/"
-  },
-  "org:zoo-cad/zoo-cad": {
-    "ref": "org:zoo-cad/zoo-cad",
-    "slug": "zoo-cad",
-    "displayName": "Zoo",
-    "allowed": false,
-    "redistribution": "linkOnly",
-    "license": null,
-    "rightsUrl": "https://zoo.dev/terms-and-conditions",
-    "origin": "official",
-    "source": "https://zoo.dev"
   }
 };
 
@@ -30025,6 +31653,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "aionlabs": "aion-labs",
   "aleph alpha": "aleph-alpha",
   "alephalpha": "aleph-alpha",
+  "alibaba accio": "accio",
   "alibaba cloud": "alibabacloud",
   "alibaba cloud model studio (bailian)": "bailian",
   "alibaba-alibaba-cloud": "alibabacloud",
@@ -30035,6 +31664,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "alibaba-qwen": "qwen",
   "alibaba-token-plan": "alibaba",
   "alibaba-token-plan-cn": "alibaba",
+  "alibaba/accio": "accio",
   "alibaba/alibaba-cloud": "alibabacloud",
   "alibaba/bailian": "bailian",
   "alibaba/qwen": "qwen",
@@ -30049,6 +31679,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "allen institute": "allen-institute-cell",
   "allen institute for ai (ai2)": "allenai",
   "allen-ai": "allenai",
+  "altos labs": "altos-labs",
   "amazon": "aws",
   "amazon bedrock": "bedrock",
   "amazon nova": "nova",
@@ -30059,6 +31690,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "amazon/aws": "aws",
   "amazon/bedrock": "bedrock",
   "amazon/nova": "nova",
+  "ambient.ai": "ambient-ai",
   "amd-tokenlab": "amd",
   "amdradeoncloud": "amd",
   "ampixa labs": "ampixa-labs",
@@ -30070,6 +31702,8 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "ant-ling": "ling",
   "anthropic/anthropic": "claude",
   "anthropic/claude": "claude",
+  "aqua voice": "aqua-voice",
+  "arc institute": "arc-institute",
   "arcee ai": "arcee",
   "arcee ai api": "arcee-api",
   "arcee-ai": "arcee",
@@ -30101,7 +31735,9 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "bailing": "antgroup",
   "base64.ai": "base64-ai",
   "baseten/baseten": "baseten",
+  "beam cloud": "beam-cloud",
   "beijing humanoid robot innovation center": "x-humanoid",
+  "bespoke labs": "bespoke-labs",
   "bfl/bfl-api": "bfl-api",
   "bfl/flux-1": "flux",
   "bfl/flux-2": "flux",
@@ -30117,7 +31753,9 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "black forest labs api": "bfl-api",
   "black-forest-labs": "bfl",
   "blackforestlabs": "bfl",
+  "bland ai": "bland",
   "blaxel/blaxel": "blaxel",
+  "boson ai": "bosonai",
   "brain.fm": "brain-fm",
   "braintrust/braintrust": "braintrust",
   "brave search api": "brave-search-api",
@@ -30127,6 +31765,8 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "bria-ai": "bria",
   "bria/bria": "bria",
   "briaai": "bria",
+  "bright data": "brightdata",
+  "browser use": "browser-use",
   "bytedance-seed": "bytedance",
   "bytedance/doubao": "doubao",
   "bytedance/seed": "bytedance",
@@ -30134,19 +31774,25 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "bytedance/seedream": "jimeng",
   "bytedance/volcengine-ark": "volcengine",
   "byteplus": "bytedance",
+  "camb.ai": "camb",
   "canopy labs": "canopylabs",
   "canva developer platform": "connect",
   "canva/connect": "connect",
+  "caris life sciences": "caris",
   "cartesia api": "cartesia-api",
   "cartesia/cartesia-api": "cartesia-api",
   "cerebras inference": "cerebras-inference",
   "cerebras/cerebras-inference": "cerebras-inference",
   "cerence ai": "cerence",
+  "chai discovery, inc.": "chaidiscovery",
+  "chan zuckerberg biohub (biohub / esm)": "biohub",
   "character.ai": "character-ai",
   "chariot ai": "chariot-ai",
+  "cherry servers": "cherryservers",
   "cherry studio": "cherrystudio",
   "cherry-studio": "cherrystudio",
   "chutes/chutes": "chutes",
+  "cis, lmu munich": "cis-lmu",
   "civo/civo": "civo",
   "clarity ai": "clarity-ai",
   "claude api (anthropic)": "claude",
@@ -30171,12 +31817,15 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "cohere/aya": "aya",
   "cohere/cohere-api": "cohere-api",
   "cohere/command": "commanda",
+  "comet opik cloud": "comet-ml",
   "comfy org": "comfy-org",
   "comma.ai": "comma-ai",
   "command-a": "commanda",
   "command-code": "commandcode",
   "command-r": "commanda",
   "composio/composio": "composio",
+  "confident ai": "confident-ai",
+  "conservation x labs": "conservationxlabs",
   "contextual ai": "contextual",
   "copilot": "githubcopilot",
   "coqui ai": "coqui",
@@ -30209,10 +31858,15 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "digital-ocean": "digitalocean",
   "digitalocean inference": "gradient-ai",
   "digitalocean/gradient-ai": "gradient-ai",
+  "docling project": "docling-project",
+  "dolphin (cognitive computations)": "dolphin",
   "dots studio (rednote)": "dotsstudio",
   "dots-studio": "dotsstudio",
+  "dust/dust": "dust",
   "edge impulse": "edge-impulse",
+  "eko health": "eko-health",
   "elbic (kugelaudio)": "elbic",
+  "electron hub": "electronhub",
   "elevenlabs api": "eleven-api",
   "elevenlabs/eleven-api": "eleven-api",
   "emmi ai": "emmi-ai",
@@ -30224,6 +31878,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "essential ai": "essential",
   "essential-ai": "essential",
   "essentialai": "essential",
+  "eth zurich": "eth-zurich",
   "eth zurich prs lab": "prs-eth",
   "eu-jev": "typesafe",
   "exa api": "exa-api",
@@ -30309,6 +31964,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "friendli/friendli": "friendli",
   "friendliai": "friendli",
   "futureverse jen": "futureverse-jen",
+  "galaxea ai": "galaxea",
   "gcore cloud": "gcore-cloud",
   "gcore/gcore-cloud": "gcore-cloud",
   "gemini cli": "geminicli",
@@ -30342,6 +31998,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "google/gemma": "gemma",
   "google/vertex-ai": "vertexai",
   "groq/groqcloud": "groqcloud",
+  "guardrails ai": "guardrailsai",
   "h company": "hcompany",
   "h2o.ai": "h2o-ai",
   "haiper api": "haiper-api",
@@ -30350,15 +32007,20 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "hanno labs": "hanno-labs",
   "hedra developer api": "hedra-api",
   "hedra/hedra-api": "hedra-api",
+  "helical": "helical-ai",
+  "helicone/helicone": "helicone",
+  "helmholtz munich": "helmholtz-munich",
   "hermes": "hermesagent",
   "hermes agent": "hermesagent",
   "hermes-agent": "hermesagent",
+  "heron data": "heron-data",
   "hetzner cloud": "hetzner-cloud",
   "hetzner online": "hetzner",
   "hetzner/hetzner-cloud": "hetzner-cloud",
   "hf": "huggingface",
   "hi3d (hitem3d)": "hitem3d",
   "higgsfield ai": "higgsfield",
+  "hindsight ai": "hindsight-ai",
   "hugging face": "huggingface",
   "hugging-face": "huggingface",
   "humans&": "humansand",
@@ -30382,6 +32044,8 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "inclusionai (ant group)": "inclusionai",
   "inclusionai ling": "ling",
   "inclusionai/ling": "ling",
+  "indico data": "indico-data",
+  "indigenius ai": "indigenius",
   "inference-net/api": "api",
   "inference-sh/inference-sh": "inference-sh",
   "inference.net": "inference-net",
@@ -30403,6 +32067,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "kaist ai": "kaist-ai",
   "karakuri inc.": "karakuri",
   "kaust vision-cair": "kaust-ai",
+  "kempelen institute of intelligent technologies": "kinit",
   "kilo": "kilocode",
   "kilo code": "kilocode",
   "kilo-code": "kilocode",
@@ -30420,9 +32085,12 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "kluster ai": "kluster",
   "kluster-ai": "kluster",
   "kobold metals": "kobold-metals",
+  "kotoba technologies": "kotoba-technologies",
   "koyeb/koyeb": "koyeb",
+  "krafton ai": "krafton",
   "krea api": "krea-api",
   "krea/krea-api": "krea-api",
+  "kt (k-intelligence)": "kt",
   "kunlun skywork": "skywork",
   "kunlun-skywork": "skywork",
   "kunlun-skywork/kunlun-skywork": "skywork",
@@ -30432,13 +32100,18 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "langchain/langsmith-api": "langsmith",
   "langfuse/langfuse": "langfuse",
   "langsmith-api": "langsmith",
+  "latent labs": "latent-labs",
+  "leonardo.ai": "leonardo",
+  "let's enhance": "lets-enhance",
   "lg": "lg-ai",
   "lg ai research": "lg-ai",
   "lgai-exaone": "lg-ai",
   "light origins": "light-origins",
   "lighton": "lightonai",
   "lightricks/ltx": "ltx",
+  "lightwheel ai": "lightwheel",
   "liminal planes": "liminal-planes",
+  "limx dynamics": "limx-dynamics",
   "liquid ai": "liquid",
   "liquid api": "liquid-api",
   "liquid/liquid-api": "liquid-api",
@@ -30463,6 +32136,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "luma ai": "luma",
   "luma ai developer apis": "luma-api",
   "luma/luma-api": "luma-api",
+  "ly corporation": "ly-corp",
   "m42 health": "m42-health",
   "magic hour": "magic-hour",
   "maritaca ai": "maritaca-ai",
@@ -30541,6 +32215,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "netlify/netlify": "netlify",
   "new api": "newapi",
   "new-api": "newapi",
+  "niantic spatial": "niantic-spatial",
   "noiz ai": "noiz",
   "nokia bell labs": "nokia-bell-labs",
   "not diamond": "notdiamond",
@@ -30550,14 +32225,17 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "novita ai": "novita",
   "novita-ai": "novita",
   "novita/novita-ai": "novita-ai",
+  "nums ai": "nums-ai",
   "nus show lab": "nus-ai",
   "nvidia nim": "nvidia-nim",
   "nvidia/nvidia-nim": "nvidia-nim",
   "nxai": "nx-ai",
   "nyra health (nyra labs)": "nyralabs",
+  "oak ridge national laboratory": "ornl",
   "oci": "oracle-cloud",
   "oci-generative-ai": "oracle-cloud",
   "octen": "octen-team",
+  "ola krutrim": "krutrim",
   "onyx": "onyx-ai",
   "open climate fix": "open-climate-fix",
   "open webui": "openwebui",
@@ -30572,6 +32250,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "openai/sora": "sora",
   "openrouter/openrouter": "openrouter",
   "opensearch project": "opensearch-project",
+  "opusclip": "opus-clip",
   "oracle cloud infrastructure": "oracle-cloud",
   "oracle/oci-generative-ai": "oracle-cloud",
   "orbital materials": "orbital-materials",
@@ -30582,30 +32261,40 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:abbyy/abbyy": "abbyy",
   "org:acapela/acapela": "acapela",
   "org:adobe/adobe": "adobe",
+  "org:affinda/affinda": "affinda",
   "org:agnes-ai/agnes-ai": "agnes-ai",
   "org:agora/agora": "agora",
   "org:ai21/ai21": "ai21",
+  "org:ai71/ai71": "ai71",
+  "org:aidealab/aidealab": "aidealab",
   "org:aignostics/aignostics": "aignostics",
   "org:aihubmix/aihubmix": "aihubmix",
   "org:aion-labs/aion-labs": "aion-labs",
+  "org:akool/akool": "akool",
   "org:aleph-alpha/aleph-alpha": "aleph-alpha",
   "org:algolia/algolia": "algolia",
+  "org:alibaba/accio": "accio",
   "org:alibaba/alibaba": "alibaba",
   "org:alibaba/alibaba-cloud": "alibabacloud",
   "org:alibaba/qwen": "qwen",
   "org:allegro/allegro": "allegro",
   "org:allen-institute-cell/allen-institute-cell": "allen-institute-cell",
   "org:allenai/allenai": "allenai",
+  "org:altos-labs/altos-labs": "altos-labs",
   "org:amazon/amazon": "aws",
   "org:amazon/aws": "aws",
+  "org:ambient-ai/ambient-ai": "ambient-ai",
   "org:amd/amd": "amd",
   "org:ampixa-labs/ampixa-labs": "ampixa-labs",
   "org:anam-ai/anam-ai": "anam-ai",
   "org:anchor-browser/anchor-browser": "anchor-browser",
   "org:anthropic/anthropic": "anthropic",
   "org:apify/apify": "apify",
+  "org:apodex/apodex": "apodex",
   "org:apple/apple": "apple",
   "org:aqemia/aqemia": "aqemia",
+  "org:aqua-voice/aqua-voice": "aqua-voice",
+  "org:arc-institute/arc-institute": "arc-institute",
   "org:arcee/arcee": "arcee",
   "org:argil/argil": "argil",
   "org:argmax/argmax": "argmax",
@@ -30615,7 +32304,9 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:async/async": "async",
   "org:atlassian/atlassian": "atlassian",
   "org:audimee/audimee": "audimee",
+  "org:audioshake/audioshake": "audioshake",
   "org:audo-ai/audo-ai": "audo-ai",
+  "org:auphonic/auphonic": "auphonic",
   "org:automation-anywhere/automation-anywhere": "automation-anywhere",
   "org:baai/baai": "baai",
   "org:backflip-ai/backflip-ai": "backflip-ai",
@@ -30625,32 +32316,46 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:bandlab/bandlab": "bandlab",
   "org:base64-ai/base64-ai": "base64-ai",
   "org:baseten/baseten": "baseten",
+  "org:beam-cloud/beam-cloud": "beam-cloud",
+  "org:bespoke-labs/bespoke-labs": "bespoke-labs",
+  "org:beyondmath/beyondmath": "beyondmath",
   "org:bfl/bfl": "bfl",
   "org:bharatgen/bharatgen": "bharatgen",
   "org:bielik/bielik": "bielik",
+  "org:biohub/biohub": "biohub",
   "org:bioptimus/bioptimus": "bioptimus",
+  "org:bland/bland": "bland",
   "org:blaxel/blaxel": "blaxel",
   "org:boltz/boltz": "boltz",
+  "org:bosonai/bosonai": "bosonai",
   "org:brain-fm/brain-fm": "brain-fm",
   "org:braintrust/braintrust": "braintrust",
   "org:brave/brave": "brave",
   "org:bria/bria": "bria",
   "org:brightband/brightband": "brightband",
+  "org:brightdata/brightdata": "brightdata",
+  "org:browser-use/browser-use": "browser-use",
   "org:browserbase/browserbase": "browserbase",
   "org:browserless/browserless": "browserless",
   "org:bytedance/bytedance": "bytedance",
   "org:bytedance/seed": "bytedance",
+  "org:camb/camb": "camb",
   "org:cambridge-ml/cambridge-ml": "cambridge-ml",
   "org:canopylabs/canopylabs": "canopylabs",
   "org:canva/canva": "canva",
+  "org:caris/caris": "caris",
   "org:cartesia/cartesia": "cartesia",
   "org:carto/carto": "carto",
   "org:cerebras/cerebras": "cerebras",
+  "org:cerebrium/cerebrium": "cerebrium",
   "org:cerence/cerence": "cerence",
   "org:cern/cern": "cern",
+  "org:chaidiscovery/chaidiscovery": "chaidiscovery",
   "org:character-ai/character-ai": "character-ai",
   "org:chariot-ai/chariot-ai": "chariot-ai",
+  "org:cherryservers/cherryservers": "cherryservers",
   "org:chutes/chutes": "chutes",
+  "org:cis-lmu/cis-lmu": "cis-lmu",
   "org:civo/civo": "civo",
   "org:clarity-ai/clarity-ai": "clarity-ai",
   "org:clay-foundation/clay-foundation": "clay-foundation",
@@ -30664,16 +32369,22 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:comfy-org/comfy-org": "comfy-org",
   "org:comma-ai/comma-ai": "comma-ai",
   "org:composio/composio": "composio",
+  "org:confident-ai/confident-ai": "confident-ai",
+  "org:conservationxlabs/conservationxlabs": "conservationxlabs",
   "org:contextual/contextual": "contextual",
+  "org:convex/convex": "convex",
   "org:coqui/coqui": "coqui",
   "org:coreweave/coreweave": "coreweave",
   "org:crawlbase/crawlbase": "crawlbase",
   "org:creatify/creatify": "creatify",
+  "org:creatomate/creatomate": "creatomate",
   "org:crowdin/crowdin": "crowdin",
+  "org:crowdstrike/crowdstrike": "crowdstrike",
   "org:crusoe/crusoe": "crusoe",
   "org:cursor/cursor": "cursor",
   "org:cyberagent/cyberagent": "cyberagent",
   "org:daily/daily": "daily",
+  "org:darktrace/darktrace": "darktrace",
   "org:databricks/databricks": "databricks",
   "org:datadog/datadog": "datadog",
   "org:datalab/datalab": "datalab",
@@ -30694,12 +32405,19 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:dify/dify": "dify",
   "org:digital-umuganda/digital-umuganda": "digital-umuganda",
   "org:digitalocean/digitalocean": "digitalocean",
+  "org:docling-project/docling-project": "docling-project",
   "org:docsumo/docsumo": "docsumo",
+  "org:docupipe/docupipe": "docupipe",
+  "org:dolphin/dolphin": "dolphin",
   "org:domyn/domyn": "domyn",
+  "org:dust/dust": "dust",
+  "org:e2b/e2b": "e2b",
   "org:ecmwf/ecmwf": "ecmwf",
   "org:edge-impulse/edge-impulse": "edge-impulse",
   "org:egnyte/egnyte": "egnyte",
+  "org:eko-health/eko-health": "eko-health",
   "org:elbic/elbic": "elbic",
+  "org:electronhub/electronhub": "electronhub",
   "org:elevenlabs/elevenlabs": "elevenlabs",
   "org:elorian/elorian": "elorian",
   "org:embl-ebi/embl-ebi": "embl-ebi",
@@ -30709,25 +32427,33 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:esa-philab/esa-philab": "esa-philab",
   "org:esri/esri": "esri",
   "org:essential/essential": "essential",
+  "org:eth-zurich/eth-zurich": "eth-zurich",
+  "org:etri/etri": "etri",
+  "org:evenup/evenup": "evenup",
   "org:everlaw/everlaw": "everlaw",
   "org:exa/exa": "exa",
   "org:exoscale/exoscale": "exoscale",
   "org:extend/extend": "extend",
   "org:fal/fal": "fal",
   "org:fashn/fashn": "fashn",
+  "org:fastino/fastino": "fastino",
   "org:featherless/featherless": "featherless",
   "org:featurespace/featurespace": "featurespace",
+  "org:feedzai/feedzai": "feedzai",
   "org:fiddler-ai/fiddler-ai": "fiddler-ai",
   "org:figure-ai/figure-ai": "figure-ai",
   "org:firecrawl/firecrawl": "firecrawl",
   "org:fireflies-ai/fireflies-ai": "fireflies-ai",
   "org:fireworks/fireworks": "fireworks",
   "org:fishaudio/fishaudio": "fishaudio",
+  "org:flashlabs/flashlabs": "flashlabs",
   "org:fliki/fliki": "fliki",
   "org:fly-io/fly-io": "fly-io",
   "org:fraunhofer/fraunhofer": "fraunhofer",
   "org:friendli/friendli": "friendli",
+  "org:futurehouse/futurehouse": "futurehouse",
   "org:futureverse-jen/futureverse-jen": "futureverse-jen",
+  "org:galaxea/galaxea": "galaxea",
   "org:gcore/gcore": "gcore",
   "org:generalist-ai/generalist-ai": "generalist-ai",
   "org:generate-biomedicines/generate-biomedicines": "generate-biomedicines",
@@ -30737,14 +32463,17 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:ghgsat/ghgsat": "ghgsat",
   "org:giskard/giskard": "giskard",
   "org:gladia/gladia": "gladia",
+  "org:gleamer/gleamer": "gleamer",
   "org:gmi-cloud/gmi-cloud": "gmi-cloud",
   "org:gnani-ai/gnani-ai": "gnani-ai",
   "org:goodfire/goodfire": "goodfire",
   "org:google/deepmind": "deepmind",
   "org:google/google": "google",
   "org:gpt-nl/gpt-nl": "gpt-nl",
+  "org:gptzero/gptzero": "gptzero",
   "org:gradium/gradium": "gradium",
   "org:groq/groq": "groq",
+  "org:guardrailsai/guardrailsai": "guardrailsai",
   "org:h2o-ai/h2o-ai": "h2o-ai",
   "org:haiper/haiper": "haiper",
   "org:halo-research/halo-research": "halo-research",
@@ -30752,29 +32481,44 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:hcompany/hcompany": "hcompany",
   "org:heartflow/heartflow": "heartflow",
   "org:hedra/hedra": "hedra",
+  "org:helical-ai/helical-ai": "helical-ai",
+  "org:helicone/helicone": "helicone",
+  "org:helmholtz-munich/helmholtz-munich": "helmholtz-munich",
+  "org:heroku/heroku": "heroku",
+  "org:heron-data/heron-data": "heron-data",
   "org:hetzner/hetzner": "hetzner",
   "org:heygen/heygen": "heygen",
   "org:higgsfield/higgsfield": "higgsfield",
+  "org:hindsight-ai/hindsight-ai": "hindsight-ai",
   "org:hitem3d/hitem3d": "hitem3d",
+  "org:hive/hive": "hive",
+  "org:hon9kon9ize/hon9kon9ize": "hon9kon9ize",
   "org:huawei/huawei": "huawei",
   "org:hubspot/hubspot": "hubspot",
   "org:huggingfacetb/huggingfacetb": "huggingfacetb",
   "org:humansand/humansand": "humansand",
   "org:hume/hume": "hume",
   "org:hypatos/hypatos": "hypatos",
+  "org:hyperbrowser/hyperbrowser": "hyperbrowser",
   "org:hyperstack/hyperstack": "hyperstack",
   "org:ibm/ibm": "ibm",
+  "org:iceye/iceye": "iceye",
   "org:ideogram/ideogram": "ideogram",
   "org:idiap/idiap": "idiap",
   "org:iflytek/iflytek": "iflytek",
   "org:illumina/illumina": "illumina",
+  "org:imgix/imgix": "imgix",
   "org:inception/inception": "inception",
   "org:inclusionai/inclusionai": "inclusionai",
   "org:indexteam/indexteam": "indexteam",
+  "org:indico-data/indico-data": "indico-data",
+  "org:indigenius/indigenius": "indigenius",
   "org:inference-net/inference-net": "inference-net",
   "org:inference-sh/inference-sh": "inference-sh",
   "org:inngest/inngest": "inngest",
   "org:inola/inola": "inola",
+  "org:insait/insait": "insait",
+  "org:inspatio/inspatio": "inspatio",
   "org:instadeep/instadeep": "instadeep",
   "org:intapp/intapp": "intapp",
   "org:intercom/intercom": "intercom",
@@ -30793,14 +32537,20 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:karakuri/karakuri": "karakuri",
   "org:kaust-ai/kaust-ai": "kaust-ai",
   "org:kbtg/kbtg": "kbtg",
+  "org:kinit/kinit": "kinit",
   "org:kits-ai/kits-ai": "kits-ai",
+  "org:kittenml/kittenml": "kittenml",
   "org:kling/kling": "kling",
   "org:knowledgator/knowledgator": "knowledgator",
   "org:kobold-metals/kobold-metals": "kobold-metals",
+  "org:kotoba-technologies/kotoba-technologies": "kotoba-technologies",
   "org:koyeb/koyeb": "koyeb",
+  "org:krafton/krafton": "krafton",
   "org:krea/krea": "krea",
   "org:krisp/krisp": "krisp",
   "org:krotos/krotos": "krotos",
+  "org:krutrim/krutrim": "krutrim",
+  "org:kt/kt": "kt",
   "org:kunlun-skywork/kunlun-skywork": "skywork",
   "org:kwaipilot/kwaipilot": "kwaipilot",
   "org:kyutai/kyutai": "kyutai",
@@ -30811,11 +32561,16 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:landingai/landingai": "landingai",
   "org:langchain/langchain": "langchain",
   "org:langfuse/langfuse": "langfuse",
+  "org:latent-labs/latent-labs": "latent-labs",
+  "org:leonardo/leonardo": "leonardo",
+  "org:lets-enhance/lets-enhance": "lets-enhance",
   "org:lg-ai/lg-ai": "lg-ai",
   "org:light-origins/light-origins": "light-origins",
   "org:lightonai/lightonai": "lightonai",
   "org:lightricks/lightricks": "lightricks",
+  "org:lightwheel/lightwheel": "lightwheel",
   "org:liminal-planes/liminal-planes": "liminal-planes",
+  "org:limx-dynamics/limx-dynamics": "limx-dynamics",
   "org:linkup/linkup": "linkup",
   "org:liquid/liquid": "liquid",
   "org:livekit/livekit": "livekit",
@@ -30826,12 +32581,15 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:lmstudio-community/lmstudio-community": "lmstudio",
   "org:ludo-ai/ludo-ai": "ludo-ai",
   "org:luma/luma": "luma",
+  "org:luminance/luminance": "luminance",
+  "org:ly-corp/ly-corp": "ly-corp",
   "org:m-a-p/m-a-p": "m-a-p",
   "org:m42-health/m42-health": "m42-health",
   "org:machinefi/machinefi": "machinefi",
   "org:maestra/maestra": "maestra",
   "org:magic-hour/magic-hour": "magic-hour",
   "org:magic/magic": "magic",
+  "org:magicpath/magicpath": "magicpath",
   "org:mapbox/mapbox": "mapbox",
   "org:maritaca-ai/maritaca-ai": "maritaca-ai",
   "org:marqo/marqo": "marqo",
@@ -30842,6 +32600,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:mediatek-research/mediatek-research": "mediatek-research",
   "org:meilisearch/meilisearch": "meilisearch",
   "org:meituan/meituan": "meituan",
+  "org:mem0/mem0": "mem0",
   "org:memories-ai/memories-ai": "memories-ai",
   "org:meragpt/meragpt": "meragpt",
   "org:meshy/meshy": "meshy",
@@ -30854,15 +32613,19 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:minimax/minimax": "minimax",
   "org:mirelo/mirelo": "mirelo",
   "org:mistral/mistral": "mistral",
+  "org:mixedbread/mixedbread": "mixedbread",
   "org:mobileye/mobileye": "mobileye",
+  "org:modulate/modulate": "modulate",
   "org:moises/moises": "moises",
   "org:mojeek/mojeek": "mojeek",
   "org:moondream/moondream": "moondream",
   "org:moonshot/moonshot": "moonshot",
   "org:morph/morph": "morph",
   "org:motif-technologies/motif-technologies": "motif-technologies",
+  "org:msingiai/msingiai": "msingiai",
   "org:murf/murf": "murf",
   "org:musixmatch/musixmatch": "musixmatch",
+  "org:mux/mux": "mux",
   "org:myshell/myshell": "myshell",
   "org:n8n/n8n": "n8n",
   "org:nace-ai/nace-ai": "nace-ai",
@@ -30874,9 +32637,13 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:nbailab/nbailab": "nbailab",
   "org:ncsoft/ncsoft": "ncsoft",
   "org:nebius/nebius": "nebius",
+  "org:neon/neon": "neon",
   "org:netlify/netlify": "netlify",
   "org:neuphonic/neuphonic": "neuphonic",
+  "org:neuralk-ai/neuralk-ai": "neuralk-ai",
+  "org:niantic-spatial/niantic-spatial": "niantic-spatial",
   "org:nixtla/nixtla": "nixtla",
+  "org:noaa/noaa": "noaa",
   "org:noetik/noetik": "noetik",
   "org:noiz/noiz": "noiz",
   "org:nokia-bell-labs/nokia-bell-labs": "nokia-bell-labs",
@@ -30886,27 +32653,38 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:novita/novita": "novita",
   "org:ntt/ntt": "ntt",
   "org:nubank/nubank": "nubank",
+  "org:numind/numind": "numind",
+  "org:nums-ai/nums-ai": "nums-ai",
   "org:nus-ai/nus-ai": "nus-ai",
   "org:nvidia/nvidia": "nvidia",
   "org:nx-ai/nx-ai": "nx-ai",
   "org:nyralabs/nyralabs": "nyralabs",
   "org:ocrolus/ocrolus": "ocrolus",
   "org:octen-team/octen-team": "octen-team",
+  "org:odyssey/odyssey": "odyssey",
   "org:onyx-ai/onyx-ai": "onyx-ai",
   "org:open-climate-fix/open-climate-fix": "open-climate-fix",
   "org:openai/openai": "openai",
   "org:openbmb/openbmb": "openbmb",
+  "org:opendatalab/opendatalab": "opendatalab",
+  "org:openevidence/openevidence": "openevidence",
   "org:openhands/openhands": "openhands",
+  "org:openmed/openmed": "openmed",
+  "org:openmoss/openmoss": "openmoss",
   "org:openrouter/openrouter": "openrouter",
   "org:opensearch-project/opensearch-project": "opensearch-project",
   "org:opi-pib/opi-pib": "opi-pib",
   "org:oppo/oppo": "oppo",
+  "org:opus-clip/opus-clip": "opus-clip",
   "org:oracle/oracle": "oracle",
   "org:orange/orange": "orange",
   "org:orbital-materials/orbital-materials": "orbital-materials",
   "org:ordalietech/ordalietech": "ordalietech",
   "org:originality/originality": "originality",
+  "org:ornl/ornl": "ornl",
+  "org:orq-ai/orq-ai": "orq-ai",
   "org:oumi/oumi": "oumi",
+  "org:overjet/overjet": "overjet",
   "org:overworld/overworld": "overworld",
   "org:ovhcloud/ovhcloud": "ovhcloud",
   "org:owkin/owkin": "owkin",
@@ -30916,14 +32694,17 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:pangram/pangram": "pangram",
   "org:parallel-web-systems/parallel-web-systems": "parallel-web-systems",
   "org:parasail/parasail": "parasail",
+  "org:parascript/parascript": "parascript",
   "org:particle/particle": "particle",
   "org:patronus-ai/patronus-ai": "patronus-ai",
   "org:paxmod/paxmod": "paxmod",
   "org:peptone/peptone": "peptone",
   "org:perceptron/perceptron": "perceptron",
+  "org:periodic/periodic": "periodic",
   "org:perplexity/perplexity": "perplexity",
   "org:pfn/pfn": "pfn",
   "org:phonic/phonic": "phonic",
+  "org:picovoice/picovoice": "picovoice",
   "org:pika/pika": "pika",
   "org:pindrop/pindrop": "pindrop",
   "org:pinecone/pinecone": "pinecone",
@@ -30932,6 +32713,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:pixverse/pixverse": "pixverse",
   "org:planet-labs/planet-labs": "planet-labs",
   "org:playground/playground": "playground",
+  "org:plivo/plivo": "plivo",
   "org:plotweaver/plotweaver": "plotweaver",
   "org:pnnbao-ump/pnnbao-ump": "pnnbao-ump",
   "org:poe/poe": "poe",
@@ -30942,15 +32724,22 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:postera/postera": "postera",
   "org:ppio/ppio": "ppio",
   "org:pramallc/pramallc": "pramallc",
+  "org:primeintellect/primeintellect": "primeintellect",
+  "org:prior-labs/prior-labs": "prior-labs",
   "org:prismml/prismml": "prismml",
   "org:profluent/profluent": "profluent",
   "org:proofpoint/proofpoint": "proofpoint",
+  "org:prosusai/prosusai": "prosusai",
+  "org:protectai/protectai": "protectai",
   "org:prs-eth/prs-eth": "prs-eth",
   "org:pruna-ai/pruna-ai": "pruna-ai",
+  "org:publicai/publicai": "publicai",
   "org:pulse-doc/pulse-doc": "pulse-doc",
+  "org:pyannote/pyannote": "pyannote",
   "org:qcri/qcri": "qcri",
   "org:qdrant/qdrant": "qdrant",
   "org:qodo/qodo": "qodo",
+  "org:quantexa/quantexa": "quantexa",
   "org:quiver-ai/quiver-ai": "quiver-ai",
   "org:radformation/radformation": "radformation",
   "org:ragflow/ragflow": "ragflow",
@@ -30965,6 +32754,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:reflection/reflection": "reflection",
   "org:reka/reka": "reka",
   "org:relace/relace": "relace",
+  "org:remotion/remotion": "remotion",
   "org:render/render": "render",
   "org:replicate/replicate": "replicate",
   "org:replit/replit": "replit",
@@ -30975,7 +32765,12 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:reverie/reverie": "reverie",
   "org:rhoda-ai/rhoda-ai": "rhoda-ai",
   "org:ricoh/ricoh": "ricoh",
+  "org:ricursive-intelligence/ricursive-intelligence": "ricursive-intelligence",
+  "org:riken/riken": "riken",
+  "org:rime/rime": "rime",
+  "org:river-ai/river-ai": "river-ai",
   "org:rlwrld/rlwrld": "rlwrld",
+  "org:robbyant/robbyant": "robbyant",
   "org:roblox/roblox": "roblox",
   "org:roboflow/roboflow": "roboflow",
   "org:rostlab/rostlab": "rostlab",
@@ -30986,12 +32781,15 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:salad/salad": "salad",
   "org:salesforce/salesforce": "salesforce",
   "org:sambanova/sambanova": "sambanova",
+  "org:sanas/sanas": "sanas",
   "org:sand-ai/sand-ai": "sand-ai",
   "org:sandboxaq/sandboxaq": "sandboxaq",
   "org:sarvam/sarvam": "sarvam",
   "org:sber/sber": "sber",
+  "org:scaledown/scaledown": "scaledown",
   "org:scb10x-typhoon/scb10x-typhoon": "scb10x-typhoon",
   "org:scrapegraphai/scrapegraphai": "scrapegraphai",
+  "org:scraperapi/scraperapi": "scraperapi",
   "org:scrapingbee/scrapingbee": "scrapingbee",
   "org:searchapi/searchapi": "searchapi",
   "org:semantic-router-labs/semantic-router-labs": "semantic-router-labs",
@@ -31004,6 +32802,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:sesame/sesame": "sesame",
   "org:sference/sference": "sference",
   "org:shield-ai/shield-ai": "shield-ai",
+  "org:shotstack/shotstack": "shotstack",
   "org:siba/siba": "siba",
   "org:siemens/siemens": "siemens",
   "org:sift/sift": "sift",
@@ -31020,6 +32819,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:snowflake/snowflake": "snowflake",
   "org:snyk/snyk": "snyk",
   "org:soceton/soceton": "soceton",
+  "org:socure/socure": "socure",
   "org:soket-ai-labs/soket-ai-labs": "soket-ai-labs",
   "org:sonarworks/sonarworks": "sonarworks",
   "org:sonauto/sonauto": "sonauto",
@@ -31027,6 +32827,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:soniox/soniox": "soniox",
   "org:sonix-ai/sonix-ai": "sonix-ai",
   "org:sony-ai/sony-ai": "sony-ai",
+  "org:soundhound/soundhound": "soundhound",
   "org:speechbrain/speechbrain": "speechbrain",
   "org:speechify/speechify": "speechify",
   "org:speechmatics/speechmatics": "speechmatics",
@@ -31036,8 +32837,12 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:spotify-research/spotify-research": "spotify-research",
   "org:squirrel-ai/squirrel-ai": "squirrel-ai",
   "org:stability/stability": "stability",
+  "org:stack-ai/stack-ai": "stack-ai",
+  "org:steel-dev/steel-dev": "steel-dev",
   "org:stepfun/stepfun": "stepfun",
+  "org:studio-ousia/studio-ousia": "studio-ousia",
   "org:subquadratic/subquadratic": "subquadratic",
+  "org:sumsub/sumsub": "sumsub",
   "org:sunbird-ai/sunbird-ai": "sunbird-ai",
   "org:sunday-robotics/sunday-robotics": "sunday-robotics",
   "org:suno/suno": "suno",
@@ -31046,33 +32851,41 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:supertone/supertone": "supertone",
   "org:swiss-ai/swiss-ai": "swiss-ai",
   "org:sync/sync": "sync",
+  "org:synopsys-ai/synopsys-ai": "synopsys-ai",
   "org:synthefy/synthefy": "synthefy",
   "org:synthesia/synthesia": "synthesia",
   "org:systran/systran": "systran",
+  "org:t-tech/t-tech": "t-tech",
   "org:tahoe-therapeutics/tahoe-therapeutics": "tahoe-therapeutics",
   "org:tartunlp/tartunlp": "tartunlp",
   "org:tavily/tavily": "tavily",
   "org:tavus/tavus": "tavus",
   "org:telegram/telegram": "telegram",
+  "org:telnyx/telnyx": "telnyx",
   "org:temporal/temporal": "temporal",
   "org:tencent/hunyuan": "hunyuan",
   "org:tencent/tencent": "tencent",
   "org:tensorlake/tensorlake": "tensorlake",
   "org:the-forecasting-company/the-forecasting-company": "the-forecasting-company",
   "org:thinkingmachines/thinkingmachines": "thinkingmachines",
+  "org:thomson-reuters/thomson-reuters": "thomson-reuters",
   "org:thunder-compute/thunder-compute": "thunder-compute",
   "org:tii/tii": "tii",
+  "org:tilde/tilde": "tilde",
   "org:tinyfish/tinyfish": "tinyfish",
+  "org:tng-tech/tng-tech": "tng-tech",
   "org:together/together": "together",
   "org:topaz/topaz": "topaz",
   "org:toshiba/toshiba": "toshiba",
   "org:tractable/tractable": "tractable",
   "org:translated/translated": "translated",
   "org:trelis/trelis": "trelis",
+  "org:trigger-dev/trigger-dev": "trigger-dev",
   "org:trillion-labs/trillion-labs": "trillion-labs",
   "org:trint/trint": "trint",
   "org:tripo3d/tripo3d": "tripo3d",
   "org:turbopuffer/turbopuffer": "turbopuffer",
+  "org:turkcell/turkcell": "turkcell",
   "org:turso/turso": "turso",
   "org:twelvelabs/twelvelabs": "twelvelabs",
   "org:typecast/typecast": "typecast",
@@ -31082,20 +32895,24 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:uipath/uipath": "uipath",
   "org:ultralytics/ultralytics": "ultralytics",
   "org:ultravox/ultravox": "ultravox",
+  "org:unbabel/unbabel": "unbabel",
   "org:uniphore/uniphore": "uniphore",
   "org:unitree/unitree": "unitree",
   "org:unsloth/unsloth": "unsloth",
   "org:unstructured/unstructured": "unstructured",
   "org:upstage/upstage": "upstage",
   "org:upstash/upstash": "upstash",
+  "org:utopai-studios/utopai-studios": "utopai-studios",
   "org:valyu/valyu": "valyu",
   "org:vapi/vapi": "vapi",
+  "org:varjo-teleport/varjo-teleport": "varjo-teleport",
   "org:vectra-ai/vectra-ai": "vectra-ai",
   "org:veed/veed": "veed",
   "org:vellum/vellum": "vellum",
   "org:venice/venice": "venice",
   "org:vercel/vercel": "vercel",
   "org:veritone-ai/veritone-ai": "veritone-ai",
+  "org:veryfi/veryfi": "veryfi",
   "org:video-rebirth/video-rebirth": "video-rebirth",
   "org:videosdk/videosdk": "videosdk",
   "org:vidu/shengshu": "vidu",
@@ -31103,13 +32920,19 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:vistec-depa/vistec-depa": "vistec-depa",
   "org:vivix/vivix": "vivix",
   "org:vivo/vivo": "vivo",
+  "org:voice-ai/voice-ai": "voice-ai",
   "org:voicemaker/voicemaker": "voicemaker",
+  "org:voltage-park/voltage-park": "voltage-park",
   "org:voxel51/voxel51": "voxel51",
   "org:voyageai/voyageai": "voyageai",
   "org:vuno/vuno": "vuno",
   "org:waabi/waabi": "waabi",
   "org:waves-audio/waves-audio": "waves-audio",
   "org:wavespeed-ai/wavespeed-ai": "wavespeed-ai",
+  "org:waymo/waymo": "waymo",
+  "org:weaviate/weaviate": "weaviate",
+  "org:wellsaid/wellsaid": "wellsaid",
+  "org:white-circle/white-circle": "white-circle",
   "org:windborne/windborne": "windborne",
   "org:world-labs/world-labs": "world-labs",
   "org:writer/writer": "writer",
@@ -31130,10 +32953,12 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "org:zhipu/zhipu": "zhipu",
   "org:zilliz/zilliz": "zilliz",
   "org:zoho/zoho": "zoho",
+  "org:zoo-cad/zoo-cad": "zoo-cad",
   "org:zoom/zoom": "zoom",
   "org:zyphra/zyphra": "zyphra",
   "org:zyte/zyte": "zyte",
   "originality.ai": "originality",
+  "orq.ai": "orq-ai",
   "ovh": "ovhcloud",
   "ovhcloud ai endpoints": "ai-endpoints",
   "ovhcloud/ai-endpoints": "ai-endpoints",
@@ -31145,6 +32970,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "particle ai": "particle",
   "patronus ai": "patronus-ai",
   "perceptron/api": "api",
+  "periodic labs": "periodic",
   "perplexity api platform": "perplexity-api",
   "perplexity/perplexity-api": "perplexity-api",
   "phala network": "phala",
@@ -31164,6 +32990,10 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "ppio/ppio": "ppio",
   "prama llc": "pramallc",
   "preferred networks (pfn)": "pfn",
+  "prime intellect": "primeintellect",
+  "prior labs": "prior-labs",
+  "prosus ai": "prosusai",
+  "protect ai": "protectai",
   "provider:adobe/firefly-services": "adobefirefly",
   "provider:agnes-ai/agnes-api": "agnes-api",
   "provider:agora/agora-convo-ai": "agora-convo-ai",
@@ -31192,6 +33022,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "provider:cloudinary/cloudinary-api": "cloudinary-api",
   "provider:cloudrift/cloudrift": "cloudrift",
   "provider:cohere/cohere-api": "cohere-api",
+  "provider:comet-ml/comet-ml": "comet-ml",
   "provider:composio/composio": "composio",
   "provider:coreweave/coreweave": "coreweave",
   "provider:crowdin/crowdin": "crowdin",
@@ -31205,6 +33036,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "provider:deno-deploy/deno-deploy": "deno-deploy",
   "provider:dify/dify": "dify",
   "provider:digitalocean/gradient-ai": "gradient-ai",
+  "provider:dust/dust": "dust",
   "provider:elevenlabs/eleven-api": "eleven-api",
   "provider:exa/exa-api": "exa-api",
   "provider:exoscale/exoscale": "exoscale",
@@ -31223,6 +33055,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "provider:groq/groqcloud": "groqcloud",
   "provider:haiper/haiper-api": "haiper-api",
   "provider:hedra/hedra-api": "hedra-api",
+  "provider:helicone/helicone": "helicone",
   "provider:hetzner/hetzner-cloud": "hetzner-cloud",
   "provider:hume/hume-api": "hume-api",
   "provider:ibm/watsonx-ai": "watsonx-ai",
@@ -31286,6 +33119,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "provider:reflection/reflection-api": "reflection-api",
   "provider:reka/reka-api": "reka-api",
   "provider:relace/api": "api",
+  "provider:remotion/remotion": "remotion",
   "provider:render/render": "render",
   "provider:replicate/replicate": "replicate",
   "provider:runway/runway-api": "runway-api",
@@ -31334,7 +33168,9 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "pruna endpoints": "pruna-api",
   "pruna-ai": "prunaai",
   "pruna-ai/pruna-api": "pruna-api",
+  "public ai": "publicai",
   "pulse": "pulse-doc",
+  "pyannoteai": "pyannote",
   "qatar computing research institute": "qcri",
   "qdrant/qdrant": "qdrant",
   "qianfan": "baiducloud",
@@ -31353,6 +33189,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "reka platform": "reka-api",
   "reka/reka-api": "reka-api",
   "relace/api": "api",
+  "remotion/remotion": "remotion",
   "render/render": "render",
   "replicate/replicate": "replicate",
   "resemble ai": "resemble",
@@ -31360,6 +33197,9 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "rev ai": "revai",
   "reverie language technologies": "reverie",
   "rhoda ai": "rhoda-ai",
+  "ricursive intelligence": "ricursive-intelligence",
+  "riken r-ccs": "riken",
+  "river ai": "river-ai",
   "roo": "roocode",
   "roo code": "roocode",
   "roo-code": "roocode",
@@ -31405,6 +33245,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "soket ai labs": "soket-ai-labs",
   "sonix": "sonix-ai",
   "sony ai": "sony-ai",
+  "soundhound ai": "soundhound",
   "spacexai": "xai",
   "spark-open-platform": "iflytekcloud",
   "sparkdesk": "spark",
@@ -31419,10 +33260,13 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "stability-ai": "stability",
   "stability/platform": "platform",
   "stabilityai": "stability",
+  "stackai": "stack-ai",
+  "steel": "steel-dev",
   "stepfun-ai": "stepfun",
   "stepfun-ai-step-plan": "stepfun",
   "stepfun-step-plan": "stepfun",
   "stepfun/platform": "platform",
+  "studio ousia": "studio-ousia",
   "sunbird ai": "sunbird-ai",
   "sunday robotics": "sunday-robotics",
   "supermemory/supermemory": "supermemory",
@@ -31430,6 +33274,8 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "sync api": "sync-api",
   "sync labs, inc.": "sync",
   "sync/sync-api": "sync-api",
+  "synopsys ai": "synopsys-ai",
+  "t-tech (t-bank ai)": "t-tech",
   "tahoe therapeutics": "tahoe-therapeutics",
   "taichu": "aimass",
   "taichu (casia)": "aimass",
@@ -31454,9 +33300,11 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "tencent/tencent-cloud": "tencentcloud",
   "the forecasting company": "the-forecasting-company",
   "thinking machines lab": "thinkingmachines",
+  "thomson reuters": "thomson-reuters",
   "thudm": "zhipu",
   "thunder compute": "thunder-compute",
   "tiangong": "skywork",
+  "tng technology consulting": "tng-tech",
   "together ai": "together",
   "together-ai": "together",
   "together/together-api": "together-api",
@@ -31469,6 +33317,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "topazlabs-co": "topaz",
   "toshiba corporation": "toshiba",
   "treblo (formerly sonauto)": "sonauto",
+  "trigger.dev": "trigger-dev",
   "trillion labs": "trillion-labs",
   "tripo": "tripo3d",
   "tripo api": "tripo-api",
@@ -31492,7 +33341,9 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "upstage console api": "upstage-api",
   "upstage/upstage-api": "upstage-api",
   "upstash/upstash": "upstash",
+  "utopai studios": "utopai-studios",
   "vapi/vapi": "vapi",
+  "varjo teleport": "varjo-teleport",
   "vectra ai": "vectra-ai",
   "veed/api": "api",
   "venice ai": "venice",
@@ -31515,9 +33366,11 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "viggle/api": "api",
   "vistec-depa airesearch": "vistec-depa",
   "vllm-sr": "vllm",
+  "voice.ai": "voice-ai",
   "volcengine ark": "volcengine",
   "volcengine-ark": "volcengine",
   "volcengine-coding-plan": "volcengine",
+  "voltage park": "voltage-park",
   "voyage": "voyageai",
   "voyage ai": "voyageai",
   "voyage ai api": "voyageai-api",
@@ -31533,6 +33386,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "weights & biases": "wandb",
   "weights-and-biases": "wandb",
   "wenxin (ernie)": "wenxin",
+  "white circle": "white-circle",
   "windborne systems": "windborne",
   "workers-ai": "workersai",
   "world labs": "world-labs",
@@ -31577,6 +33431,7 @@ export const ICON_ALIASES: Readonly<Record<string, string>> = {
   "zilliz cloud": "zilliz-cloud",
   "zilliz/zilliz-cloud": "zilliz-cloud",
   "zoho corporation": "zoho",
+  "zoo": "zoo-cad",
   "zoom ai services": "ai-services",
   "zoom communications": "zoom",
   "zoom/ai-services": "ai-services",
