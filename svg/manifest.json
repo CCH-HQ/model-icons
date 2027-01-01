@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.28",
+  "packageVersion": "0.1.29",
   "iconCount": 436,
   "variantCount": 1744,
   "variants": [
@@ -22,10 +22,10 @@
     "lowContrastDark": 58
   },
   "registryStats": {
-    "modelsIndexed": 4916,
-    "bindingsIndexed": 4620,
-    "exactLookupEntries": 6615,
-    "vendorsIndexed": 1162
+    "modelsIndexed": 4917,
+    "bindingsIndexed": 4626,
+    "exactLookupEntries": 6616,
+    "vendorsIndexed": 1163
   },
   "icons": [
     {
