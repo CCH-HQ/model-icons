@@ -8,7 +8,7 @@ import {
   resolveAdaptivePair,
   resolveAdaptiveVariant,
 } from "../src/core/index.js";
-import { COMPLIANCE_BY_REF } from "../src/generated/catalog-data.js";
+import { COMPLIANCE_BY_REF, ICONS_BY_SLUG } from "../src/generated/catalog-data.js";
 
 function hexLuminance(hex: string): number {
   const clean = hex.replace("#", "");
@@ -157,15 +157,82 @@ describe("Compliance & Attribution helpers", () => {
     expect(report.trademarkNotice).toContain("trademark");
   });
 
-  it("reports linkOnly status for non-bundled proprietary registry orgs", () => {
+  it("reports linkOnly status when non-bundled registry orgs exist, or verifies attributed coverage when none remain", () => {
     const linkOnlyEntry = Object.entries(COMPLIANCE_BY_REF).find(
       ([, entry]) => entry.redistribution === "linkOnly",
     );
-    expect(linkOnlyEntry).toBeDefined();
-    const [ref] = linkOnlyEntry!;
-    const report = checkIconCompliance(ref);
-    expect(report.allowed).toBe(false);
-    expect(report.redistribution).toBe("linkOnly");
+    if (linkOnlyEntry) {
+      const [ref, entry] = linkOnlyEntry;
+      const report = checkIconCompliance(ref);
+      expect(report.found).toBe(true);
+      expect(report.allowed).toBe(false);
+      expect(report.redistribution).toBe("linkOnly");
+      expect(report.attributionRequired).toBe(true);
+      expect(report.slug).toBe(entry.slug);
+      expect(report.trademarkNotice).toContain("trademark");
+      return;
+    }
+
+    const attributedEntry = Object.values(ICONS_BY_SLUG).find(
+      (meta) => meta.redistribution === "attributed",
+    );
+    expect(attributedEntry).toBeDefined();
+    const report = checkIconCompliance(attributedEntry!.slug);
+    expect(report.found).toBe(true);
+    expect(report.allowed).toBe(true);
+    expect(report.redistribution).toBe("attributed");
+    expect(report.attributionRequired).toBe(true);
+    expect(report.source).toMatch(/^https?:\/\//);
+    expect(report.rightsUrl).toMatch(/^https?:\/\//);
+    expect(report.trademarkNotice).toContain("trademark");
+  });
+
+  it("verifies attributed icons in the catalog expose allowed=true and mandatory attribution metadata", () => {
+    const attributedEntries = Object.values(ICONS_BY_SLUG).filter(
+      (meta) => meta.redistribution === "attributed",
+    );
+    for (const entry of attributedEntries) {
+      const report = checkIconCompliance(entry.slug);
+      expect(report.found).toBe(true);
+      expect(report.allowed).toBe(true);
+      expect(report.redistribution).toBe("attributed");
+      expect(report.attributionRequired).toBe(true);
+      expect(report.source).toMatch(/^https?:\/\//);
+      expect(report.rightsUrl).toMatch(/^https?:\/\//);
+      expect(report.attributionText).toContain(entry.displayName);
+      expect(report.trademarkNotice).toContain("trademark");
+    }
+    if (attributedEntries.length > 0) {
+      const collected = collectIconAttributions([attributedEntries[0]!.slug]);
+      expect(collected).toHaveLength(1);
+      expect(collected[0]!.slug).toBe(attributedEntries[0]!.slug);
+      expect(collected[0]!.source).toBe(attributedEntries[0]!.source);
+    }
+  });
+
+  it("handles unknown entities and CC0 vs MIT attribution requirements in checkIconCompliance", () => {
+    const unknown = checkIconCompliance("totally-nonexistent-vendor-xyz-999");
+    expect(unknown.found).toBe(false);
+    expect(unknown.allowed).toBe(false);
+    expect(unknown.redistribution).toBe("unknown");
+    expect(unknown.slug).toBeNull();
+    expect(unknown.displayName).toBeNull();
+    expect(unknown.license).toBeNull();
+    expect(unknown.rightsUrl).toBeNull();
+    expect(unknown.source).toBeNull();
+    expect(unknown.attributionRequired).toBe(false);
+    expect(unknown.attributionText).toBeNull();
+    expect(unknown.trademarkNotice).toContain("trademark");
+
+    const cc0Entry = Object.values(ICONS_BY_SLUG).find(
+      (meta) => meta.redistribution === "allowed" && meta.license.toUpperCase() === "CC0-1.0",
+    );
+    if (cc0Entry) {
+      const report = checkIconCompliance(cc0Entry.slug);
+      expect(report.found).toBe(true);
+      expect(report.allowed).toBe(true);
+      expect(report.attributionRequired).toBe(false);
+    }
   });
 
   it("deduplicates and sorts attribution entries", () => {

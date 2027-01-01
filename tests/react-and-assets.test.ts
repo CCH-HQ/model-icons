@@ -136,7 +136,13 @@ describe("Static SVG assets, sanitization & zero DOM ID collisions", () => {
         const svgPath = path.join(ROOT_DIR, "svg", variant, `${icon.slug}.svg`);
         expect(existsSync(svgPath)).toBe(true);
         const raw = readFileSync(svgPath, "utf8").trim();
-        expect(raw).toStartWith("<svg ");
+        if (icon.redistribution === "attributed") {
+          expect(raw).toMatch(
+            /^<!--\s*Source:\s*https?:\/\/[\s\S]*?(?:copyright|trademark)[\s\S]*?-->\s*<svg\s/i,
+          );
+        } else {
+          expect(raw.replace(/^(?:<!--[\s\S]*?-->\s*)*/, "")).toStartWith("<svg ");
+        }
         expect(raw).toContain("</svg>");
         expect(dangerousRe.test(raw)).toBe(false);
 
