@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.36",
-  "iconCount": 909,
-  "variantCount": 3636,
+  "packageVersion": "0.1.37",
+  "iconCount": 932,
+  "variantCount": 3728,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 695,
+    "org": 718,
     "provider": 147,
     "subbrand": 32,
     "client": 35
   },
   "contrastStats": {
-    "usesCurrentColor": 158,
+    "usesCurrentColor": 164,
     "lowContrastLight": 64,
-    "lowContrastDark": 170
+    "lowContrastDark": 177
   },
   "registryStats": {
-    "modelsIndexed": 4934,
-    "bindingsIndexed": 4639,
-    "exactLookupEntries": 6640,
-    "vendorsIndexed": 1167
+    "modelsIndexed": 5343,
+    "bindingsIndexed": 4867,
+    "exactLookupEntries": 7147,
+    "vendorsIndexed": 1201
   },
   "icons": [
     {
@@ -67,6 +67,40 @@
       }
     },
     {
+      "slug": "1x",
+      "componentName": "Icon1x",
+      "displayName": "1X",
+      "category": "org",
+      "entityRefs": [
+        "org:1x/1x"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.1x.tech/icons/1xLogo.svg",
+      "rightsUrl": "https://www.1x.tech/",
+      "lightContrast": 10.59,
+      "darkContrast": 1.88,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/1x.svg",
+        "mono": "mono/1x.svg",
+        "square-bg": "square-bg/1x.svg",
+        "circle-bg": "circle-bg/1x.svg"
+      },
+      "digests": {
+        "color": "sha256:cca80568e7051b56f0a6c604bd1893a9a83d2efaac7d15f356bfd3a80abee9d1",
+        "mono": "sha256:1958a07bc3002b9b6bbb13c66ba5042166e8a27ec0585a67b9f84ccdbca8284d",
+        "square-bg": "sha256:f24fe404abc8a57be3610a042d6c8a4eb861376de0b55341ab300294d743df1e",
+        "circle-bg": "sha256:9eec95acae0c2663cf3f61e342a1f962d9000729f8c3af3dfa218b89c685c6b8"
+      }
+    },
+    {
       "slug": "42dot",
       "componentName": "Icon42dot",
       "displayName": "42dot",
@@ -98,6 +132,40 @@
         "mono": "sha256:b4e429617f3e0d3617d4605614b67e088ddad2ffcff2b2789d7acdf139db8494",
         "square-bg": "sha256:768fbff611bb09a4a8ef33f5faa04ca31f793e1d307a5da1d04a9b7d4cbb3c84",
         "circle-bg": "sha256:db9c26dfa7210a29ba07de864c74d9ac593ffec633c4889eb88d90280ae40516"
+      }
+    },
+    {
+      "slug": "4paradigm",
+      "componentName": "Icon4paradigm",
+      "displayName": "4Paradigm",
+      "category": "org",
+      "entityRefs": [
+        "org:4paradigm/4paradigm"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/04/4Paradigm_logo.svg",
+      "rightsUrl": "https://www.4paradigm.com/",
+      "lightContrast": 21,
+      "darkContrast": 7.2,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/4paradigm.svg",
+        "mono": "mono/4paradigm.svg",
+        "square-bg": "square-bg/4paradigm.svg",
+        "circle-bg": "circle-bg/4paradigm.svg"
+      },
+      "digests": {
+        "color": "sha256:fc5998589f90601948276b3c8d88d633b7cec159975cffa616c8de9ec99dbb01",
+        "mono": "sha256:59aecdf996b927b34a052818475722b821b7efab6180f8d8f6df492599badde4",
+        "square-bg": "sha256:007d2f0dd20f4a81be0eea83e3cdb102c133e2fe39d79225035765e34ee54b2b",
+        "circle-bg": "sha256:11bd30b437cf8477ae065c738cf0562ae3357cc835e7e76de156c8981a8956b7"
       }
     },
     {
@@ -169,6 +237,40 @@
       }
     },
     {
+      "slug": "abel",
+      "componentName": "Abel",
+      "displayName": "Abel AI Lab",
+      "category": "org",
+      "entityRefs": [
+        "org:abel/abel"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://abel.ai/images/abel-logo.svg",
+      "rightsUrl": "https://abel.ai/",
+      "lightContrast": 16.6,
+      "darkContrast": 1.2,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/abel.svg",
+        "mono": "mono/abel.svg",
+        "square-bg": "square-bg/abel.svg",
+        "circle-bg": "circle-bg/abel.svg"
+      },
+      "digests": {
+        "color": "sha256:87c3e254ee8af78120a7c0869dba08bf1c8c8a705bfa33ce98e56d8b7145d828",
+        "mono": "sha256:4f618a456109f0aa49b0d32c2db3237939c24f45cf6624b142fed066fbce9c91",
+        "square-bg": "sha256:68ad80cd14a408faa97d6bfdcf01748f0e60f84aaba9b241ca5e609c3a84a681",
+        "circle-bg": "sha256:44952a77b2275fb9a67257bb0fc55dcbdc336af0a0d32c0035f9ad0b0917f29d"
+      }
+    },
+    {
       "slug": "acapela",
       "componentName": "Acapela",
       "displayName": "Acapela Group",
@@ -236,6 +338,40 @@
         "mono": "sha256:4fdbddb5b2f8e8758585f515e389983aa348d436cdc9a2b621490bf96dc09c84",
         "square-bg": "sha256:7751194f938eb73ff49fb4f187cfff1af6fb5264c3fbca62b9eade7a38b2a4f5",
         "circle-bg": "sha256:8ff72bb0eeed6d926a3988d040495333fedc2219345f1d2f2fb078e2b38c7e9e"
+      }
+    },
+    {
+      "slug": "acerobotics",
+      "componentName": "Acerobotics",
+      "displayName": "ACE Robotics",
+      "category": "org",
+      "entityRefs": [
+        "org:acerobotics/acerobotics"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.acerobotics.com/en/images/logo.svg",
+      "rightsUrl": "https://www.acerobotics.com/en/",
+      "lightContrast": 7.88,
+      "darkContrast": 7.39,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/acerobotics.svg",
+        "mono": "mono/acerobotics.svg",
+        "square-bg": "square-bg/acerobotics.svg",
+        "circle-bg": "circle-bg/acerobotics.svg"
+      },
+      "digests": {
+        "color": "sha256:c4358e73f4d16436ab4ffd5c04e938631edea1859bbe41e29721326fbbd89131",
+        "mono": "sha256:49eb96e20e699352a7d5aa41f3caf7eb2f28f35195aaa469de82677c110eec6c",
+        "square-bg": "sha256:1b8fd14dc45c70346629ef272754a6f098455c0a5da520646a1775c5a68de1f7",
+        "circle-bg": "sha256:1b9f2054646e139759bdbe8435f47f3c863f1cefae67d3f64a4637d968d8b567"
       }
     },
     {
@@ -3409,6 +3545,40 @@
         "mono": "sha256:2243c395794eb590a69ddc3d298fd0d9ef2216a163c3220e214efa8db214b2b1",
         "square-bg": "sha256:3db1c29c8bc678410243163ac302938ecc814f0a0ee979dcc04840cee2ed1135",
         "circle-bg": "sha256:d777cf4438f7b50f1036b4d0853b934d5e6668d0340e41d31296300f09ebba38"
+      }
+    },
+    {
+      "slug": "bnu",
+      "componentName": "Bnu",
+      "displayName": "Beijing Normal University",
+      "category": "org",
+      "entityRefs": [
+        "org:bnu/bnu"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://upload.wikimedia.org/wikipedia/zh/8/87/Beijing_Normal_University_logo.svg",
+      "rightsUrl": "https://www.bnu.edu.cn/",
+      "lightContrast": 8.17,
+      "darkContrast": 2.43,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/bnu.svg",
+        "mono": "mono/bnu.svg",
+        "square-bg": "square-bg/bnu.svg",
+        "circle-bg": "circle-bg/bnu.svg"
+      },
+      "digests": {
+        "color": "sha256:6ce58156bea6a942d5564aad73495f8a8007c016af90e0c7fb96c03e89c415b9",
+        "mono": "sha256:eeb0c646db16116f1ea3d934373ca8068c12bff5b9a63048cae888d6c060ffbf",
+        "square-bg": "sha256:c50152a9c564bed60d83c4eb189da008a4cef0ea5dc9e2387f10339e11a525ff",
+        "circle-bg": "sha256:7217b4df8e6aaaf956f5cad5ea278ecb08f2475e599ed727effba7faa7901bbe"
       }
     },
     {
@@ -11223,6 +11393,40 @@
       }
     },
     {
+      "slug": "higurashi",
+      "componentName": "Higurashi",
+      "displayName": "Higurashi AI",
+      "category": "org",
+      "entityRefs": [
+        "org:higurashi/higurashi"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://higurashi.ai/_astro/favicon.ofywdPZH.svg",
+      "rightsUrl": "https://higurashi.ai/",
+      "lightContrast": 15.13,
+      "darkContrast": 19.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/higurashi.svg",
+        "mono": "mono/higurashi.svg",
+        "square-bg": "square-bg/higurashi.svg",
+        "circle-bg": "circle-bg/higurashi.svg"
+      },
+      "digests": {
+        "color": "sha256:d39fa6edaac73d2b704f480e4b0fcad29f0e1cd6c2694fcfd25096c8cb23f4e4",
+        "mono": "sha256:53ae2b3a7afa2e621563cdaa3c3e75a6e598ae90487be4d1651c6bbbf86f5cba",
+        "square-bg": "sha256:bcb79d0a65c42c0d830106fb218f68e0912508a67db1bc8f1a542f328489b62f",
+        "circle-bg": "sha256:cbdecf5c4a96b844913ad9e021f59410d1727d3fe6f6d95022878e15ffe0a1b4"
+      }
+    },
+    {
       "slug": "hindsight-ai",
       "componentName": "HindsightAi",
       "displayName": "Hindsight AI",
@@ -12712,6 +12916,40 @@
         "mono": "sha256:9ec8850486f0f09e7c0ca58f3983fb7349a28d381292c30df5689e91a20d1e05",
         "square-bg": "sha256:e93ee7132f83db39d4df968a2c4da1f88a26333c6b11f1299fafa664a128c029",
         "circle-bg": "sha256:d1611d09d1ee8ef3cf03cde6551e00acdd0ca2c481743a373972cb8f4884aa32"
+      }
+    },
+    {
+      "slug": "inspur",
+      "componentName": "Inspur",
+      "displayName": "Inspur",
+      "category": "org",
+      "entityRefs": [
+        "org:inspur/inspur"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Inspur.svg",
+      "rightsUrl": "https://www.inspur.com/",
+      "lightContrast": 5.73,
+      "darkContrast": 3.47,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/inspur.svg",
+        "mono": "mono/inspur.svg",
+        "square-bg": "square-bg/inspur.svg",
+        "circle-bg": "circle-bg/inspur.svg"
+      },
+      "digests": {
+        "color": "sha256:46918664e6f1ba1918827a6d3b9beda4620d7869b8d7288bb3286652f02367a6",
+        "mono": "sha256:415eb9df946bb35af79aeac795fe51ea9e76db5819a2de61e5c13334cc929a25",
+        "square-bg": "sha256:fa85cd3953f648f327c155ef2a23ea423182435f0f7ed0d4364d057ecf59f8e0",
+        "circle-bg": "sha256:44eb1c6273d7894c7a8b12c679e1071cb604a8ce09a59b939993402586287fce"
       }
     },
     {
@@ -15049,6 +15287,40 @@
         "mono": "sha256:1ba041fdf71e69df563d899cee5548264e89e7a9a24b5ac4cdcc3cc3de56c19c",
         "square-bg": "sha256:2cf0d15d7da86014263666c73053495f8a777f7192938f5b0381564e047d94b5",
         "circle-bg": "sha256:485b9c4ff33bed39d818920119ff77e0b9b38f7368fb2a2aaf474a9ba47dac1c"
+      }
+    },
+    {
+      "slug": "literal-labs",
+      "componentName": "LiteralLabs",
+      "displayName": "Literal Labs",
+      "category": "org",
+      "entityRefs": [
+        "org:literal-labs/literal-labs"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://literal-labs.ai/",
+      "rightsUrl": "https://literal-labs.ai/",
+      "lightContrast": null,
+      "darkContrast": null,
+      "usesCurrentColor": true,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/literal-labs.svg",
+        "mono": "mono/literal-labs.svg",
+        "square-bg": "square-bg/literal-labs.svg",
+        "circle-bg": "circle-bg/literal-labs.svg"
+      },
+      "digests": {
+        "color": "sha256:9f836fbba46d7dc10b4434a2f3e34720b0a161c8f697bee47126409f973aaf92",
+        "mono": "sha256:73a28bf0eac3608d3d49eebf1ea38ecf9431c369f1f5f90bffda417238650d89",
+        "square-bg": "sha256:228e9f16aa9453ded5f80bff34889708a5dc00c75c0bc53938a98140b0ed0077",
+        "circle-bg": "sha256:daaa0d5794a35f09c96baab434ecc188b7f493b246f34a8c3760dfb7aaa5b575"
       }
     },
     {
@@ -17400,6 +17672,40 @@
       }
     },
     {
+      "slug": "mureka",
+      "componentName": "Mureka",
+      "displayName": "Mureka",
+      "category": "org",
+      "entityRefs": [
+        "org:mureka/mureka"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.mureka.ai/",
+      "rightsUrl": "https://www.mureka.ai/",
+      "lightContrast": null,
+      "darkContrast": null,
+      "usesCurrentColor": true,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/mureka.svg",
+        "mono": "mono/mureka.svg",
+        "square-bg": "square-bg/mureka.svg",
+        "circle-bg": "circle-bg/mureka.svg"
+      },
+      "digests": {
+        "color": "sha256:707d65c9444e57cd23add12a0082ed24f922026db85dd3853250b24c87a6b132",
+        "mono": "sha256:1b3b97a074a9fe5ff9d07a1f36ff701e9fc469de68140ca2eb9135072892a69c",
+        "square-bg": "sha256:c90c21513a92fe962658d0156ba3573a7ac5aa8931b317393b303e07b129b598",
+        "circle-bg": "sha256:87f5066ed422fb6850aaa4328679324dd9815de83c4e2909dfab5046f4421974"
+      }
+    },
+    {
       "slug": "murf",
       "componentName": "Murf",
       "displayName": "Murf AI",
@@ -18190,6 +18496,40 @@
       }
     },
     {
+      "slug": "nict",
+      "componentName": "Nict",
+      "displayName": "NICT",
+      "category": "org",
+      "entityRefs": [
+        "org:nict/nict"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.nict.go.jp/en/common/prefs/hrt0k3000000791k-img/enlogo.svg",
+      "rightsUrl": "https://www.nict.go.jp/en/",
+      "lightContrast": 21,
+      "darkContrast": 19.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/nict.svg",
+        "mono": "mono/nict.svg",
+        "square-bg": "square-bg/nict.svg",
+        "circle-bg": "circle-bg/nict.svg"
+      },
+      "digests": {
+        "color": "sha256:bbb78f4a7e43fc28ed0ca69a102dd2fe2c564f277af1c38f591366b755e79f02",
+        "mono": "sha256:36e7ebdbc047ebce8b096bcfecfa3c5e4dcc2815771a522fc1feb215b0dcc432",
+        "square-bg": "sha256:2959dfd0659d7ef636aaa66f319033b8db5ae29acf06534b3e725ab8786521fd",
+        "circle-bg": "sha256:2c94930dbcf9711297057183032d4c79e412062f49175b8a67544486d44ed889"
+      }
+    },
+    {
       "slug": "nixtla",
       "componentName": "Nixtla",
       "displayName": "Nixtla",
@@ -18221,6 +18561,40 @@
         "mono": "sha256:53c14dd3ad957dfb2cc8c5b0efcbf39f14a149829a2246c16f361a3f2ab19c8f",
         "square-bg": "sha256:c21de30b9e6959697db293680a62aef43260586eee6410eb5ded76cda3a494ba",
         "circle-bg": "sha256:b91bf15bce302aa2c9d9c66a257b2ea1b2574e717796f23a27125a69bb529a91"
+      }
+    },
+    {
+      "slug": "njau",
+      "componentName": "Njau",
+      "displayName": "Nanjing Agricultural University",
+      "category": "org",
+      "entityRefs": [
+        "org:njau/njau"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://upload.wikimedia.org/wikipedia/zh/1/1f/Nanjing_Agricultural_University.svg",
+      "rightsUrl": "https://www.njau.edu.cn/",
+      "lightContrast": 21,
+      "darkContrast": 19.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/njau.svg",
+        "mono": "mono/njau.svg",
+        "square-bg": "square-bg/njau.svg",
+        "circle-bg": "circle-bg/njau.svg"
+      },
+      "digests": {
+        "color": "sha256:5e0f06306952083323bb45ef21767a9f2453edae24efaa7a06d7d989782c0a2c",
+        "mono": "sha256:16847de7a3e1d79ccdadd7593343de8c191800bc799e1beec60c3c49ba0d58ab",
+        "square-bg": "sha256:afd0a4743b0b6bf941f3d8a9b7b7e7cfb796cf12189644f1508f2004c7084f28",
+        "circle-bg": "sha256:6de0f867cb36aed578b633e8132a1eb647dec5343597971c6b4e006c45d02bae"
       }
     },
     {
@@ -20345,6 +20719,40 @@
       }
     },
     {
+      "slug": "paperinstruments",
+      "componentName": "Paperinstruments",
+      "displayName": "Paper Instruments",
+      "category": "org",
+      "entityRefs": [
+        "org:paperinstruments/paperinstruments"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://paperinstruments.com/ultramarine/logos/pi.svg",
+      "rightsUrl": "https://www.paperinstruments.com/",
+      "lightContrast": 19.52,
+      "darkContrast": 19.8,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/paperinstruments.svg",
+        "mono": "mono/paperinstruments.svg",
+        "square-bg": "square-bg/paperinstruments.svg",
+        "circle-bg": "circle-bg/paperinstruments.svg"
+      },
+      "digests": {
+        "color": "sha256:4416734db47c27a56cc248f48b40898e6f8300446b09e16a749d76ba65dc2f1b",
+        "mono": "sha256:186e5ff32e642e61756917ef42078664728414d856ebb1b4cb0d436930d975bc",
+        "square-bg": "sha256:c0a068ee7b765cdf1b15a260bf897b2f5df2a6e8a897f5917eae9074d0abcb19",
+        "circle-bg": "sha256:c41c875c3d32a94b09832be39937a606fb40ceec5f941d04c6a203f4d5f1f3c4"
+      }
+    },
+    {
       "slug": "parallel-web-systems",
       "componentName": "ParallelWebSystems",
       "displayName": "Parallel Web Systems",
@@ -20823,6 +21231,40 @@
         "mono": "sha256:29706843dc44006adc4b450d2811eb9e0175fba26b3cc33c08067aff83f7789c",
         "square-bg": "sha256:ea2f56564324764379052a924ee69aaa971e41cfe93b5ea6305198efcc4674e0",
         "circle-bg": "sha256:8d8c3e56f5a35c92f3ac68da1d3ad8da9e7e5c967a6b3255f5178384c217c74b"
+      }
+    },
+    {
+      "slug": "physicsx",
+      "componentName": "Physicsx",
+      "displayName": "PhysicsX",
+      "category": "org",
+      "entityRefs": [
+        "org:physicsx/physicsx"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.physicsx.ai/",
+      "rightsUrl": "https://www.physicsx.ai/",
+      "lightContrast": null,
+      "darkContrast": null,
+      "usesCurrentColor": true,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/physicsx.svg",
+        "mono": "mono/physicsx.svg",
+        "square-bg": "square-bg/physicsx.svg",
+        "circle-bg": "circle-bg/physicsx.svg"
+      },
+      "digests": {
+        "color": "sha256:62fa885b3f1fda42f3b16e195ffbc3d3c017aa305339c2dfffd373ab89fed9db",
+        "mono": "sha256:95416e6d2754fc203b1cbaf0b570dc6574654fd8738a68e33a3abbcae4e80429",
+        "square-bg": "sha256:bfea6741f4afec645be48a9ed8680e5770526a611128d242498db39b83b38c0c",
+        "circle-bg": "sha256:87c19730c57a01657a5809e7e78c1012555ba0d69f4878dffb16a276433ec082"
       }
     },
     {
@@ -23189,6 +23631,40 @@
       }
     },
     {
+      "slug": "respan",
+      "componentName": "Respan",
+      "displayName": "Respan",
+      "category": "org",
+      "entityRefs": [
+        "org:respan/respan"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://respan.ai/docs/brand/favicon.svg",
+      "rightsUrl": "https://www.respan.ai/",
+      "lightContrast": 18.21,
+      "darkContrast": 19.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/respan.svg",
+        "mono": "mono/respan.svg",
+        "square-bg": "square-bg/respan.svg",
+        "circle-bg": "circle-bg/respan.svg"
+      },
+      "digests": {
+        "color": "sha256:92b46c5b39ceed50eb2c1db0dc858b0c19eec0901299aa34b44863917f0adf33",
+        "mono": "sha256:eae086a370798e2d8732caf982b2c5ad5a674728373046d41d546bc625638871",
+        "square-bg": "sha256:ad5bce1fa12468cb34ac560024137870ce8bd0054a2535aa3d4fae430d90e205",
+        "circle-bg": "sha256:c4b636424289a7baa0aad6f5e80c2932aaf05ffcf0158b2bd5e2f6a8ac302df2"
+      }
+    },
+    {
       "slug": "retell",
       "componentName": "Retell",
       "displayName": "Retell AI",
@@ -24078,6 +24554,40 @@
       }
     },
     {
+      "slug": "samsung",
+      "componentName": "Samsung",
+      "displayName": "Samsung Electronics",
+      "category": "org",
+      "entityRefs": [
+        "org:samsung/samsung"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Samsung_wordmark.svg",
+      "rightsUrl": "https://www.samsung.com/",
+      "lightContrast": 11.41,
+      "darkContrast": 1.74,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/samsung.svg",
+        "mono": "mono/samsung.svg",
+        "square-bg": "square-bg/samsung.svg",
+        "circle-bg": "circle-bg/samsung.svg"
+      },
+      "digests": {
+        "color": "sha256:979298a2c71a99737b452f10acd5a95b685b241db2e2dbbdff68f24e3ecacbd8",
+        "mono": "sha256:8d3a78dd120e7ff904bce1efd157dfd4b1f5793910fc9ec67beedc55cd962881",
+        "square-bg": "sha256:84cb05fa67b10a7e98f7faa5850560e3bc06ee184c3b6c65cde3a6d4fd074390",
+        "circle-bg": "sha256:7d0082b80d929746db5c3676a65a766e85609024005842a0c26a91082cbfa942"
+      }
+    },
+    {
       "slug": "sanas",
       "componentName": "Sanas",
       "displayName": "Sanas",
@@ -24245,6 +24755,40 @@
         "mono": "sha256:b439ab3a2d77de03d3619e6899b35e41e777adad519d246abe612c0c55f25345",
         "square-bg": "sha256:04bb32f1bcc47f4308b7442f736d3b705175bc47bf11dce166b5cdda3d839220",
         "circle-bg": "sha256:724438139bc04da09f9688468987386810df7f32834a603e07556fc084f023ce"
+      }
+    },
+    {
+      "slug": "sbintuitions",
+      "componentName": "Sbintuitions",
+      "displayName": "SB Intuitions",
+      "category": "org",
+      "entityRefs": [
+        "org:sbintuitions/sbintuitions"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.sbintuitions.co.jp/assets/img/common/logo-sb-intuitions.svg",
+      "rightsUrl": "https://www.sbintuitions.co.jp/",
+      "lightContrast": 12.4,
+      "darkContrast": 10.55,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/sbintuitions.svg",
+        "mono": "mono/sbintuitions.svg",
+        "square-bg": "square-bg/sbintuitions.svg",
+        "circle-bg": "circle-bg/sbintuitions.svg"
+      },
+      "digests": {
+        "color": "sha256:01a418f8b536aafe233c90bde2b8defb288c7b33cf08de8f3ccc1b2ac89039bc",
+        "mono": "sha256:9f93b89acef948f3d55adb804309d0d12c63dd520af4a7c692b9aa1196801410",
+        "square-bg": "sha256:8c8d6e6156f32d0c88f5d9adaade0816eacb8e1454dbfab99761dcab426c6c68",
+        "circle-bg": "sha256:aea23aacf1c5d90b9285cab4f4361bb240e85fab5d314d4e8fe17fc7091ffc06"
       }
     },
     {
@@ -24696,6 +25240,40 @@
         "mono": "sha256:b6d9a214cc54a41f548a369f51631bdabe413a40d36e345c3c029d33046de4ca",
         "square-bg": "sha256:2b968a227e6d1099b1045f9070187b44ff7a475cfb848612f0a160cc89e1463a",
         "circle-bg": "sha256:29237b6ac57b3d16e021b53461a4f67b850dcd351dde79b3a6e96fa2ac3bbf1f"
+      }
+    },
+    {
+      "slug": "serverobotics",
+      "componentName": "Serverobotics",
+      "displayName": "Serve Robotics",
+      "category": "org",
+      "entityRefs": [
+        "org:serverobotics/serverobotics"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.serverobotics.com/",
+      "rightsUrl": "https://www.serverobotics.com/",
+      "lightContrast": null,
+      "darkContrast": null,
+      "usesCurrentColor": true,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/serverobotics.svg",
+        "mono": "mono/serverobotics.svg",
+        "square-bg": "square-bg/serverobotics.svg",
+        "circle-bg": "circle-bg/serverobotics.svg"
+      },
+      "digests": {
+        "color": "sha256:b4cd089667eb35419369c5de349fe54099c6861e5b2ecf7fd61e4a44bac875af",
+        "mono": "sha256:fc0f5026f45b8b17afc021185ecffddb0f73fdfbdcf1586ee1a63e4c33e84fff",
+        "square-bg": "sha256:0a18b70445ec86020e22bb967fc1878dd76f1be56dd1c777ed5d4f967fc648d3",
+        "circle-bg": "sha256:8f254fbfa85a55f2cfea22fd8c89d464544f84f4988c1c96cee384d5d4051f9d"
       }
     },
     {
@@ -25663,6 +26241,40 @@
       }
     },
     {
+      "slug": "sonilo",
+      "componentName": "Sonilo",
+      "displayName": "Sonilo",
+      "category": "org",
+      "entityRefs": [
+        "org:sonilo/sonilo"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://platform.sonilo.com/logos/makers/sonilo.svg",
+      "rightsUrl": "https://sonilo.com/",
+      "lightContrast": 21,
+      "darkContrast": 1.06,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/sonilo.svg",
+        "mono": "mono/sonilo.svg",
+        "square-bg": "square-bg/sonilo.svg",
+        "circle-bg": "circle-bg/sonilo.svg"
+      },
+      "digests": {
+        "color": "sha256:ba40b740acc1be5bcf02c930ec6574c304b8f37943f6d84c30d71ae5fe08a2ae",
+        "mono": "sha256:3769995d342b0239813999fb2c5cca197c94e2ec641b761cb1b3d9ff50ef206f",
+        "square-bg": "sha256:7435c8501dd71c509253f67b0494d9038ed0d73f7f6b108f5ee411a8288436fd",
+        "circle-bg": "sha256:7d33b47d983724b2e1c1c75c7cbdbcb81bbb4c6601f5fe291775f995e587ce35"
+      }
+    },
+    {
       "slug": "soniox",
       "componentName": "Soniox",
       "displayName": "Soniox",
@@ -25901,6 +26513,40 @@
         "mono": "sha256:bbe9ab6577e1d837cd5ad31e3e6dbb778eb247d76d4ef4d91ac651ccb381cab7",
         "square-bg": "sha256:988bff7cc80db364b4eb1c4bc164182243633bc7028aa9251348887822e196e4",
         "circle-bg": "sha256:a177f19f3c5b956115b248cda56444cc301e8d0a9a7d267d5e0f12f0af0013ef"
+      }
+    },
+    {
+      "slug": "spectrallabs",
+      "componentName": "Spectrallabs",
+      "displayName": "Spectral Labs",
+      "category": "org",
+      "entityRefs": [
+        "org:spectrallabs/spectrallabs"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.spectrallabs.ai/",
+      "rightsUrl": "https://www.spectrallabs.ai/",
+      "lightContrast": null,
+      "darkContrast": null,
+      "usesCurrentColor": true,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/spectrallabs.svg",
+        "mono": "mono/spectrallabs.svg",
+        "square-bg": "square-bg/spectrallabs.svg",
+        "circle-bg": "circle-bg/spectrallabs.svg"
+      },
+      "digests": {
+        "color": "sha256:1705736d215d0ca8628546c7fd998ba4a93ac72d8c887e4e2c6b82a1ff95679f",
+        "mono": "sha256:915ffd6477734ea0aa30543a11652ab66eddbda77aa48e7f913e6237ea890906",
+        "square-bg": "sha256:432cfaab963607296034d1191de2a627346a9efeebe70f668851a0ac10eba44f",
+        "circle-bg": "sha256:fd7cf939288fb6944f95b77ff7bfa2f265566c1b3da49bdcf4c8e47b62c2b07c"
       }
     },
     {
@@ -27036,6 +27682,40 @@
       }
     },
     {
+      "slug": "tal",
+      "componentName": "Tal",
+      "displayName": "TAL Education Group",
+      "category": "org",
+      "entityRefs": [
+        "org:tal/tal"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.tal.com/tal-assets/logo-mask.Dz255uoB.svg",
+      "rightsUrl": "https://www.tal.com/",
+      "lightContrast": 21,
+      "darkContrast": 1.06,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/tal.svg",
+        "mono": "mono/tal.svg",
+        "square-bg": "square-bg/tal.svg",
+        "circle-bg": "circle-bg/tal.svg"
+      },
+      "digests": {
+        "color": "sha256:4a1874f49435d2bf2a0c1971dacc0dbdcd479847602a2f2955dfbeb02c351916",
+        "mono": "sha256:668ef3ce812f58a83ce16539c914b1e12c5dc5d52148f85f60e8dc56a46f4139",
+        "square-bg": "sha256:5aa0affc3675d78e6177966b7cbb894e800eecb755523331565f16caaca222a2",
+        "circle-bg": "sha256:5e68a2ed867a71a038c90b9c8363b9e65edba1ca35c1b2398bd4710341e40b93"
+      }
+    },
+    {
       "slug": "tartunlp",
       "componentName": "Tartunlp",
       "displayName": "TartuNLP",
@@ -27171,6 +27851,40 @@
         "mono": "sha256:ce3e364af213da201c87aab7868005d915de0ac5f5caf301df09e15039a48542",
         "square-bg": "sha256:84f7194c976b4cf446bfec16634f5259a4628b63689a74e6cf48fb77cfa4df1b",
         "circle-bg": "sha256:7a68f93776fc6685ec7c0c638a3e41a46629c5e90c85b70c7aa0248969d26ffc"
+      }
+    },
+    {
+      "slug": "tbc",
+      "componentName": "Tbc",
+      "displayName": "The Biological Computing Co.",
+      "category": "org",
+      "entityRefs": [
+        "org:tbc/tbc"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.tbc.co/",
+      "rightsUrl": "https://www.tbc.co/",
+      "lightContrast": null,
+      "darkContrast": null,
+      "usesCurrentColor": true,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/tbc.svg",
+        "mono": "mono/tbc.svg",
+        "square-bg": "square-bg/tbc.svg",
+        "circle-bg": "circle-bg/tbc.svg"
+      },
+      "digests": {
+        "color": "sha256:e172ebc7685950c89a65de7ac9f8106f0d3141b624a9b440de8fc5c845a91782",
+        "mono": "sha256:2a5da1e6b567df83e4ba264243e9ab2976e559917c041e601ff666a23905cb72",
+        "square-bg": "sha256:6a506c49ce7dc3d4091a2b7b927715ecaa385ff9a117a135e770463031291093",
+        "circle-bg": "sha256:dce770d0b19312eb12d97c87295af1fe04d6bf63844b145c768e467a54ddc394"
       }
     },
     {
@@ -28213,6 +28927,74 @@
         "mono": "sha256:90779567c235f645bfeace37a09fa2265d2632f28ddc739a1457a5f8208d406c",
         "square-bg": "sha256:434e5cf5b15d5de5e4f892c83ea1c7bb25bb836f17c0bda8f8553460fc752f2a",
         "circle-bg": "sha256:2b0ea787a50eafcf5bd29842349641f413443c830afc629925f8a513d463ffb5"
+      }
+    },
+    {
+      "slug": "tsinghua",
+      "componentName": "Tsinghua",
+      "displayName": "Tsinghua University",
+      "category": "org",
+      "entityRefs": [
+        "org:tsinghua/tsinghua"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Tsinghua_University_Logo.svg",
+      "rightsUrl": "https://www.tsinghua.edu.cn/",
+      "lightContrast": 8.14,
+      "darkContrast": 2.44,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/tsinghua.svg",
+        "mono": "mono/tsinghua.svg",
+        "square-bg": "square-bg/tsinghua.svg",
+        "circle-bg": "circle-bg/tsinghua.svg"
+      },
+      "digests": {
+        "color": "sha256:8c11e093c5f5eac0766563da17b7ce97c708e9776a05f2b30bd74a6c5e8af9f7",
+        "mono": "sha256:c0a30d101ad3ca48c85a25bd04548d7d330c61ad351fb114d9cb6ee8496b552f",
+        "square-bg": "sha256:747042b6eb974b602d1cc52c4afbd9de957389329a1fec7f6be4099ce11bb672",
+        "circle-bg": "sha256:d2d384ce94e6935c9f6049c938938443e904d8017c7bb0ae4dc69e958e56155b"
+      }
+    },
+    {
+      "slug": "tubitak-bilgem",
+      "componentName": "TubitakBilgem",
+      "displayName": "TÜBİTAK BİLGEM",
+      "category": "org",
+      "entityRefs": [
+        "org:tubitak-bilgem/tubitak-bilgem"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.bilge.gov.tr/assets/logo/bilge-logo.svg",
+      "rightsUrl": "https://www.bilge.gov.tr/",
+      "lightContrast": 18.74,
+      "darkContrast": 4.08,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/tubitak-bilgem.svg",
+        "mono": "mono/tubitak-bilgem.svg",
+        "square-bg": "square-bg/tubitak-bilgem.svg",
+        "circle-bg": "circle-bg/tubitak-bilgem.svg"
+      },
+      "digests": {
+        "color": "sha256:bf42f187c64b4536b40a8ccde6533446feaa11719dfac2b97c952adf7b158a06",
+        "mono": "sha256:308f663c80b2f43e3aecbb0003b965d06487774f769868ec248510a445f63a06",
+        "square-bg": "sha256:34d2367cbdae7dc30226e7a2afae700613248a5818cc663a36a5a7a2072f232e",
+        "circle-bg": "sha256:8bb40d7ce4925c34704ef6b4a1e0057464694405c35c06a8e902b61df450b930"
       }
     },
     {
