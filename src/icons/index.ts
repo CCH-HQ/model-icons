@@ -188,6 +188,7 @@ export { Databricks } from "./databricks.js";
 export { Datadog } from "./datadog.js";
 export { Datalab } from "./datalab.js";
 export { Daytona } from "./daytona.js";
+export { DecapodLabs } from "./decapod-labs.js";
 export { Decart } from "./decart.js";
 export { DeepbrainAi } from "./deepbrain-ai.js";
 export { DeepCogito } from "./deepcogito.js";

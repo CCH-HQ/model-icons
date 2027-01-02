@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.38",
-  "iconCount": 933,
-  "variantCount": 3732,
+  "packageVersion": "0.1.39",
+  "iconCount": 934,
+  "variantCount": 3736,
   "variants": [
     "color",
     "mono",
@@ -11,7 +11,7 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 719,
+    "org": 720,
     "provider": 147,
     "subbrand": 32,
     "client": 35
@@ -22,10 +22,10 @@
     "lowContrastDark": 177
   },
   "registryStats": {
-    "modelsIndexed": 5351,
+    "modelsIndexed": 5352,
     "bindingsIndexed": 4867,
-    "exactLookupEntries": 7155,
-    "vendorsIndexed": 1215
+    "exactLookupEntries": 7156,
+    "vendorsIndexed": 1216
   },
   "icons": [
     {
@@ -6632,6 +6632,40 @@
         "mono": "sha256:1c0eb9f74c082291879961224fff5347b4fb176ee6fc6d3ed7b2e9b00656ca37",
         "square-bg": "sha256:b1d17b04f354522097cdf32cf2e318aa4007ac351ceba3ca79679e04c7fe927b",
         "circle-bg": "sha256:a9a8087820995975276c1778025940f3c3508e6bdf091085e5aad201ec1d6cbf"
+      }
+    },
+    {
+      "slug": "decapod-labs",
+      "componentName": "DecapodLabs",
+      "displayName": "Decapod Labs",
+      "category": "org",
+      "entityRefs": [
+        "org:decapod-labs/decapod-labs"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://decapodlabs.ai/assets/decapod-labs-mark.svg",
+      "rightsUrl": "https://decapodlabs.ai/trust/index.html",
+      "lightContrast": 3.55,
+      "darkContrast": 5.6,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/decapod-labs.svg",
+        "mono": "mono/decapod-labs.svg",
+        "square-bg": "square-bg/decapod-labs.svg",
+        "circle-bg": "circle-bg/decapod-labs.svg"
+      },
+      "digests": {
+        "color": "sha256:4657ff7e56d0a8a14645def584dfcd795d235bf569951f5c2bffe07ab1737ba2",
+        "mono": "sha256:f0aa2ab4ecf8fe8742f8b0e0a862229bdefb558440e24efabe263cac2b9a07e6",
+        "square-bg": "sha256:bd48b46c011a049c98231865976c145bcb2df7baa6136a134e4cd753b6146e25",
+        "circle-bg": "sha256:3be9d7d82b57a2722f20b58ab8e4ec04b8962b28a80e397088a2402d7c6fc7da"
       }
     },
     {
