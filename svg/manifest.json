@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.40",
-  "iconCount": 934,
-  "variantCount": 3736,
+  "packageVersion": "0.1.41",
+  "iconCount": 961,
+  "variantCount": 3844,
   "variants": [
     "color",
     "mono",
@@ -11,21 +11,21 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 720,
+    "org": 747,
     "provider": 147,
     "subbrand": 32,
     "client": 35
   },
   "contrastStats": {
-    "usesCurrentColor": 164,
-    "lowContrastLight": 64,
-    "lowContrastDark": 177
+    "usesCurrentColor": 165,
+    "lowContrastLight": 68,
+    "lowContrastDark": 185
   },
   "registryStats": {
-    "modelsIndexed": 5353,
-    "bindingsIndexed": 4867,
-    "exactLookupEntries": 7157,
-    "vendorsIndexed": 1216
+    "modelsIndexed": 5768,
+    "bindingsIndexed": 4970,
+    "exactLookupEntries": 7661,
+    "vendorsIndexed": 1264
   },
   "icons": [
     {
@@ -98,6 +98,40 @@
         "mono": "sha256:1958a07bc3002b9b6bbb13c66ba5042166e8a27ec0585a67b9f84ccdbca8284d",
         "square-bg": "sha256:f24fe404abc8a57be3610a042d6c8a4eb861376de0b55341ab300294d743df1e",
         "circle-bg": "sha256:9eec95acae0c2663cf3f61e342a1f962d9000729f8c3af3dfa218b89c685c6b8"
+      }
+    },
+    {
+      "slug": "310-ai",
+      "componentName": "Icon310Ai",
+      "displayName": "310.ai",
+      "category": "org",
+      "entityRefs": [
+        "org:310-ai/310-ai"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://310.ai/",
+      "rightsUrl": "https://310.ai/",
+      "lightContrast": 3.99,
+      "darkContrast": 11.5,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/310-ai.svg",
+        "mono": "mono/310-ai.svg",
+        "square-bg": "square-bg/310-ai.svg",
+        "circle-bg": "circle-bg/310-ai.svg"
+      },
+      "digests": {
+        "color": "sha256:f788bbee15165943197632bf816d093ec15d95dcb6e33ae1969e7a2833e5ca2a",
+        "mono": "sha256:af8c126b34af7649a839a151f4f29240b5087cea49eabbeee06c939fc6247655",
+        "square-bg": "sha256:21216e71ba8e6513af8a3eef966f6dd78bf7179aa467115f5719b3e5ebadaeff",
+        "circle-bg": "sha256:ccf699e2337c3dc8a96f21b77908bfd8f72e4993cc3e9d643aeca86e0237ef3b"
       }
     },
     {
@@ -4552,6 +4586,40 @@
       }
     },
     {
+      "slug": "changhong",
+      "componentName": "Changhong",
+      "displayName": "Changhong",
+      "category": "org",
+      "entityRefs": [
+        "org:changhong/changhong"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://upload.wikimedia.org/wikipedia/en/0/0f/Changhong.svg",
+      "rightsUrl": "https://group.changhong.com/",
+      "lightContrast": 4,
+      "darkContrast": 4.98,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/changhong.svg",
+        "mono": "mono/changhong.svg",
+        "square-bg": "square-bg/changhong.svg",
+        "circle-bg": "circle-bg/changhong.svg"
+      },
+      "digests": {
+        "color": "sha256:84a45c03740797499873d1321357ca7eb429df2c80d07b22bc83a6bb8480e1fe",
+        "mono": "sha256:71260322c7a0cc7f69e823af6d62a635dc2d9e2a0d96bb794e4797a16dd93987",
+        "square-bg": "sha256:83206ed6cfe4b80e6ab90aa9514c9add71d4c12f3006baa42abf27f19a6b6f06",
+        "circle-bg": "sha256:d43d086755549a24d09a5d17320e9afb2a468a07c936f1159a637c3ff071991b"
+      }
+    },
+    {
       "slug": "character-ai",
       "componentName": "CharacterAI",
       "displayName": "Character.AI",
@@ -4722,6 +4790,40 @@
         "mono": "sha256:e80086c930e0db6ed96748aa64e0e857679b24ab169e76dc7b087b216701bc62",
         "square-bg": "sha256:b610ec616388e2b58a3896198a792839ad6c1cb49c17d0c6739ff2e71b6253a6",
         "circle-bg": "sha256:1947f79ed173c29a92f840ffbaca0957a5d36a62efcfc2189138a63c0c967054"
+      }
+    },
+    {
+      "slug": "china-logistics",
+      "componentName": "ChinaLogistics",
+      "displayName": "China Logistics Group",
+      "category": "org",
+      "entityRefs": [
+        "org:china-logistics/china-logistics"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.chinalogisticsgroup.com.cn/",
+      "rightsUrl": "https://www.chinalogisticsgroup.com.cn/",
+      "lightContrast": 17.18,
+      "darkContrast": 7.12,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/china-logistics.svg",
+        "mono": "mono/china-logistics.svg",
+        "square-bg": "square-bg/china-logistics.svg",
+        "circle-bg": "circle-bg/china-logistics.svg"
+      },
+      "digests": {
+        "color": "sha256:efa3326724c8d206d43b830c54dbcd8e2c9e08159bc9f5eeb26614acced2f797",
+        "mono": "sha256:2f6a9f28af0c6f4b341fc012f73799a6b1800d4339acda7723afaa56ca3114b3",
+        "square-bg": "sha256:a373248e766085ba86d53858e87f39cf0d4639de1158dc270b54c55030a09d03",
+        "circle-bg": "sha256:3ce390965b5af601c4f710ab0d35a29f5b6403156ac1e14ec41a892bb6c6784e"
       }
     },
     {
@@ -6394,6 +6496,40 @@
       }
     },
     {
+      "slug": "dahua",
+      "componentName": "Dahua",
+      "displayName": "Dahua Technology",
+      "category": "org",
+      "entityRefs": [
+        "org:dahua/dahua"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Dahua_Technology_logo.svg",
+      "rightsUrl": "https://www.dahuasecurity.com/",
+      "lightContrast": 21,
+      "darkContrast": 4.14,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/dahua.svg",
+        "mono": "mono/dahua.svg",
+        "square-bg": "square-bg/dahua.svg",
+        "circle-bg": "circle-bg/dahua.svg"
+      },
+      "digests": {
+        "color": "sha256:fb7126506671950d30c0d9d1fc19eec7dfbce587a2b33b8a5c4b28a9b2747a05",
+        "mono": "sha256:e19f286c6e893415af37128c7d0b5a9dbff0334a7ee437f3d845363838c64719",
+        "square-bg": "sha256:68bd04984ef443c74e0795c6654b839f298451a208099cb22305d3d17fca01bb",
+        "circle-bg": "sha256:593dd09434809f83cc2e62e58ad57c3899811e19873c4f5191043ad287ca5b5a"
+      }
+    },
+    {
       "slug": "daily",
       "componentName": "Daily",
       "displayName": "Daily",
@@ -7403,6 +7539,40 @@
       }
     },
     {
+      "slug": "dobot",
+      "componentName": "Dobot",
+      "displayName": "DOBOT",
+      "category": "org",
+      "entityRefs": [
+        "org:dobot/dobot"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.dobot-robots.com/",
+      "rightsUrl": "https://www.dobot-robots.com/",
+      "lightContrast": 21,
+      "darkContrast": 1.06,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/dobot.svg",
+        "mono": "mono/dobot.svg",
+        "square-bg": "square-bg/dobot.svg",
+        "circle-bg": "circle-bg/dobot.svg"
+      },
+      "digests": {
+        "color": "sha256:38834433e5093dfdf721bad7585e4a1815fcaec15ad9ab120aa0d0fd512f08b9",
+        "mono": "sha256:b37b2a496001912899db5af8a809d1a2acabd88966fbe767b12575f9534f1636",
+        "square-bg": "sha256:b23873feee6726276a11aee057432e26db299a776f3297d4d9620894128e0c21",
+        "circle-bg": "sha256:68593247ffc2147f3c73cfefce948337c55edf0c3125f6ad522220d0ff83e5d1"
+      }
+    },
+    {
       "slug": "docling-project",
       "componentName": "DoclingProject",
       "displayName": "Docling Project",
@@ -7779,6 +7949,40 @@
         "mono": "sha256:22f0aac456bdfba98742b51e3252914897a476e046a48ac544bd4a3079734e54",
         "square-bg": "sha256:5908b4cc663d674f054464bda6562a9341f37be143740eedb0b07148e9d9e8f1",
         "circle-bg": "sha256:bf1685bd95b557b98319322762536a1f3d134f63e46dd9cb19877e9f8e9de34a"
+      }
+    },
+    {
+      "slug": "ecnu",
+      "componentName": "Ecnu",
+      "displayName": "East China Normal University",
+      "category": "org",
+      "entityRefs": [
+        "org:ecnu/ecnu"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://upload.wikimedia.org/wikipedia/zh/d/db/ECNU_Emblem.svg",
+      "rightsUrl": "https://www.ecnu.edu.cn/",
+      "lightContrast": 6.87,
+      "darkContrast": 2.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/ecnu.svg",
+        "mono": "mono/ecnu.svg",
+        "square-bg": "square-bg/ecnu.svg",
+        "circle-bg": "circle-bg/ecnu.svg"
+      },
+      "digests": {
+        "color": "sha256:809b7731af07c4d16f0c0818969d9823f9e12ce50d648faa1ce79b6583abd6a6",
+        "mono": "sha256:601c45c2ac1e107ad9fedd6dddaee719058f3485b6d0463505569d8d74533623",
+        "square-bg": "sha256:450df43d6dd31b0164ff6af99098abd8778a55fb5dfdf4c888b8bef42026e856",
+        "circle-bg": "sha256:d51f6d7efbda3b9eb36ae246a0f7156f10b752699d6d921de9c55d353354f195"
       }
     },
     {
@@ -8605,6 +8809,74 @@
         "mono": "sha256:b8bd9aad2b6057a02553cddf30efda3c8be4b2a637bb076f14bf95c535401e18",
         "square-bg": "sha256:7042aa0a66f22b87b5c078ca3e395edabbfa1dd2a434653ce57d53d93f32b3a1",
         "circle-bg": "sha256:f1401fbf7f17f53d86c644d0fc6606f8eb02de4c81653f75b50a92bd533720f8"
+      }
+    },
+    {
+      "slug": "ezviz",
+      "componentName": "Ezviz",
+      "displayName": "EZVIZ",
+      "category": "org",
+      "entityRefs": [
+        "org:ezviz/ezviz"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.ezviz.com/safari-pinned-tab.svg",
+      "rightsUrl": "https://www.ezviz.com/",
+      "lightContrast": 21,
+      "darkContrast": 1.06,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/ezviz.svg",
+        "mono": "mono/ezviz.svg",
+        "square-bg": "square-bg/ezviz.svg",
+        "circle-bg": "circle-bg/ezviz.svg"
+      },
+      "digests": {
+        "color": "sha256:c84ee0b571319347650f530fd3def5987af167084c47682fa07e098d166c97d5",
+        "mono": "sha256:b3a29a0fbff1a57e7ffd688d6863ba7b63689135ee16ad49024fde29fcd5faeb",
+        "square-bg": "sha256:6d52443cec16ced66aec44c4da0ed73156196838d2af6f853c5caaba4ca902bb",
+        "circle-bg": "sha256:6bb9c711b1ff7ccb66e2fa2488768b490b57eec508e9d9d99c9cef998d0478cd"
+      }
+    },
+    {
+      "slug": "factory",
+      "componentName": "Factory",
+      "displayName": "Factory",
+      "category": "org",
+      "entityRefs": [
+        "org:factory/factory"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://factory.com/",
+      "rightsUrl": "https://factory.ai/",
+      "lightContrast": null,
+      "darkContrast": null,
+      "usesCurrentColor": true,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/factory.svg",
+        "mono": "mono/factory.svg",
+        "square-bg": "square-bg/factory.svg",
+        "circle-bg": "circle-bg/factory.svg"
+      },
+      "digests": {
+        "color": "sha256:ce46b319f66aa225b1d1af63fc82b7cd38fbdf530693c1a928638b0b61c9c35d",
+        "mono": "sha256:7a98dc7872a835951c4be7077b2e275246cadbd64c9b22a3d8e87b73033faaa1",
+        "square-bg": "sha256:951ef7e3b38808522bd6ca671417b7d940239be5d05cb0907d7402b1ccd8be02",
+        "circle-bg": "sha256:d57725c5ae6d0340f612047b586cf5b7f9fd9d79e53904039f190864232978e6"
       }
     },
     {
@@ -13294,6 +13566,40 @@
       }
     },
     {
+      "slug": "jd",
+      "componentName": "Jd",
+      "displayName": "JD.com",
+      "category": "org",
+      "entityRefs": [
+        "org:jd/jd"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://upload.wikimedia.org/wikipedia/zh/c/c4/JD.com_logo_%282017_ver.%29.svg",
+      "rightsUrl": "https://jdcorporateblog.com/",
+      "lightContrast": 19.41,
+      "darkContrast": 19.42,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/jd.svg",
+        "mono": "mono/jd.svg",
+        "square-bg": "square-bg/jd.svg",
+        "circle-bg": "circle-bg/jd.svg"
+      },
+      "digests": {
+        "color": "sha256:5777d937f16b67539f0f0b4083bceb920ae5aa5afe9bda2f9c602adfe9e0f6c6",
+        "mono": "sha256:426e47ef74c91e11db6c1ad936942e0f3b07ce2ff3809472c42651d52e8e4930",
+        "square-bg": "sha256:6b628f1e759d6b0851d4b2359952340d3f633f31481f43c4d8bfb59b0f6cfe82",
+        "circle-bg": "sha256:dfa2defc14e5cae3e6f076752fd038b15b74b40946512bf9a79641d7e4f14fe0"
+      }
+    },
+    {
       "slug": "jigsawstack",
       "componentName": "Jigsawstack",
       "displayName": "JigsawStack",
@@ -14141,6 +14447,40 @@
         "mono": "sha256:240cdfae77fe157330e1768cf698476669152b59beae9bd7730cd2ab28ca91fd",
         "square-bg": "sha256:293707d9ce2994fdc654bfa3dab84de673bd4591a486239a09164d6685fee538",
         "circle-bg": "sha256:4a69c03d7c0005128de49b5dac2d05d71b5a0ebcc7320a596728a95f39630bd3"
+      }
+    },
+    {
+      "slug": "konan-technology",
+      "componentName": "KonanTechnology",
+      "displayName": "Konan Technology",
+      "category": "org",
+      "entityRefs": [
+        "org:konan-technology/konan-technology"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.konantech.com/images/logo.svg",
+      "rightsUrl": "https://www.konantech.com/",
+      "lightContrast": 18.11,
+      "darkContrast": 19.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/konan-technology.svg",
+        "mono": "mono/konan-technology.svg",
+        "square-bg": "square-bg/konan-technology.svg",
+        "circle-bg": "circle-bg/konan-technology.svg"
+      },
+      "digests": {
+        "color": "sha256:c13f53729ec9e28eba7493166efe0fa89fcb48674e4ccc8026548b3adf5bb5d6",
+        "mono": "sha256:b03adbe667361df771433d50b2ccc377df6ab43d91da98ad87e0485c4b053ae1",
+        "square-bg": "sha256:17f7503b9b23e4a330ddd9ad87dcd4b388862baa95868f8c37a2419f297a90c9",
+        "circle-bg": "sha256:c60e3cecdb00b6589bbf7883ee0e0531256452839590ba73bb39e26f176de5ea"
       }
     },
     {
@@ -15010,6 +15350,40 @@
         "mono": "sha256:124385dba3c479e8f0ac73717dd10dc2bcc1d8e8509c9778028332bcd2cfe652",
         "square-bg": "sha256:dbb8eb6ae43ed2ba59853ee66444c763710215ca80d100f93091d6add69b8920",
         "circle-bg": "sha256:a4a714440474e768b3ef0ed6b34903eed72c1ce9e60b8c434453035a7b92a8f6"
+      }
+    },
+    {
+      "slug": "lightblue",
+      "componentName": "Lightblue",
+      "displayName": "Lightblue",
+      "category": "org",
+      "entityRefs": [
+        "org:lightblue/lightblue"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.lightblue-tech.com/assets/img/common/siteLogo.svg",
+      "rightsUrl": "https://www.lightblue-tech.com/",
+      "lightContrast": 21,
+      "darkContrast": 15.44,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/lightblue.svg",
+        "mono": "mono/lightblue.svg",
+        "square-bg": "square-bg/lightblue.svg",
+        "circle-bg": "circle-bg/lightblue.svg"
+      },
+      "digests": {
+        "color": "sha256:db09a322f56723f5746bc1f59454ea7c0d6371165c33711508b914d6a9f6b6d7",
+        "mono": "sha256:3139f518d04cbdad5e0368fb13d8721d6d70a55b81c310f279a0b795e5677ce7",
+        "square-bg": "sha256:5e2ec91f2832a5059f6f1777c4fbbde69eedfe2a0b5161f80d5d5f9f272c0ee2",
+        "circle-bg": "sha256:26548bae77f7811b5894f378e7f56c097bf7174ce2c2065932597093f888d6fb"
       }
     },
     {
@@ -17079,6 +17453,40 @@
       }
     },
     {
+      "slug": "midu",
+      "componentName": "Midu",
+      "displayName": "Midu",
+      "category": "org",
+      "entityRefs": [
+        "org:midu/midu"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.midu.com/rms/files/web-midu/assets/images/home-index/h5-4/dataQ.svg",
+      "rightsUrl": "https://www.midu.com/",
+      "lightContrast": 21,
+      "darkContrast": 6.8,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/midu.svg",
+        "mono": "mono/midu.svg",
+        "square-bg": "square-bg/midu.svg",
+        "circle-bg": "circle-bg/midu.svg"
+      },
+      "digests": {
+        "color": "sha256:481827d51af1504abeced643165b64b5416162a2b762cc484925b62c6a3a573f",
+        "mono": "sha256:4dfe9537df001943ebe0d45391520e0e8c31409fb3d654b6aa97caea6e1e57bc",
+        "square-bg": "sha256:3bf5fa642762269792b8413b1b2fb8942b965b734c616a62b550282c787d1e2d",
+        "circle-bg": "sha256:00bda9cd7e12c139cec0064cb7244e4752882e296fe801e47f0358fe568a25fc"
+      }
+    },
+    {
       "slug": "mimo-api",
       "componentName": "MimoApi",
       "displayName": "Xiaomi MiMo API",
@@ -17288,6 +17696,40 @@
         "mono": "sha256:f6a4435296c6114b57dd8c1a4e296ca1a6f2277af102de2149e5c3bd1d388445",
         "square-bg": "sha256:c775ef0aee2e1634e792ac2dc3cb03f3d8654b7318e80d6c39d90ba94fa5a96e",
         "circle-bg": "sha256:f7d41c3648fd72e79204ede9c6683adf825a4d8be58316d1b6c3159039c469c5"
+      }
+    },
+    {
+      "slug": "mit-han-lab",
+      "componentName": "MitHanLab",
+      "displayName": "MIT Han Lab",
+      "category": "org",
+      "entityRefs": [
+        "org:mit-han-lab/mit-han-lab"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://cdn.prod.website-files.com/64f4d663be17b6544a586bac/6af38c2328062015acb0a6a7_HL_sub-brand_lockup_one-line_rgb_mit-red.svg",
+      "rightsUrl": "https://hanlab.mit.edu/",
+      "lightContrast": 21,
+      "darkContrast": 1.67,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/mit-han-lab.svg",
+        "mono": "mono/mit-han-lab.svg",
+        "square-bg": "square-bg/mit-han-lab.svg",
+        "circle-bg": "circle-bg/mit-han-lab.svg"
+      },
+      "digests": {
+        "color": "sha256:a1f8331581299e25281cb8a971d05956f8f766be5b708acfd96e321787e04c83",
+        "mono": "sha256:8b2cb006c23d29452e548a7dbc41e59decc933816bca0993a1779062b4d5eb66",
+        "square-bg": "sha256:1012a0067886fb5f9f1ddc3611b69747004db6c3f15af04e93da6d4738f04994",
+        "circle-bg": "sha256:065e04da9cd039de9d1ec60f25d3b9e9255b611e0a57a4f421194ba6cc7e8f7c"
       }
     },
     {
@@ -17565,6 +18007,40 @@
         "mono": "sha256:46846df7d5b5d066625cf02ff82a01b3c26923690243fe14217c8e0d53aa51f4",
         "square-bg": "sha256:bddbb7dec539bb6d7cb0a02abac6f86afb3bda658989930c4ac29a4e816d4154",
         "circle-bg": "sha256:c790f2efe23713b9db1a583c2b9d1ed0f7786d37f8222ebfe44871fd9139500d"
+      }
+    },
+    {
+      "slug": "moonvalley",
+      "componentName": "Moonvalley",
+      "displayName": "Moonvalley",
+      "category": "org",
+      "entityRefs": [
+        "org:moonvalley/moonvalley"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.moonvalley.com/",
+      "rightsUrl": "https://www.moonvalley.com/",
+      "lightContrast": 1.41,
+      "darkContrast": 14.07,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/moonvalley.svg",
+        "mono": "mono/moonvalley.svg",
+        "square-bg": "square-bg/moonvalley.svg",
+        "circle-bg": "circle-bg/moonvalley.svg"
+      },
+      "digests": {
+        "color": "sha256:a42a741865f602a27af7b472923d3398ba70b7cf2275e0a5bf2a6e588e7b056e",
+        "mono": "sha256:46c2eae83dbe994a44d30f873abb7c8b13a08512896bd9fd8f97b368cae07304",
+        "square-bg": "sha256:3f0d852468a15994f54c930e39b11cc9158d5220208dac819873a910a0ba6f84",
+        "circle-bg": "sha256:c4e4818fef16aee9a83cb337a3ec62de4c3d8db19b8bc1c24b1a600e0caf250f"
       }
     },
     {
@@ -18561,6 +19037,40 @@
         "mono": "sha256:36e7ebdbc047ebce8b096bcfecfa3c5e4dcc2815771a522fc1feb215b0dcc432",
         "square-bg": "sha256:2959dfd0659d7ef636aaa66f319033b8db5ae29acf06534b3e725ab8786521fd",
         "circle-bg": "sha256:2c94930dbcf9711297057183032d4c79e412062f49175b8a67544486d44ed889"
+      }
+    },
+    {
+      "slug": "nio",
+      "componentName": "Nio",
+      "displayName": "NIO",
+      "category": "org",
+      "entityRefs": [
+        "org:nio/nio"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://cdn-udp-public.eu.nio.com/www-nio/cdn-static/mynio/nextjs/images/icons/nio-logo-white.svg",
+      "rightsUrl": "https://www.nio.com/",
+      "lightContrast": 1,
+      "darkContrast": 19.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/nio.svg",
+        "mono": "mono/nio.svg",
+        "square-bg": "square-bg/nio.svg",
+        "circle-bg": "circle-bg/nio.svg"
+      },
+      "digests": {
+        "color": "sha256:86ba85ebd481b5bd59cdac4183fdec6bc65cfa910dadec7366f8170117b136be",
+        "mono": "sha256:2275549ae94550d0760e16a6d738821e5e2befbd14f5d8643322ab43422d9127",
+        "square-bg": "sha256:4b5d7ec341720889cbf24a8df8ccabaa5555409c90eb3fe8e2dfa847b1e5a5d2",
+        "circle-bg": "sha256:dc7ecd7925c6262f952e7a1131c4f4675244ecea58f5726840a56651062d01a7"
       }
     },
     {
@@ -23106,6 +23616,40 @@
       }
     },
     {
+      "slug": "rakuten",
+      "componentName": "Rakuten",
+      "displayName": "Rakuten Group",
+      "category": "org",
+      "entityRefs": [
+        "org:rakuten/rakuten"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://global.rakuten.com/corp/assets/img/common/logo.svg",
+      "rightsUrl": "https://global.rakuten.com/",
+      "lightContrast": 21,
+      "darkContrast": 3.05,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/rakuten.svg",
+        "mono": "mono/rakuten.svg",
+        "square-bg": "square-bg/rakuten.svg",
+        "circle-bg": "circle-bg/rakuten.svg"
+      },
+      "digests": {
+        "color": "sha256:400b2a331f16586a07c9f1cfdd8d24fe1e3e24b5a0c7aeea5601b709a9e7795a",
+        "mono": "sha256:2e34e8036ca418fb24aa34125bca5c723840b429dc91bf9970ae6c91d37f17fb",
+        "square-bg": "sha256:cf047151c53149f317e88d777be3c37006ada5b7420fbe58d1168645d9a3bc4c",
+        "circle-bg": "sha256:ce9211726f53fc29375563ad4967420f789c282612beee32ae0ce669f0e919fa"
+      }
+    },
+    {
       "slug": "recraft",
       "componentName": "Recraft",
       "displayName": "Recraft",
@@ -25860,6 +26404,40 @@
       }
     },
     {
+      "slug": "sjtu",
+      "componentName": "Sjtu",
+      "displayName": "Shanghai Jiao Tong University",
+      "category": "org",
+      "entityRefs": [
+        "org:sjtu/sjtu"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://upload.wikimedia.org/wikipedia/zh/d/d5/SJTU_emblem.svg",
+      "rightsUrl": "https://www.sjtu.edu.cn/",
+      "lightContrast": 6.35,
+      "darkContrast": 3.13,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/sjtu.svg",
+        "mono": "mono/sjtu.svg",
+        "square-bg": "square-bg/sjtu.svg",
+        "circle-bg": "circle-bg/sjtu.svg"
+      },
+      "digests": {
+        "color": "sha256:4e9caf200ca66a7fe57e66837b134fa3bf2f56799c89e88cca9384d1d9703a36",
+        "mono": "sha256:08d06c01eeac790c8200b1718d8711c783f0447c149e2526e5829737a82b5799",
+        "square-bg": "sha256:55ab8500af22aed2f7baee6afc48a03349dd2d99ea5928b86eb1f3eccd100881",
+        "circle-bg": "sha256:81755113bcfeaa3602034ac00c0d16e8a6c77400193842e234f17b55e3c8dc20"
+      }
+    },
+    {
       "slug": "skt",
       "componentName": "Skt",
       "displayName": "SK Telecom",
@@ -26031,6 +26609,40 @@
         "mono": "sha256:6722a48aa5b7afd29b01fe8b487bd583d8b48721a709b3c2950bfaddd6ef87e6",
         "square-bg": "sha256:5fe81302bae121892a7c7a8e04627a3015350722953c45d04ff61ff9f98040a8",
         "circle-bg": "sha256:9095a298426e9880133ee92e2ecaa3e3764b4bbb5abea2a1fcb2887fb97b0ee8"
+      }
+    },
+    {
+      "slug": "snap-research",
+      "componentName": "SnapResearch",
+      "displayName": "Snap Research",
+      "category": "org",
+      "entityRefs": [
+        "org:snap-research/snap-research"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://research.snap.com/assets/img/snap-logo.svg",
+      "rightsUrl": "https://research.snap.com/",
+      "lightContrast": 21,
+      "darkContrast": 19.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/snap-research.svg",
+        "mono": "mono/snap-research.svg",
+        "square-bg": "square-bg/snap-research.svg",
+        "circle-bg": "circle-bg/snap-research.svg"
+      },
+      "digests": {
+        "color": "sha256:ddc9b2987318a86f17fbb39d2952f2d498aaddfcad9e0cef8ead17bdfa856212",
+        "mono": "sha256:0f9e547f9cf9cbdf269934eec2f9652863603a92592b438191d5286cfe5ee45e",
+        "square-bg": "sha256:1a17e6af2703ee3d2c4eb0080aff4fa0432b97999b20b4b230c1fd3bde221476",
+        "circle-bg": "sha256:009c39d1869752791ddfb55445aa11e248e22e0e31574ca2395c7e911d45e7b5"
       }
     },
     {
@@ -26997,6 +27609,40 @@
       }
     },
     {
+      "slug": "stanford",
+      "componentName": "Stanford",
+      "displayName": "Stanford University",
+      "category": "org",
+      "entityRefs": [
+        "org:stanford/stanford"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www-media.stanford.edu/assets/favicon/safari-pinned-tab.svg",
+      "rightsUrl": "https://www.stanford.edu/",
+      "lightContrast": 21,
+      "darkContrast": 19.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/stanford.svg",
+        "mono": "mono/stanford.svg",
+        "square-bg": "square-bg/stanford.svg",
+        "circle-bg": "circle-bg/stanford.svg"
+      },
+      "digests": {
+        "color": "sha256:c462c204a355d8347cd1906c358c86cdd425ae5ab39def9693fb95b806861ba8",
+        "mono": "sha256:f62d48b86aba37aa16cd6708834fd1c77d8326ca15b784834adfb8af13002d10",
+        "square-bg": "sha256:444c88afeedf5f08caf32eaccf318c1ecc7c78339f60cc0b41f83ed36f5998fb",
+        "circle-bg": "sha256:67ececdfb17106245875eb73c09d68c106ae970ad7f3c62cfc04661b22888286"
+      }
+    },
+    {
       "slug": "steel-dev",
       "componentName": "SteelDev",
       "displayName": "Steel",
@@ -27066,6 +27712,40 @@
         "mono": "sha256:0b88b17159f24ac984e8139887184471d55b8fb55b5af8bc053d78420b059332",
         "square-bg": "sha256:2f20f3ec11ed5d32def07e01193cdb2a7289d29c44e5b1fde63589143cfd267c",
         "circle-bg": "sha256:792ff7e7641215f37850c8428c93935bc4e34fac096e5b8fc31384fd91be35e5"
+      }
+    },
+    {
+      "slug": "stockmark",
+      "componentName": "Stockmark",
+      "displayName": "Stockmark",
+      "category": "org",
+      "entityRefs": [
+        "org:stockmark/stockmark"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://stockmark.co.jp/wp/wp-content/themes/stockmark/assets/img/logo.svg",
+      "rightsUrl": "https://stockmark.co.jp/",
+      "lightContrast": 17.31,
+      "darkContrast": 1.15,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/stockmark.svg",
+        "mono": "mono/stockmark.svg",
+        "square-bg": "square-bg/stockmark.svg",
+        "circle-bg": "circle-bg/stockmark.svg"
+      },
+      "digests": {
+        "color": "sha256:a6d3af4f969e09df186ef54661428c7229b28b64080158929793a6adacf07cb3",
+        "mono": "sha256:4571f79257d34d0a61299397b6b7a9329dfd84e302af8499edb628cbedf44030",
+        "square-bg": "sha256:3b080aa0e49a0034a8f336ef8dd6a22cea7f22371a3fb41116ccdc4af619d587",
+        "circle-bg": "sha256:3a5be6592478f9de26f54f0fd7d716e1e94d9c6fe0752268887be6e9abac3acd"
       }
     },
     {
@@ -29383,6 +30063,40 @@
       }
     },
     {
+      "slug": "uc-berkeley",
+      "componentName": "UcBerkeley",
+      "displayName": "UC Berkeley",
+      "category": "org",
+      "entityRefs": [
+        "org:uc-berkeley/uc-berkeley"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://upload.wikimedia.org/wikipedia/en/8/85/University_of_California%2C_Berkeley_Logo_2024.svg",
+      "rightsUrl": "https://www.berkeley.edu/",
+      "lightContrast": 13.65,
+      "darkContrast": 1.46,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/uc-berkeley.svg",
+        "mono": "mono/uc-berkeley.svg",
+        "square-bg": "square-bg/uc-berkeley.svg",
+        "circle-bg": "circle-bg/uc-berkeley.svg"
+      },
+      "digests": {
+        "color": "sha256:477da1c5f95ce3f7359dedd1975b9e43019fc353986e0892c9409e68849368bd",
+        "mono": "sha256:2db69b846cdef729bd615546716819ab8102643ef6057ad8a2a66e7fd7388174",
+        "square-bg": "sha256:14c4db42c31e70e0977f82797515ba2b000235c59234aec8017cf454d7bb5778",
+        "circle-bg": "sha256:9b72525654a926fdb04fb05487f9ae5bac2f742833305730b3d9396ecc77080e"
+      }
+    },
+    {
       "slug": "udio",
       "componentName": "Udio",
       "displayName": "Udio",
@@ -29622,6 +30336,40 @@
       }
     },
     {
+      "slug": "unisound",
+      "componentName": "Unisound",
+      "displayName": "Unisound",
+      "category": "org",
+      "entityRefs": [
+        "org:unisound/unisound"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://ai.unisound.com/static/logo-new.a9348090.svg",
+      "rightsUrl": "https://ai.unisound.com/",
+      "lightContrast": 1,
+      "darkContrast": 19.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/unisound.svg",
+        "mono": "mono/unisound.svg",
+        "square-bg": "square-bg/unisound.svg",
+        "circle-bg": "circle-bg/unisound.svg"
+      },
+      "digests": {
+        "color": "sha256:f3008de2a2b3a342450d107c7e9a54cba7d62e5a2822ce37c160724ec78baf0e",
+        "mono": "sha256:899b456e3fdc04d72a1d3e956ec37f5ea4988880148a71ffb6514131b8b4f60a",
+        "square-bg": "sha256:cdeb87a37183d3cf7d6a5f6e5e859987ca9eba095cd1b51b7612a64f3fdb1b39",
+        "circle-bg": "sha256:9d3fb35fa0546346944e83f8785637f7f95aa2ade7ca2023d4c556dffcac8596"
+      }
+    },
+    {
       "slug": "unitree",
       "componentName": "Unitree",
       "displayName": "Unitree Robotics",
@@ -29653,6 +30401,40 @@
         "mono": "sha256:f7824b719056f4f70fa596c1dcb9ec1ebaecc9b37b48fc2da05a3ee4c93d3c96",
         "square-bg": "sha256:271c5e35b71542a8b1275f3ac9668a8ecd1452d45e45cff357bbe7089aa34828",
         "circle-bg": "sha256:f8ae3f8bf5bed47990d7b95529235a6e2a1500fbb85bc68b9efd915ba5ddbf4f"
+      }
+    },
+    {
+      "slug": "uniview",
+      "componentName": "Uniview",
+      "displayName": "Uniview",
+      "category": "org",
+      "entityRefs": [
+        "org:uniview/uniview"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://cn.uniview.com/",
+      "rightsUrl": "https://cn.uniview.com/",
+      "lightContrast": 21,
+      "darkContrast": 1.06,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/uniview.svg",
+        "mono": "mono/uniview.svg",
+        "square-bg": "square-bg/uniview.svg",
+        "circle-bg": "circle-bg/uniview.svg"
+      },
+      "digests": {
+        "color": "sha256:6e1d59f4b4634875427d26a6fd9581ebecd0b13f9820f26966cc03df6892d3a4",
+        "mono": "sha256:85cc59e87d0f02c3f214c8d3bd5126128426ee838b6f27ab95db325afe8cde45",
+        "square-bg": "sha256:1dfe302ecc8d591f115935a6bcca223aa6b3c449254050cb904f32241583ed69",
+        "circle-bg": "sha256:1d797c27dad8ab587bf75183477c914a46381df1392f90bbe67c17ad8744f02f"
       }
     },
     {
@@ -30466,6 +31248,40 @@
       }
     },
     {
+      "slug": "visionstory",
+      "componentName": "Visionstory",
+      "displayName": "VisionStory",
+      "category": "org",
+      "entityRefs": [
+        "org:visionstory/visionstory"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.visionstory.ai/_nuxt/logo.DHk0NG89.svg",
+      "rightsUrl": "https://www.visionstory.ai/",
+      "lightContrast": 1,
+      "darkContrast": 19.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": true,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/visionstory.svg",
+        "mono": "mono/visionstory.svg",
+        "square-bg": "square-bg/visionstory.svg",
+        "circle-bg": "circle-bg/visionstory.svg"
+      },
+      "digests": {
+        "color": "sha256:dcef0a8ce8deef5d5230ad973697b78c74f82b04a8f61eaf9ef11a3d332a8db8",
+        "mono": "sha256:0e44016a3ac9f17ecc17b3631b384a4ebfc54edb4600a44cbbba57a355bb259e",
+        "square-bg": "sha256:4c4a78714542ab780d40f6bfaaeedf3d734732164a2b6862be7b69cf14a8ec0c",
+        "circle-bg": "sha256:909deb9fbf273412286156cd017a6413a880ce8c3a5cefa7afad3814142c745d"
+      }
+    },
+    {
       "slug": "vistec-depa",
       "componentName": "VistecDepa",
       "displayName": "VISTEC-depa AIResearch",
@@ -31191,6 +32007,40 @@
         "mono": "sha256:5f4b265ad99be3d1dadaf1826667549e035612d322c5963f812a9e63cd9bb714",
         "square-bg": "sha256:ebe9f5e436418461c03631a80c051b06a1da60d45dae54528d1d4cd7efbde677",
         "circle-bg": "sha256:87643434a7bb7a98b574c2756d011e19eb1fc67f49488a8ca54d782ea910af7f"
+      }
+    },
+    {
+      "slug": "wenge",
+      "componentName": "Wenge",
+      "displayName": "Wenge Technology",
+      "category": "org",
+      "entityRefs": [
+        "org:wenge/wenge"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.wenge.com/cityMini/site/static/wenge/assets/image/logo-new1.svg",
+      "rightsUrl": "https://www.wenge.com/",
+      "lightContrast": 7.98,
+      "darkContrast": 19.9,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/wenge.svg",
+        "mono": "mono/wenge.svg",
+        "square-bg": "square-bg/wenge.svg",
+        "circle-bg": "circle-bg/wenge.svg"
+      },
+      "digests": {
+        "color": "sha256:ae11aa707e78ee29801eb5f90f8f0f6be44da91fddfc4876271661b05a05b4be",
+        "mono": "sha256:50abd3f9c603248229ed0b52a8d73bb2c2613e6cacafb9e630b1a1b35a3c772a",
+        "square-bg": "sha256:02019fea21845ca546288ed2a9ceb374673d2cdbe941c5e7812706c20dd4cd9c",
+        "circle-bg": "sha256:e8ef2ffba2772b31c489473a3ba4b872aadaad06f181c0042fc354f354f1442c"
       }
     },
     {
@@ -32147,6 +32997,40 @@
       }
     },
     {
+      "slug": "zhuiyi",
+      "componentName": "Zhuiyi",
+      "displayName": "Zhuiyi Technology",
+      "category": "org",
+      "entityRefs": [
+        "org:zhuiyi/zhuiyi"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://zhuiyi.ai/",
+      "rightsUrl": "https://zhuiyi.ai/",
+      "lightContrast": 21,
+      "darkContrast": 1.06,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": true,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/zhuiyi.svg",
+        "mono": "mono/zhuiyi.svg",
+        "square-bg": "square-bg/zhuiyi.svg",
+        "circle-bg": "circle-bg/zhuiyi.svg"
+      },
+      "digests": {
+        "color": "sha256:5ddf3c0223ca8485f2867dcd3ca45b9e70cbcf940e17a3c61420a416bc5846e1",
+        "mono": "sha256:9efb9f048ef5da8488aa2ede97ff9f1373fa0b4cd518cb9ff82531b906d9de85",
+        "square-bg": "sha256:d1fc69dfa6e4e14b7431b3e374c1c7f1c6f4397cbc0f8f23e7a96f0e3c33f8c6",
+        "circle-bg": "sha256:c60ba617862015ab0595b06b93325c85d017ecdb23831e3522e08edd7c9c0ca5"
+      }
+    },
+    {
       "slug": "zilliz",
       "componentName": "Zilliz",
       "displayName": "Zilliz",
@@ -32316,6 +33200,40 @@
         "mono": "sha256:74c1b419ff78e806cb7deef5a62f0f09eb449a913c455f921c1aa49a1e7172ad",
         "square-bg": "sha256:058ce6fa1eac5d69c64ac960c128735c10ea34c6de31c21bd8705e57fdc4ab8f",
         "circle-bg": "sha256:2929f9b274ed9726c759d485a52e2c03a65b22ca6e1efbe11fb873ce16f00f0a"
+      }
+    },
+    {
+      "slug": "zte",
+      "componentName": "Zte",
+      "displayName": "ZTE",
+      "category": "org",
+      "entityRefs": [
+        "org:zte/zte"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/20/ZTE-logo.svg",
+      "rightsUrl": "https://www.zte.com.cn/",
+      "lightContrast": 2.12,
+      "darkContrast": 9.36,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/zte.svg",
+        "mono": "mono/zte.svg",
+        "square-bg": "square-bg/zte.svg",
+        "circle-bg": "circle-bg/zte.svg"
+      },
+      "digests": {
+        "color": "sha256:280858276b8fbdc6750a305ed3e611752c4bf9716fdcf9bea0cf7be410f6a81c",
+        "mono": "sha256:a3e6fbbe084f32bf4ffd69d57a338c3d8a2ec4fc8ded63f81d4f64ff5013c1d5",
+        "square-bg": "sha256:a01649ea9b7080cb60c5df0c7eae2938c6e3deed5037e846c09af9689d26677b",
+        "circle-bg": "sha256:df7aa16c8bab50c003bdb1cc283144f77fd5c1f8a3f05963a58a4aefdd7f60ac"
       }
     },
     {
