@@ -659,6 +659,7 @@ export { Quantexa } from "./quantexa.js";
 export { QuiverAi } from "./quiver-ai.js";
 export { Qwen } from "./qwen.js";
 export { Radformation } from "./radformation.js";
+export { Radixark } from "./radixark.js";
 export { Ragflow } from "./ragflow.js";
 export { Ragie } from "./ragie.js";
 export { Railway } from "./railway.js";

@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "packageName": "@cch-hq/model-icons",
-  "packageVersion": "0.1.37",
-  "iconCount": 932,
-  "variantCount": 3728,
+  "packageVersion": "0.1.38",
+  "iconCount": 933,
+  "variantCount": 3732,
   "variants": [
     "color",
     "mono",
@@ -11,7 +11,7 @@
     "circle-bg"
   ],
   "countsByCategory": {
-    "org": 718,
+    "org": 719,
     "provider": 147,
     "subbrand": 32,
     "client": 35
@@ -22,10 +22,10 @@
     "lowContrastDark": 177
   },
   "registryStats": {
-    "modelsIndexed": 5343,
+    "modelsIndexed": 5351,
     "bindingsIndexed": 4867,
-    "exactLookupEntries": 7147,
-    "vendorsIndexed": 1201
+    "exactLookupEntries": 7155,
+    "vendorsIndexed": 1215
   },
   "icons": [
     {
@@ -22927,6 +22927,40 @@
         "mono": "sha256:dde4ea513e289fc5a5d58e74799a339e6c0f0c942272343057d3f9fdcb579b2d",
         "square-bg": "sha256:dc5d5b7cfe20363a2fedcf3aa2869d856a186e6ea82e9db938bdca00de779885",
         "circle-bg": "sha256:1369601ac291422f7aff78bd615e41371e68ca72b2c8ff7c6b5a9ab0b10f7bff"
+      }
+    },
+    {
+      "slug": "radixark",
+      "componentName": "Radixark",
+      "displayName": "RadixArk",
+      "category": "org",
+      "entityRefs": [
+        "org:radixark/radixark"
+      ],
+      "aliases": [],
+      "license": "Trademark-Attribution",
+      "redistribution": "attributed",
+      "origin": "official",
+      "source": "https://www.radixark.com/images/RadixArk-Wordmark-Full.svg",
+      "rightsUrl": "https://www.radixark.com/tos",
+      "lightContrast": 4.01,
+      "darkContrast": 4.96,
+      "usesCurrentColor": false,
+      "lowContrastLight": false,
+      "lowContrastDark": false,
+      "tileBackground": "#FFFFFF",
+      "tileForegroundHint": "dark",
+      "files": {
+        "color": "color/radixark.svg",
+        "mono": "mono/radixark.svg",
+        "square-bg": "square-bg/radixark.svg",
+        "circle-bg": "circle-bg/radixark.svg"
+      },
+      "digests": {
+        "color": "sha256:511856c63fa452402c812a0e8af4940636a707d990bcb3c340b20e8b94888eff",
+        "mono": "sha256:3ed0136c0bf2152bdc769ea21ef0e39bb6465e14bc6df680283974b299ed264f",
+        "square-bg": "sha256:da2cada77f20fdb4076cf521bf257aef3eb86c165434225fa68444977575b260",
+        "circle-bg": "sha256:a1f1350fe04dc2aa81e33734b2b5d12115a6ebe3c7eacb3749b05fbee98e0d8b"
       }
     },
     {
